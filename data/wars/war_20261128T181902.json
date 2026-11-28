@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 5,
-  "destruction": 19.8,
+  "stars": 8,
+  "destruction": 29.8,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -99,7 +99,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#8VJYY0Q9Q",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    }
   ]
  },
