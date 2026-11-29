@@ -152,8 +152,8 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 11,
-  "destruction": 41.1,
+  "stars": 14,
+  "destruction": 51.1,
   "members": [
    {
     "tag": "#PGQGVV080",
@@ -224,6 +224,13 @@
       "stars": 2,
       "destruction": 74,
       "duration": 153
+     },
+     {
+      "order": 14,
+      "defender": "#R20CGVRQQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
      }
     ]
    },
