@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 591,
+   "trophies": 607,
    "bb_trophies": 3988,
    "rank": 1,
    "donations": 6590,
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 19,
    "exp": 221,
-   "trophies": 359,
+   "trophies": 384,
    "bb_trophies": 3800,
    "rank": 2,
    "donations": 9282,
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 176,
-   "trophies": 711,
+   "trophies": 724,
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 9244,
@@ -149,7 +149,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 629,
+   "trophies": 652,
    "bb_trophies": 3411,
    "rank": 7,
    "donations": 2094,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-29T18:23:31Z"
+ "fetched": "2026-11-29T21:28:36Z"
 }
