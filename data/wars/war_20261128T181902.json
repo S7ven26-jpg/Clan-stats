@@ -144,8 +144,8 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 7,
-  "destruction": 24.4,
+  "stars": 11,
+  "destruction": 41.1,
   "members": [
    {
     "tag": "#PGQGVV080",
@@ -180,7 +180,22 @@
     "name": "Babycain",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#QRUR00J0P",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 160
+     },
+     {
+      "order": 12,
+      "defender": "#GLVJLU020",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#9R99C0CJ",
