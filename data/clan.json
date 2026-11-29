@@ -74,8 +74,8 @@
    "trophies": 555,
    "bb_trophies": 3988,
    "rank": 1,
-   "donations": 6467,
-   "received": 3953,
+   "donations": 6526,
+   "received": 3975,
    "league": "Unranked"
   },
   {
@@ -152,8 +152,8 @@
    "trophies": 581,
    "bb_trophies": 3411,
    "rank": 7,
-   "donations": 2072,
-   "received": 1556,
+   "donations": 2094,
+   "received": 1615,
    "league": "Unranked"
   },
   {
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-29T01:55:32Z"
+ "fetched": "2026-11-29T04:59:40Z"
 }

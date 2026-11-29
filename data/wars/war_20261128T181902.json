@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 14,
-  "destruction": 49.8,
+  "stars": 16,
+  "destruction": 58.0,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -49,7 +49,15 @@
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#9R99C0CJ",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 162
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
