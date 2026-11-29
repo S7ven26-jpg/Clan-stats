@@ -152,8 +152,8 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 14,
-  "destruction": 51.1,
+  "stars": 17,
+  "destruction": 61.1,
   "members": [
    {
     "tag": "#PGQGVV080",
@@ -210,7 +210,15 @@
     "name": "CrazyMadMan?",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#2J9QGU92",
