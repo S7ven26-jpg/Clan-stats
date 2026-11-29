@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 18,
-  "destruction": 67.9,
+  "stars": 22,
+  "destruction": 78.0,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -42,7 +42,22 @@
     "name": "ZOM3R",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#8U2888CL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     },
+     {
+      "order": 20,
+      "defender": "#20228Y2GL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",
@@ -159,8 +174,8 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 22,
-  "destruction": 78.5,
+  "stars": 24,
+  "destruction": 86.1,
   "members": [
    {
     "tag": "#PGQGVV080",
@@ -181,7 +196,15 @@
     "name": "Chief",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#R2C8PUVQJ",
+      "stars": 2,
+      "destruction": 76,
+      "duration": 165
+     }
+    ]
    },
    {
     "tag": "#G2G9GCVJJ",
