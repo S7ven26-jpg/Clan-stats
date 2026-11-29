@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 22,
-  "destruction": 78.0,
+  "stars": 28,
+  "destruction": 97.3,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -35,7 +35,22 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#PGQGVV080",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 180
+     },
+     {
+      "order": 25,
+      "defender": "#2J9QGU92",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",
@@ -152,7 +167,22 @@
     "name": "pipemono",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#20Q9CYQ2G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 157
+     },
+     {
+      "order": 27,
+      "defender": "#2J9QGU92",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -174,15 +204,23 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 24,
-  "destruction": 86.1,
+  "stars": 25,
+  "destruction": 88.1,
   "members": [
    {
     "tag": "#PGQGVV080",
     "name": "Bala",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#GLVJLU020",
+      "stars": 0,
+      "destruction": 40,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#C8PG09VY",
@@ -203,6 +241,13 @@
       "stars": 2,
       "destruction": 76,
       "duration": 165
+     },
+     {
+      "order": 22,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
      }
     ]
    },
