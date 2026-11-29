@@ -144,8 +144,8 @@
  "opponent": {
   "tag": "#8PQP8P9C",
   "name": "Airborne",
-  "stars": 2,
-  "destruction": 7.0,
+  "stars": 7,
+  "destruction": 24.4,
   "members": [
    {
     "tag": "#PGQGVV080",
@@ -194,7 +194,15 @@
     "name": "HunkPaPa",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#QUC2L8QRP",
+      "stars": 2,
+      "destruction": 74,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#QVRPYLVQ0",
@@ -208,7 +216,15 @@
     "name": "prince dence",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 179
+     }
+    ]
    },
    {
     "tag": "#8U2888CL2",

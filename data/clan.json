@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 546,
+   "trophies": 555,
    "bb_trophies": 3988,
    "rank": 1,
    "donations": 6467,
@@ -84,10 +84,10 @@
    "role": "member",
    "th": 19,
    "exp": 221,
-   "trophies": 326,
+   "trophies": 337,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 8909,
+   "donations": 9282,
    "received": 4499,
    "league": "Titan League I"
   },
@@ -114,7 +114,7 @@
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 9190,
-   "received": 5712,
+   "received": 5890,
    "league": "Unranked"
   },
   {
@@ -179,7 +179,7 @@
    "bb_trophies": 1970,
    "rank": 9,
    "donations": 1085,
-   "received": 5048,
+   "received": 5243,
    "league": "Unranked"
   },
   {
@@ -282,7 +282,7 @@
    "trophies": 392,
    "bb_trophies": 3197,
    "rank": 17,
-   "donations": 3315,
+   "donations": 3398,
    "received": 4497,
    "league": "Unranked"
   },
@@ -309,7 +309,7 @@
    "bb_trophies": 3270,
    "rank": 19,
    "donations": 3591,
-   "received": 4057,
+   "received": 4140,
    "league": "Unranked"
   },
   {
@@ -395,7 +395,7 @@
    "name": "8A3",
    "role": "member",
    "th": 13,
-   "exp": 100,
+   "exp": 101,
    "trophies": 391,
    "bb_trophies": 2107,
    "rank": 26,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-28T21:26:59Z"
+ "fetched": "2026-11-29T01:55:32Z"
 }
