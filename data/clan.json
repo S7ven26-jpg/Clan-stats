@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87600,
- "bb_points": 28716,
+ "bb_points": 28720,
  "capital_points": 2854,
  "war_frequency": "always",
  "war_win_streak": 2,
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 555,
+   "trophies": 564,
    "bb_trophies": 3988,
    "rank": 1,
    "donations": 6526,
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 18,
    "exp": 232,
-   "trophies": 735,
+   "trophies": 746,
    "bb_trophies": 4791,
    "rank": 3,
    "donations": 4378,
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 2197,
-   "received": 3385,
+   "received": 3442,
    "league": "Unranked"
   },
   {
@@ -149,7 +149,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 581,
+   "trophies": 610,
    "bb_trophies": 3411,
    "rank": 7,
    "donations": 2094,
@@ -166,7 +166,7 @@
    "bb_trophies": 3016,
    "rank": 8,
    "donations": 2228,
-   "received": 4700,
+   "received": 4759,
    "league": "Gold League II"
   },
   {
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 16,
    "exp": 152,
-   "trophies": 33,
+   "trophies": 49,
    "bb_trophies": 2470,
    "rank": 11,
    "donations": 137,
@@ -282,7 +282,7 @@
    "trophies": 392,
    "bb_trophies": 3197,
    "rank": 17,
-   "donations": 3398,
+   "donations": 3415,
    "received": 4497,
    "league": "Unranked"
   },
@@ -330,11 +330,11 @@
    "name": "josephe",
    "role": "admin",
    "th": 16,
-   "exp": 172,
-   "trophies": 204,
-   "bb_trophies": 2797,
+   "exp": 173,
+   "trophies": 564,
+   "bb_trophies": 2813,
    "rank": 21,
-   "donations": 1455,
+   "donations": 1554,
    "received": 0,
    "league": "Unranked"
   },
@@ -435,7 +435,7 @@
    "role": "member",
    "th": 13,
    "exp": 102,
-   "trophies": 264,
+   "trophies": 304,
    "bb_trophies": 2348,
    "rank": 29,
    "donations": 56,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-29T08:25:48Z"
+ "fetched": "2026-11-29T11:30:10Z"
 }
