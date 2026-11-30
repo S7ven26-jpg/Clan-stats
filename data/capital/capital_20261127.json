@@ -1,14 +1,14 @@
 {
  "id": "capital_20261127",
- "state": "ongoing",
+ "state": "ended",
  "start": "2026-11-27T07:00:00Z",
  "end": "2026-11-30T07:00:00Z",
  "total_loot": 342954,
  "raids_completed": 5,
  "total_attacks": 94,
  "districts_destroyed": 40,
- "offensive_reward": 0,
- "defensive_reward": 0,
+ "offensive_reward": 196,
+ "defensive_reward": 179,
  "members": [
   {
    "tag": "#QRUR00J0P",
