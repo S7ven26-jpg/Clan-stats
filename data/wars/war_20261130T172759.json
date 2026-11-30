@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 26,
-  "destruction": 59.8,
+  "stars": 30,
+  "destruction": 66.67,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -34,7 +34,22 @@
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#Q0J289PQP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     },
+     {
+      "order": 26,
+      "defender": "#P0RY088VL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#2R0PGVQL",
@@ -210,8 +225,8 @@
  "opponent": {
   "tag": "#PQGC9PUU",
   "name": "دوستان بامعرفت",
-  "stars": 23,
-  "destruction": 58.27,
+  "stars": 26,
+  "destruction": 64.93,
   "members": [
    {
     "tag": "#QVLQ0R0QL",
@@ -406,6 +421,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 107
+     },
+     {
+      "order": 25,
+      "defender": "#GLVJLU020",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
      }
     ]
    }
