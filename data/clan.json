@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 607,
+   "trophies": 620,
    "bb_trophies": 3988,
    "rank": 1,
    "donations": 6590,
@@ -123,11 +123,24 @@
    "role": "coLeader",
    "th": 17,
    "exp": 177,
-   "trophies": 329,
+   "trophies": 697,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 1109,
    "received": 946,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#8LR9GY8V9",
+   "name": "Andrewx0202",
+   "role": "member",
+   "th": 18,
+   "exp": 230,
+   "trophies": 724,
+   "bb_trophies": 3411,
+   "rank": 6,
+   "donations": 2094,
+   "received": 1674,
    "league": "Unranked"
   },
   {
@@ -138,22 +151,9 @@
    "exp": 181,
    "trophies": 685,
    "bb_trophies": 3645,
-   "rank": 6,
+   "rank": 7,
    "donations": 2197,
    "received": 3442,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#8LR9GY8V9",
-   "name": "Andrewx0202",
-   "role": "member",
-   "th": 18,
-   "exp": 230,
-   "trophies": 652,
-   "bb_trophies": 3411,
-   "rank": 7,
-   "donations": 2094,
-   "received": 1674,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 142,
-   "trophies": 188,
+   "trophies": 288,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -408,7 +408,7 @@
    "name": "diego29",
    "role": "member",
    "th": 14,
-   "exp": 126,
+   "exp": 127,
    "trophies": 111,
    "bb_trophies": 2281,
    "rank": 27,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-29T21:28:36Z"
+ "fetched": "2026-11-30T00:27:39Z"
 }
