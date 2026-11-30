@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88000,
- "bb_points": 28725,
+ "bb_points": 28697,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -72,7 +72,7 @@
    "th": 19,
    "exp": 222,
    "trophies": 0,
-   "bb_trophies": 3988,
+   "bb_trophies": 3933,
    "rank": 1,
    "donations": 0,
    "received": 0,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-30T09:47:09Z"
+ "fetched": "2026-11-30T13:59:56Z"
 }
