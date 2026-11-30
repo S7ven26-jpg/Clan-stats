@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 4,
+  "destruction": 12.67,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -48,7 +48,15 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#2VQ8PPQUP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",
@@ -69,7 +77,15 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#G0R0PL0RQ",
+      "stars": 1,
+      "destruction": 90,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -125,8 +141,8 @@
  "opponent": {
   "tag": "#PQGC9PUU",
   "name": "دوستان بامعرفت",
-  "stars": 5,
-  "destruction": 18.8,
+  "stars": 18,
+  "destruction": 46.73,
   "members": [
    {
     "tag": "#QVLQ0R0QL",
@@ -190,14 +206,44 @@
     "name": "Vergil",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 180
+     },
+     {
+      "order": 7,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 155
+     }
+    ]
    },
    {
     "tag": "#J9RVGQC0",
     "name": "Dante",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     },
+     {
+      "order": 12,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 171
+     }
+    ]
    },
    {
     "tag": "#2VQ8PPQUP",
@@ -225,7 +271,22 @@
     "name": "VADER",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     },
+     {
+      "order": 9,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#GU2URLL2P",
