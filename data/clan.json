@@ -71,10 +71,10 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 620,
+   "trophies": 953,
    "bb_trophies": 3988,
    "rank": 1,
-   "donations": 6590,
+   "donations": 6645,
    "received": 3975,
    "league": "Unranked"
   },
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 19,
    "exp": 221,
-   "trophies": 384,
+   "trophies": 423,
    "bb_trophies": 3800,
    "rank": 2,
    "donations": 9282,
@@ -126,8 +126,21 @@
    "trophies": 697,
    "bb_trophies": 3123,
    "rank": 5,
-   "donations": 1109,
+   "donations": 1113,
    "received": 946,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 181,
+   "trophies": 749,
+   "bb_trophies": 3645,
+   "rank": 6,
+   "donations": 2275,
+   "received": 3442,
    "league": "Unranked"
   },
   {
@@ -138,22 +151,9 @@
    "exp": 230,
    "trophies": 724,
    "bb_trophies": 3411,
-   "rank": 6,
-   "donations": 2094,
-   "received": 1674,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 181,
-   "trophies": 685,
-   "bb_trophies": 3645,
    "rank": 7,
-   "donations": 2197,
-   "received": 3442,
+   "donations": 2094,
+   "received": 1733,
    "league": "Unranked"
   },
   {
@@ -240,7 +240,7 @@
    "role": "admin",
    "th": 17,
    "exp": 181,
-   "trophies": 226,
+   "trophies": 238,
    "bb_trophies": 2983,
    "rank": 14,
    "donations": 425,
@@ -344,11 +344,11 @@
    "role": "admin",
    "th": 15,
    "exp": 142,
-   "trophies": 288,
+   "trophies": 315,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
-   "received": 81,
+   "received": 159,
    "league": "Unranked"
   },
   {
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 14,
    "exp": 135,
-   "trophies": 170,
+   "trophies": 191,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 250,
@@ -396,7 +396,7 @@
    "role": "member",
    "th": 13,
    "exp": 101,
-   "trophies": 391,
+   "trophies": 431,
    "bb_trophies": 2107,
    "rank": 26,
    "donations": 319,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-30T00:27:39Z"
+ "fetched": "2026-11-30T04:50:33Z"
 }
