@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 4,
-  "destruction": 12.67,
+  "stars": 21,
+  "destruction": 51.6,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -63,14 +63,37 @@
     "name": "lamb",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#R99U88R0L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     },
+     {
+      "order": 18,
+      "defender": "#GU2URLL2P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
     "name": "8A2",
     "th": 16,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#QUGPGUC89",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -92,7 +115,15 @@
     "name": "8A",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#J9RVGQC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -120,7 +151,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#P0RY088VL",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
@@ -134,7 +173,15 @@
     "name": "8A3",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#R2CQ8PCPU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     }
+    ]
    }
   ]
  },
