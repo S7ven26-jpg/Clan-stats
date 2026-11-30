@@ -4,9 +4,9 @@
  "description": "Clan Activo y amigable. Buscamos gente activa para guerra y subir de rango en liga de clanes . Si sos respetuoso , buena onda y competivo no dudes en unirte 💪🏽💪🏽",
  "type": "open",
  "level": 14,
- "points": 87900,
+ "points": 88000,
  "bb_points": 28725,
- "capital_points": 2854,
+ "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
  "war_wins": 69,
@@ -308,7 +308,7 @@
    "trophies": 0,
    "bb_trophies": 3282,
    "rank": 19,
-   "donations": 0,
+   "donations": 5,
    "received": 0,
    "league": "Unranked"
   },
@@ -348,7 +348,7 @@
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
-   "received": 0,
+   "received": 5,
    "league": "Unranked"
   },
   {
@@ -396,7 +396,7 @@
    "role": "member",
    "th": 13,
    "exp": 101,
-   "trophies": 431,
+   "trophies": 0,
    "bb_trophies": 2107,
    "rank": 26,
    "donations": 0,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-11-30T06:08:19Z"
+ "fetched": "2026-11-30T09:47:09Z"
 }
