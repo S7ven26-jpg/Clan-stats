@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 21,
-  "destruction": 51.6,
+  "stars": 26,
+  "destruction": 59.8,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -41,7 +41,15 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#L2L8YQY8L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#GCG2PYY2R",
@@ -122,6 +130,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 139
+     },
+     {
+      "order": 19,
+      "defender": "#P0RY088VL",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 180
      }
     ]
    },
@@ -158,6 +173,13 @@
       "stars": 2,
       "destruction": 84,
       "duration": 180
+     },
+     {
+      "order": 21,
+      "defender": "#G0R0PL0RQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 143
      }
     ]
    },
@@ -188,8 +210,8 @@
  "opponent": {
   "tag": "#PQGC9PUU",
   "name": "دوستان بامعرفت",
-  "stars": 18,
-  "destruction": 46.73,
+  "stars": 23,
+  "destruction": 58.27,
   "members": [
    {
     "tag": "#QVLQ0R0QL",
@@ -217,7 +239,15 @@
     "name": "ƒarнan",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#GG2GGQ80V",
+      "stars": 2,
+      "destruction": 73,
+      "duration": 95
+     }
+    ]
    },
    {
     "tag": "#Q8PJJULGR",
@@ -369,7 +399,15 @@
     "name": "™ƒarнan™",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
+     }
+    ]
    }
   ]
  }
