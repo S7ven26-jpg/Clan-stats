@@ -1,0 +1,253 @@
+{
+ "id": "war_20261130T172759",
+ "type": "war",
+ "season": "2026-12",
+ "round": null,
+ "war_tag": null,
+ "state": "inWar",
+ "start": "2026-11-30T17:27:59Z",
+ "end": "2026-12-01T17:27:59Z",
+ "team_size": 15,
+ "attacks_per_member": 2,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8CQQG8J88",
+    "name": "ZOM3R",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2R0PGVQL",
+    "name": "DESTROYERS",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GVYPV8PJG",
+    "name": "lamb",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#R0GVRJ00C",
+    "name": "8A2",
+    "th": 16,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2RV2RRV0",
+    "name": "Greeyhawk_Jr",
+    "th": 18,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 14,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GG2GGQ80V",
+    "name": "8A3",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#PQGC9PUU",
+  "name": "دوستان بامعرفت",
+  "stars": 1,
+  "destruction": 6.87,
+  "members": [
+   {
+    "tag": "#QVLQ0R0QL",
+    "name": "allalone",
+    "th": 13,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#2CGYYP29L",
+    "name": "amir",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#L2L8YQY8L",
+    "name": "MAHDI",
+    "th": 16,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#R2CQ8PCPU",
+    "name": "ƒarнan",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8PJJULGR",
+    "name": "™wizard™",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Q2VGV9RGR",
+    "name": "VØID",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#Q0J289PQP",
+    "name": "Vergil",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#J9RVGQC0",
+    "name": "Dante",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#2VQ8PPQUP",
+    "name": "SABALAN",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#QUGPGUC89",
+    "name": "THE-BEST",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#R99U88R0L",
+    "name": "داداشی",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#Y899PYV2G",
+    "name": "VADER",
+    "th": 18,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GU2URLL2P",
+    "name": "uyg",
+    "th": 18,
+    "pos": 11,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#R0GVRJ00C",
+      "stars": 0,
+      "destruction": 48,
+      "duration": 65
+     },
+     {
+      "order": 2,
+      "defender": "#R2RV2RRV0",
+      "stars": 1,
+      "destruction": 55,
+      "duration": 76
+     }
+    ]
+   },
+   {
+    "tag": "#P0RY088VL",
+    "name": "Maya",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#G0R0PL0RQ",
+    "name": "™ƒarнan™",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   }
+  ]
+ }
+}
