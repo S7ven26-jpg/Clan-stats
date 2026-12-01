@@ -84,7 +84,7 @@
    "role": "member",
    "th": 19,
    "exp": 221,
-   "trophies": 571,
+   "trophies": 581,
    "bb_trophies": 3800,
    "rank": 2,
    "donations": 441,
@@ -123,7 +123,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 157,
+   "trophies": 168,
    "bb_trophies": 3411,
    "rank": 5,
    "donations": 0,
@@ -188,7 +188,7 @@
    "role": "admin",
    "th": 16,
    "exp": 135,
-   "trophies": 0,
+   "trophies": 13,
    "bb_trophies": 1970,
    "rank": 10,
    "donations": 0,
@@ -253,7 +253,7 @@
    "role": "admin",
    "th": 17,
    "exp": 153,
-   "trophies": 28,
+   "trophies": 412,
    "bb_trophies": 1883,
    "rank": 15,
    "donations": 0,
@@ -279,11 +279,24 @@
    "role": "member",
    "th": 15,
    "exp": 210,
-   "trophies": 188,
+   "trophies": 254,
    "bb_trophies": 3324,
    "rank": 17,
    "donations": 581,
-   "received": 249,
+   "received": 332,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QRUR00J0P",
+   "name": "lucas",
+   "role": "admin",
+   "th": 17,
+   "exp": 188,
+   "trophies": 149,
+   "bb_trophies": 2868,
+   "rank": 18,
+   "donations": 0,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -294,22 +307,9 @@
    "exp": 184,
    "trophies": 60,
    "bb_trophies": 3406,
-   "rank": 18,
-   "donations": 309,
-   "received": 581,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QRUR00J0P",
-   "name": "lucas",
-   "role": "admin",
-   "th": 17,
-   "exp": 188,
-   "trophies": 29,
-   "bb_trophies": 2868,
    "rank": 19,
-   "donations": 0,
-   "received": 0,
+   "donations": 392,
+   "received": 581,
    "league": "Unranked"
   },
   {
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-01T18:51:22Z"
+ "fetched": "2026-12-01T22:43:58Z"
 }
