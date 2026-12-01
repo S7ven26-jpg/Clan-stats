@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 30,
-  "destruction": 66.67,
+  "stars": 32,
+  "destruction": 73.07,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -203,7 +203,15 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#Y899PYV2G",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",
