@@ -20,7 +20,22 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 43,
+      "defender": "#L2L8YQY8L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     },
+     {
+      "order": 44,
+      "defender": "#QUGPGUC89",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 167
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",
@@ -279,7 +294,22 @@
     "name": "allalone",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 41,
+      "defender": "#GG2GGQ80V",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 115
+     },
+     {
+      "order": 42,
+      "defender": "#R20CGVRQQ",
+      "stars": 2,
+      "destruction": 83,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2CGYYP29L",
