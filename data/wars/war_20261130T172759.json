@@ -160,6 +160,13 @@
       "stars": 1,
       "destruction": 90,
       "duration": 115
+     },
+     {
+      "order": 45,
+      "defender": "#J9RVGQC0",
+      "stars": 1,
+      "destruction": 98,
+      "duration": 180
      }
     ]
    },
