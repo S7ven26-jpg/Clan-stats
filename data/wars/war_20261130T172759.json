@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 32,
-  "destruction": 73.07,
+  "stars": 36,
+  "destruction": 80.0,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -174,7 +174,22 @@
     "name": "pipemono",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#2CGYYP29L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 169
+     },
+     {
+      "order": 29,
+      "defender": "#Y899PYV2G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 172
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
