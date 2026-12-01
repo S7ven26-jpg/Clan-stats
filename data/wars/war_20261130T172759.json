@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 39,
+  "destruction": 86.67,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -167,7 +167,15 @@
     "name": "shinra xz11",
     "th": 14,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#QVLQ0R0QL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 145
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",

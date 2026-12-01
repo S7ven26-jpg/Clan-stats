@@ -97,7 +97,7 @@
    "role": "member",
    "th": 18,
    "exp": 232,
-   "trophies": 68,
+   "trophies": 93,
    "bb_trophies": 4791,
    "rank": 3,
    "donations": 0,
@@ -123,7 +123,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 138,
+   "trophies": 157,
    "bb_trophies": 3411,
    "rank": 5,
    "donations": 0,
@@ -225,7 +225,7 @@
    "tag": "#PVJJGC8GY",
    "name": "D1ZZZoe",
    "role": "admin",
-   "th": 18,
+   "th": 19,
    "exp": 188,
    "trophies": 0,
    "bb_trophies": 2884,
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 14,
    "exp": 135,
-   "trophies": 0,
+   "trophies": 29,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 0,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-01T02:51:07Z"
+ "fetched": "2026-12-01T04:54:49Z"
 }
