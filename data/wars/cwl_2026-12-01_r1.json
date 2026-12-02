@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -62,7 +62,15 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#22UV8GVLR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",
@@ -83,7 +91,15 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#LY88VY8QQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -97,7 +113,15 @@
     "name": "Greeyhawk_Jr",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 65
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -125,36 +149,68 @@
  "opponent": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 30,
+  "destruction": 71.93,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#PVJJGC8GY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#8CQQG8J88",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#8CVQPY0L8",
     "name": "BEŞİKTAŞ",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 111
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#QCPVC0GU0",
+      "stars": 2,
+      "destruction": 92,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
@@ -228,14 +284,30 @@
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#Q9LGCJRPY",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#YY2YJ9LVP",
     "name": "ridvan67",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
@@ -249,7 +321,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",

@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 4,
-  "destruction": 9.4,
+  "stars": 5,
+  "destruction": 14.67,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -30,7 +30,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#RQRUC0LU",
+      "stars": 1,
+      "destruction": 79,
+      "duration": 111
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
@@ -137,8 +145,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 16,
-  "destruction": 39.27,
+  "stars": 28,
+  "destruction": 65.93,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -159,7 +167,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#2V00CPY8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -173,7 +189,15 @@
     "name": "boboss",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#9YLLQPGL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",
@@ -217,7 +241,15 @@
     "name": "probo123",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#8QV9LVP0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 110
+     }
+    ]
    },
    {
     "tag": "#R2GGCQUG",
@@ -261,7 +293,15 @@
     "name": "CL0WN",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#9UP8JCCLV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#Y9L2Y8CJ",

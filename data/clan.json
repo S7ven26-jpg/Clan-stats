@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88000,
- "bb_points": 28817,
+ "bb_points": 28835,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -70,12 +70,12 @@
    "name": "S7ven26",
    "role": "coLeader",
    "th": 19,
-   "exp": 222,
+   "exp": 223,
    "trophies": 520,
    "bb_trophies": 3935,
    "rank": 1,
    "donations": 15,
-   "received": 139,
+   "received": 238,
    "league": "Unranked"
   },
   {
@@ -123,10 +123,10 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 168,
+   "trophies": 672,
    "bb_trophies": 3411,
    "rank": 5,
-   "donations": 0,
+   "donations": 173,
    "received": 0,
    "league": "Unranked"
   },
@@ -149,7 +149,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 177,
-   "trophies": 0,
+   "trophies": 10,
    "bb_trophies": 3123,
    "rank": 7,
    "donations": 0,
@@ -165,8 +165,8 @@
    "trophies": 0,
    "bb_trophies": 3016,
    "rank": 8,
-   "donations": 0,
-   "received": 0,
+   "donations": 33,
+   "received": 175,
    "league": "Gold League II"
   },
   {
@@ -191,7 +191,7 @@
    "trophies": 13,
    "bb_trophies": 1970,
    "rank": 10,
-   "donations": 0,
+   "donations": 5,
    "received": 83,
    "league": "Unranked"
   },
@@ -200,12 +200,12 @@
    "name": "Greeyhawk_Jr",
    "role": "member",
    "th": 18,
-   "exp": 137,
+   "exp": 138,
    "trophies": 0,
    "bb_trophies": 2706,
    "rank": 11,
-   "donations": 0,
-   "received": 0,
+   "donations": 58,
+   "received": 55,
    "league": "Unranked"
   },
   {
@@ -214,7 +214,7 @@
    "role": "admin",
    "th": 16,
    "exp": 152,
-   "trophies": 26,
+   "trophies": 38,
    "bb_trophies": 2470,
    "rank": 12,
    "donations": 0,
@@ -292,10 +292,10 @@
    "role": "member",
    "th": 15,
    "exp": 210,
-   "trophies": 282,
-   "bb_trophies": 3324,
+   "trophies": 322,
+   "bb_trophies": 3345,
    "rank": 18,
-   "donations": 664,
+   "donations": 694,
    "received": 415,
    "league": "Unranked"
   },
@@ -306,9 +306,9 @@
    "th": 17,
    "exp": 184,
    "trophies": 128,
-   "bb_trophies": 3406,
+   "bb_trophies": 3423,
    "rank": 19,
-   "donations": 475,
+   "donations": 505,
    "received": 664,
    "league": "Unranked"
   },
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-02T17:02:51Z"
+ "fetched": "2026-12-02T21:22:03Z"
 }
