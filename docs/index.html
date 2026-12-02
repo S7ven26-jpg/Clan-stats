@@ -1431,8 +1431,73 @@ function lineupBlock() {
       <p class="lnavg">TH promedio: <b>${avg(A)}</b> (Nosotros) vs <b>${avg(O)}</b> (Rival)</p>
       ${partial ? `<p class="lnpartial">⚠️ Datos parciales: ${A.length} de ${size} jugadores nuestros y ${O.length} de ${size} del rival publicados${known(A) < A.length || known(O) < O.length ? ", algunos sin TH" : ""}.</p>` : ""}
       <table class="lntbl"><colgroup><col style="width:34px"><col><col style="width:34px"><col></colgroup><thead><tr><th colspan="2" class="us">Arepa con queso</th><th colspan="2" class="rv">${esc(r.opp.name)}</th></tr></thead><tbody>${rows}</tbody></table>
-      <p class="muted small" style="margin:8px 0 0"><img src="img/ui/th-mas-alto.png" alt="" width="18" height="18" style="vertical-align:-4px"> = TH más alto de su lado (se marcan todos los empatados) · Liga de ${esc(seasonLabel(L.season))}${L.published != null ? ` · ${L.published} de ${L.total ?? "?"} rondas publicadas` : ""} · captura ${esc(stamp(r.captured))}. El rival puede mover jugadores durante la preparación.</p></div></div></section>`;
+      <p class="muted small" style="margin:8px 0 0"><img src="img/ui/th-mas-alto.png" alt="" width="18" height="18" style="vertical-align:-4px"> = TH más alto de su lado (se marcan todos los empatados) · Liga de ${esc(seasonLabel(L.season))}${L.published != null ? ` · ${L.published} de ${L.total ?? "?"} rondas publicadas` : ""} · captura ${esc(stamp(r.captured))}. El rival puede mover jugadores durante la preparación.</p></div></div>
+    <div class="sharesec"><h3 style="margin:14px 0 6px">Imagen del roster para WhatsApp</h3>
+      <p class="muted small" style="margin:0 0 10px">Ronda ${r.round}: tu alineación contra la del rival, lista para mandar al grupo.</p>
+      <div class="sharewrap"><canvas id="rosterCanvas" width="1080" height="1350" role="img" aria-label="Roster de la ronda ${r.round} contra ${esc(r.opp.name)}"></canvas>
+      <div><div class="sharebtns"><button id="rosDlBtn" class="btn gold">⬇️ Descargar PNG</button><button id="rosShareBtn" class="btn">📤 Compartir</button></div><p id="rosMsg" class="small muted" role="status"></p></div></div></div></section>`;
 }
+function lnPick() {
+  const L = EXTRA.lineup; if (!L || !L.rounds || !L.rounds.length) return null;
+  const R = L.rounds, prep = [...R].reverse().find(x => x.state === "preparation"), live = [...R].reverse().find(x => x.state === "inWar");
+  return R.find(x => x.round === state.lnRound) || prep || live || R[R.length - 1];
+}
+async function drawRoster() {
+  const cv = document.getElementById("rosterCanvas"); if (!cv) return;
+  const r = lnPick(); if (!r) return;
+  const byPos = s => [...s].sort((a, b) => (a.pos || 99) - (b.pos || 99)), A = byPos(r.ours.members), O = byPos(r.opp.members);
+  const n = Math.max(A.length, O.length, 1), RH = n > 15 ? 54 : 62, top0 = 392, W0 = 1080, H0 = Math.max(1350, top0 + n * RH + 250);
+  cv.width = W0; cv.height = H0;
+  const ctx = cv.getContext("2d"), F = "Inter, system-ui, -apple-system, Segoe UI, sans-serif";
+  const img = src => new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = src; });
+  const [bg, mas] = await Promise.all([img("img/fondo-lineup-comparativo.jpg"), img("img/arepa-guerrera-cuadrado.webp")]);
+  if (document.fonts) await document.fonts.ready;
+  if (!document.getElementById("rosterCanvas") || lnPick() !== r) return;
+  // fondo: gradiente noche + textura de piedra con oscurecimiento
+  const g = ctx.createLinearGradient(0, 0, 0, H0); g.addColorStop(0, "#0b1a4a"); g.addColorStop(1, "#050b24"); ctx.fillStyle = g; ctx.fillRect(0, 0, W0, H0);
+  if (bg) { ctx.globalAlpha = .28; const k = Math.max(W0 / bg.width, H0 / bg.height); ctx.drawImage(bg, (W0 - bg.width * k) / 2, (H0 - bg.height * k) / 2, bg.width * k, bg.height * k); ctx.globalAlpha = 1; }
+  ctx.strokeStyle = "#d9a93a"; ctx.lineWidth = 6; ctx.strokeRect(14, 14, W0 - 28, H0 - 28); ctx.strokeStyle = "#d9a93a55"; ctx.lineWidth = 2; ctx.strokeRect(28, 28, W0 - 56, H0 - 56);
+  const fit = (t, mw) => { t = String(t); while (ctx.measureText(t).width > mw && t.length > 1) t = t.slice(0, -2) + "…"; return t; };
+  const T = (t, x, y, font, color, align = "left", mw = 0) => { ctx.font = font; ctx.fillStyle = color; ctx.textAlign = align; ctx.fillText(mw ? fit(t, mw) : t, x, y); };
+  const GO = "#ffcf5a", WH = "#ffffff", MU = "#a9b8e6";
+  // cabecera
+  if (mas) { ctx.save(); ctx.beginPath(); ctx.roundRect(W0 - 300, 50, 240, 240, 28); ctx.clip(); ctx.drawImage(mas, W0 - 300, 50, 240, 240); ctx.restore(); ctx.strokeStyle = "#d9a93a"; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(W0 - 300, 50, 240, 240, 28); ctx.stroke(); }
+  T("ROSTER · CWL", 70, 108, `800 34px ${F}`, GO); T(`Ronda ${r.round}`, 70, 186, `800 72px ${F}`, WH);
+  T(`vs ${r.opp.name}`, 70, 252, `800 44px ${F}`, GO, "left", 680);
+  const ts = Date.parse(r.start), when = Number.isFinite(ts) ? (r.state === "preparation" ? "Batalla: " : "Inicio: ") + stamp(r.start) : "";
+  T([when, `${r.team_size || n} vs ${r.team_size || n}`].filter(Boolean).join(" · "), 70, 302, `600 28px ${F}`, MU, "left", 700);
+  // cabeceras de columnas
+  const cx = [70, 560], cw = 450;
+  [["Arepa con queso", "#7fb2ff"], [r.opp.name, "#ff8a7a"]].forEach(([t, col], i) => { ctx.fillStyle = col + "26"; ctx.fillRect(cx[i], 332, cw, 48); T(t, cx[i] + cw / 2, 366, `800 28px ${F}`, col, "center", cw - 20); });
+  const mx = s => Math.max(0, ...s.map(p => p.th || 0)), tA = mx(A), tO = mx(O);
+  const side = (arr, i, t, col) => arr.forEach((p, k) => {
+    const y = top0 + k * RH, x = cx[i];
+    ctx.fillStyle = k % 2 ? "#ffffff0d" : "#ffffff17"; ctx.fillRect(x, y, cw, RH - 4);
+    const fs = n > 15 ? 26 : 30;
+    T(String(p.pos ?? k + 1), x + 40, y + RH / 2 + 10, `800 ${fs}px ${F}`, MU, "center");
+    T(`TH${p.th ?? "?"}`, x + 84, y + RH / 2 + 10, `800 ${fs}px ${F}`, p.th && p.th === t ? GO : col, "left");
+    T(p.name, x + 186, y + RH / 2 + 10, `700 ${fs}px ${F}`, WH, "left", cw - 200);
+    if (p.th && p.th === t) T("★", x + cw - 22, y + RH / 2 + 10, `800 ${fs}px ${F}`, GO, "right");
+  });
+  side(A, 0, tA, "#9ec5ff"); side(O, 1, tO, "#ffb0a4");
+  // pie: resumen de TH
+  let y = top0 + n * RH + 30;
+  const cnt = (s, t) => s.filter(p => p.th === t).length, levels = [...new Set([...A, ...O].map(p => p.th).filter(Boolean))].sort((a, b) => b - a);
+  const avg = s => { const k = s.filter(p => p.th); return k.length ? fmt(k.reduce((x, p) => x + p.th, 0) / k.length, 2) : "—"; };
+  T(levels.map(t => `TH${t}: ${cnt(A, t)} vs ${cnt(O, t)}`).join("   ·   "), W0 / 2, y + 10, `700 26px ${F}`, WH, "center", W0 - 120);
+  T(`TH promedio: ${avg(A)} (nosotros) vs ${avg(O)} (rival)`, W0 / 2, y + 58, `700 28px ${F}`, GO, "center", W0 - 120);
+  T("★ = TH más alto de su lado · Arepa con queso · Clan Stats", W0 / 2, H0 - 56, `600 22px ${F}`, MU, "center");
+}
+document.addEventListener("click", async e => {
+  const b = e.target.closest("#rosShareBtn, #rosDlBtn"); if (!b) return;
+  const msg = document.getElementById("rosMsg"), say = t => { msg.textContent = t; }, r = lnPick(), name = `arepa-con-queso-roster-ronda-${r.round}-vs-${slug(r.opp.name)}.png`;
+  try {
+    const blob = await new Promise(res => document.getElementById("rosterCanvas").toBlob(res, "image/png")), file = new File([blob], name, {type: "image/png"});
+    if (b.id === "rosShareBtn" && navigator.canShare && navigator.canShare({files: [file]})) { await navigator.share({files: [file], title: `Roster ronda ${r.round} vs ${r.opp.name}`}); return; }
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    say(b.id === "rosShareBtn" ? "Este navegador no puede compartir archivos: se descargó el PNG para que lo envíes." : "PNG descargado.");
+  } catch (err) { if (err && err.name !== "AbortError") say("No se pudo completar la acción. Intenta con «Descargar PNG»."); }
+});
 document.addEventListener("click", e => { const b = e.target.closest("[data-lnr]"); if (!b) return; state.lnRound = +b.dataset.lnr; render({quiet: true}); });
 
 /* ---------- Resumen de temporada CWL para compartir ---------- */
@@ -1734,6 +1799,7 @@ function render(opts = {}) {
   if (state.tab === "perfil") bindChart();
   if (state.tab === "cwl") drawShare();
   if (state.tab === "guerras") drawWarShare();
+  drawRoster();
   if (!quiet) { countUp(v); celebrate(v); }
 }
 
