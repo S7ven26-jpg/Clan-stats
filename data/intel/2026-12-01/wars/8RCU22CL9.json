@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RCU22CL9",
+ "round": 2,
+ "state": "preparation",
+ "start": "2026-12-03T18:49:00Z",
+ "end": "2026-12-04T18:49:00Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#QR280929",
+  "name": "THE SECOND FORT",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#L0VG88LC0",
+    "name": "SATAN",
+    "th": 16,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#9YLLQPGL2",
+    "name": "DANGEROUS ATIF",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#2V00CPY8C",
+    "name": "NitYam",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#9UP8JCCLV",
+    "name": "APJ INDIA 1947",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8CY92PLPG",
+    "name": "Abhoy",
+    "th": 16,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#2VJ09YRR9",
+    "name": "Bagdadi",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#8QV9LVP0R",
+    "name": "Rahul",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#2QPVYVL8P",
+    "name": "Slim Nashedi",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#9LVV282LG",
+    "name": "प्रणव",
+    "th": 16,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#YL90PPGY8",
+    "name": "$idhu",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#2VL0YQCRR",
+    "name": "baba ji",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#8UR8GYVPQ",
+    "name": "ghost",
+    "th": 15,
+    "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#GG8YP8QQ8",
+    "name": "sopho",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#P098VU2CG",
+    "name": "SWASTIK",
+    "th": 17,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#QU9VYRC0G",
+    "name": "King",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#VQC82VCY",
+  "name": "Реал 05",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#PG920QVQG",
+    "name": "Samira 05",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#LUYPGV98G",
+    "name": "Билал Вацал",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QJGGQVPPG",
+    "name": "ХИЩНИК 2",
+    "th": 18,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#9RRL9GP8J",
+    "name": "анжи",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#YVLV9YJLP",
+    "name": "ХАЛК 2018",
+    "th": 18,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#L00CGUVGY",
+    "name": "R_o_m_a`",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#PCP9882V0",
+    "name": "Анжи сила",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#GJCR98R0R",
+    "name": "Ганц",
+    "th": 19,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0U9CJ0UG",
+    "name": "Хищник",
+    "th": 18,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8JGCR880U",
+    "name": "RIZA>05",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QRYJY0YJY",
+    "name": "Рамазан 2025",
+    "th": 18,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#Q2LPP9908",
+    "name": "самурай",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#YGYUJLPGC",
+    "name": "nizam",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#GRL8UPLPV",
+    "name": "волк",
+    "th": 18,
+    "pos": 25,
+    "attacks": []
+   },
+   {
+    "tag": "#8PJCUJJC0",
+    "name": "АББАСС",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RCU22J2V",
+ "round": 2,
+ "state": "preparation",
+ "start": "2026-12-03T18:49:00Z",
+ "end": "2026-12-04T18:49:00Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#9RCU8VC0",
+  "name": "Dragon boys",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#2CVRRP8QJ",
+    "name": "Mariska",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#RPLU0PGY",
+    "name": "$--djayro--$",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#2889PC89C",
+    "name": "jelle",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#PYYR2V90",
+    "name": "Poppetje1",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#20QY2UYQ2",
+    "name": "boboss",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#YPUULCPP0",
+    "name": "JTMinimax",
+    "th": 19,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#RQRUC0LU",
+    "name": "♾️DRIVER♾️",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2Y2LYLVJG",
+    "name": "probo123",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#R2GGCQUG",
+    "name": "Thierry. M.",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#22UY0CRRV",
+    "name": "Robin M",
+    "th": 19,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#9JUCCVULC",
+    "name": "Thierry 4",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#29PUU9LVP",
+    "name": "Bastiaan",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#2U9VU2L2L",
+    "name": "CL0WN",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9L2Y8CJ",
+    "name": "joeri",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#LJR0JR9UG",
+    "name": "DeBrugH",
+    "th": 19,
+    "pos": 22,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#2CUC0GU29",
+  "name": "LİDERLER",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#LJ02YLY9",
+    "name": "AmIMad",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#G2GLLLC9P",
+    "name": "sorrybro",
+    "th": 17,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#8CVQPY0L8",
+    "name": "BEŞİKTAŞ",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R2JYYUUJ9",
+    "name": "TÜĞBAA",
+    "th": 16,
+    "pos": 26,
+    "attacks": []
+   },
+   {
+    "tag": "#22UV8GVLR",
+    "name": "Bilge Kağan",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0QCR9LQY",
+    "name": "☠️JØ₭ɆⱤ☠️",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#LY88VY8QQ",
+    "name": "Eyyuup",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#GQLQL8LJY",
+    "name": "MAESTRO",
+    "th": 16,
+    "pos": 22,
+    "attacks": []
+   },
+   {
+    "tag": "#G99L2YV0U",
+    "name": "donor",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#R9CG2P8R8",
+    "name": "karizmatik",
+    "th": 16,
+    "pos": 27,
+    "attacks": []
+   },
+   {
+    "tag": "#YY2YJ9LVP",
+    "name": "ridvan67",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#PQRCYQYV9",
+    "name": "Tolgahan",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9JYGUJ99",
+    "name": "♟C҉A҉V҉R҉E҉S҉҉",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QP0U0PCRV",
+    "name": "SoYuTcA",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#YGV8URV9P",
+    "name": "YUSUF EMİR",
+    "th": 18,
+    "pos": 8,
+    "attacks": []
+   }
+  ]
+ }
+}

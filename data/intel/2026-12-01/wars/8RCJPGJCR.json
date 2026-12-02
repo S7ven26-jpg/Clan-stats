@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RCJPGJCR",
  "round": 1,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-02T18:29:12Z",
  "end": "2026-12-03T18:29:12Z",
  "team_size": 15,
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 4,
+  "destruction": 9.4,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -37,7 +37,15 @@
     "name": "APJ INDIA 1947",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#2U9VU2L2L",
+      "stars": 2,
+      "destruction": 68,
+      "duration": 116
+     }
+    ]
    },
    {
     "tag": "#8CY92PLPG",
@@ -79,7 +87,15 @@
     "name": "$idhu",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#9JUCCVULC",
+      "stars": 2,
+      "destruction": 73,
+      "duration": 157
+     }
+    ]
    },
    {
     "tag": "#2VL0YQCRR",
@@ -121,8 +137,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 16,
+  "destruction": 39.27,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -164,14 +180,30 @@
     "name": "JTMinimax",
     "th": 19,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#L0VG88LC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 105
+     }
+    ]
    },
    {
     "tag": "#9U0P9GJ0C",
     "name": "joeri 3.0",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#9LVV282LG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -192,14 +224,30 @@
     "name": "Thierry. M.",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#2VL0YQCRR",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
     "name": "Thierry 4",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#YL90PPGY8",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#29PUU9LVP",
@@ -220,14 +268,30 @@
     "name": "joeri",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QU9VYRC0G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
     "name": "DeBrugH",
     "th": 19,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#8UR8GYVPQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 82
+     }
+    ]
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RCJPGU2V",
  "round": 1,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-02T18:29:12Z",
  "end": "2026-12-03T18:29:12Z",
  "team_size": 15,
@@ -21,7 +21,7 @@
    {
     "tag": "#P82RQJU99",
     "name": "♥ Dilla_96 ♥",
-    "th": 18,
+    "th": 19,
     "pos": 12,
     "attacks": []
    },
@@ -77,7 +77,7 @@
    {
     "tag": "#8CYRR0JG0",
     "name": "putra",
-    "th": 18,
+    "th": 19,
     "pos": 10,
     "attacks": []
    },
@@ -98,7 +98,7 @@
    {
     "tag": "#VL9PLJGC",
     "name": "Batosai",
-    "th": 18,
+    "th": 19,
     "pos": 17,
     "attacks": []
    },

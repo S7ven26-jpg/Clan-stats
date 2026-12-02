@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RCU22UJQ",
+ "round": 2,
+ "state": "preparation",
+ "start": "2026-12-03T18:49:02Z",
+ "end": "2026-12-04T18:49:02Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#29LCLGYU9",
+  "name": "LINGKAR TIMUR",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#8QUGL2Q2P",
+    "name": "Dukun Cabul",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P82RQJU99",
+    "name": "♥ Dilla_96 ♥",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#R00U8VY",
+    "name": "guitar",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#20RYR8Q9Y",
+    "name": "Miqo",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R0VLY0L0",
+    "name": "Ferdy™",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#CVVUJCUU",
+    "name": "Kwei Cheng",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#VL8CV98Y",
+    "name": "FIRMAN FLN",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#RV9PQQ9V",
+    "name": "Princess⚪Kanaya",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#Y2J9V2JQR",
+    "name": "Tukang Suntik",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8CYRR0JG0",
+    "name": "putra",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#2L222P2GU",
+    "name": "doeloer dewe",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#QQPUYJQGY",
+    "name": "Nicky Shinten",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#VL9PLJGC",
+    "name": "Batosai",
+    "th": 19,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#L2PYJQQG2",
+    "name": "Najma",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#9JVJ0G0JU",
+    "name": "WEWE GOMBEL",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#J0L2VQYC",
+  "name": "HUNTER GUYS",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#QLUPYJ02",
+    "name": "andreas",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#QU8G9V8V",
+    "name": "Portgas D Ace",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#8GVLQUGL2",
+    "name": "BauerOfEvil",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#8UYYGRUC",
+    "name": "Blut Phil",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#PCR0GL28",
+    "name": "Julian",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#L2CPLVYVC",
+    "name": "Rudi A4",
+    "th": 19,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#YQU999U9",
+    "name": "FloWack23",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#P2LJJRVYU",
+    "name": "Markus",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#GJUPLGPGR",
+    "name": "dikdik",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#QVYCQ89CP",
+    "name": "RainerWingla",
+    "th": 19,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#QYQ9LVYVR",
+    "name": "JohnausLissabon",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#P2QJUGJ0C",
+    "name": "$Compton$",
+    "th": 19,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#9QJ0LGP2P",
+    "name": "Chase",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#P8UCJ09VR",
+    "name": "PaiiinZz",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#82Q0PGV8G",
+    "name": "Andiiii",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   }
+  ]
+ }
+}

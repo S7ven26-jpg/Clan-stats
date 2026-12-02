@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RCJPGVL9",
  "round": 1,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-02T18:29:14Z",
  "end": "2026-12-03T18:29:14Z",
  "team_size": 15,
@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 6,
+  "destruction": 13.33,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -143,7 +143,15 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 59
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",
@@ -213,7 +221,15 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#P8UCJ09VR",

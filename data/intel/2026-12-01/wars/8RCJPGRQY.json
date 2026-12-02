@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RCJPGRQY",
  "round": 1,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-02T18:29:10Z",
  "end": "2026-12-03T18:29:10Z",
  "team_size": 15,
@@ -89,17 +89,17 @@
     "attacks": []
    },
    {
+    "tag": "#R2RV2RRV0",
+    "name": "Greeyhawk_Jr",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
     "tag": "#QUC2L8QRP",
     "name": "pipemono",
     "th": 17,
     "pos": 8,
-    "attacks": []
-   },
-   {
-    "tag": "#GCQRV9U0R",
-    "name": "martin",
-    "th": 16,
-    "pos": 16,
     "attacks": []
    },
    {
@@ -121,8 +121,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 12,
+  "destruction": 26.67,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -157,21 +157,45 @@
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#Y0QCR9LQY",
     "name": "☠️JØ₭ɆⱤ☠️",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#LY88VY8QQ",
     "name": "Eyyuup",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#GQLQL8LJY",
@@ -185,7 +209,15 @@
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",

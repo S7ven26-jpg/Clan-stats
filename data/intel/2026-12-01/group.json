@@ -1,6 +1,6 @@
 {
  "season": "2026-12-01",
- "state": "preparation",
+ "state": "inWar",
  "our_tag": "#2RP29GPCG",
  "clans": [
   {
@@ -1420,7 +1420,12 @@
    "#8RCJPGVL9",
    "#8RCJPGU2V"
   ],
-  [],
+  [
+   "#8RCU22GCR",
+   "#8RCU22J2V",
+   "#8RCU22CL9",
+   "#8RCU22UJQ"
+  ],
   [],
   [],
   [],
