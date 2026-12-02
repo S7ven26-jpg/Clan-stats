@@ -47,6 +47,13 @@
     "attacks": []
    },
    {
+    "tag": "#2VJ09YRR9",
+    "name": "Bagdadi",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
     "tag": "#8QV9LVP0R",
     "name": "Rahul",
     "th": 19,
@@ -86,13 +93,6 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
-   },
-   {
-    "tag": "#YP0R2UL8J",
-    "name": "Kalia",
-    "th": 19,
-    "pos": 2,
     "attacks": []
    },
    {

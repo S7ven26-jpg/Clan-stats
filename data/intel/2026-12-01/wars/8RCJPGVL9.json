@@ -160,10 +160,10 @@
     "attacks": []
    },
    {
-    "tag": "#9YYRC9YVU",
-    "name": "Langhals",
-    "th": 17,
-    "pos": 32,
+    "tag": "#L2CPLVYVC",
+    "name": "Rudi A4",
+    "th": 19,
+    "pos": 15,
     "attacks": []
    },
    {
@@ -202,6 +202,13 @@
     "attacks": []
    },
    {
+    "tag": "#P2QJUGJ0C",
+    "name": "$Compton$",
+    "th": 19,
+    "pos": 14,
+    "attacks": []
+   },
+   {
     "tag": "#9QJ0LGP2P",
     "name": "Chase",
     "th": 19,
@@ -213,13 +220,6 @@
     "name": "PaiiinZz",
     "th": 19,
     "pos": 10,
-    "attacks": []
-   },
-   {
-    "tag": "#PVVPPPCR9",
-    "name": "marcäl",
-    "th": 17,
-    "pos": 26,
     "attacks": []
    },
    {
