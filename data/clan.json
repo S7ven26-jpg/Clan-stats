@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88000,
- "bb_points": 28824,
+ "bb_points": 28817,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 222,
-   "trophies": 467,
+   "trophies": 506,
    "bb_trophies": 3935,
    "rank": 1,
    "donations": 0,
@@ -114,7 +114,7 @@
    "bb_trophies": 4791,
    "rank": 4,
    "donations": 0,
-   "received": 55,
+   "received": 95,
    "league": "Titan League I"
   },
   {
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 42,
+   "trophies": 53,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 0,
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 17,
    "exp": 188,
-   "trophies": 309,
+   "trophies": 327,
    "bb_trophies": 2868,
    "rank": 17,
    "donations": 0,
@@ -319,9 +319,9 @@
    "th": 16,
    "exp": 174,
    "trophies": 0,
-   "bb_trophies": 2813,
+   "bb_trophies": 2787,
    "rank": 20,
-   "donations": 0,
+   "donations": 40,
    "received": 0,
    "league": "Unranked"
   },
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-02T07:38:41Z"
+ "fetched": "2026-12-02T12:32:49Z"
 }
