@@ -401,6 +401,108 @@ def collect_scout():
     print(f"Scouting: {len(clans)} clanes guardados para {season}.")
 
 
+INTEL_MAX_PLAYERS = 60      # perfiles de jugador nuevos por ejecucion (el resto se completa en las siguientes, cada 20 min)
+INTEL_PLAYER_DAYS = 7       # un perfil se refresca como mucho cada 7 dias
+
+
+def _compact_player(p):
+    home = lambda lst: [{"name": x.get("name"), "level": x.get("level"), "max": x.get("maxLevel")}
+                        for x in (lst or []) if x.get("village", "home") == "home"]
+    wll = next((a.get("value") for a in p.get("achievements", []) if a.get("name") == "War League Legend"), None)
+    return {
+        "name": p.get("name"), "th": p.get("townHallLevel"), "trophies": p.get("trophies"),
+        "war_stars": p.get("warStars"), "attack_wins": p.get("attackWins"), "defense_wins": p.get("defenseWins"),
+        "war_pref": p.get("warPreference"), "cwl_stars_total": wll,
+        "heroes": home(p.get("heroes")), "equipment": home(p.get("heroEquipment")),
+        "fetched": _now(),
+    }
+
+
+def _compact_log(items):
+    out = []
+    for i in items or []:
+        c, o = i.get("clan") or {}, i.get("opponent") or {}
+        out.append({
+            "end": iso(i.get("endTime")), "result": i.get("result"), "team_size": i.get("teamSize"),
+            "per_member": i.get("attacksPerMember"),
+            "stars": c.get("stars"), "destruction": c.get("destructionPercentage"), "attacks": c.get("attacks"),
+            "opp_stars": o.get("stars"), "opp_destruction": o.get("destructionPercentage"),
+        })
+    return out
+
+
+def collect_intel():
+    """Inteligencia CWL: archiva TODAS las guerras del grupo (los 8 clanes, no solo las nuestras),
+    los perfiles de los jugadores de los 8 clanes y el registro de guerras de cada clan.
+    Se guarda en data/intel/<temporada>/ y data/intel/players.json. Solo gasta consultas en lo que aun no esta cerrado."""
+    g = api_get(f"/clans/{enc(CLAN)}/currentwar/leaguegroup")
+    if not g or not g.get("clans"):
+        print("Intel: no hay grupo de CWL ahora mismo.")
+        return
+    season = g.get("season") or datetime.now(timezone.utc).strftime("%Y-%m")
+    base = DATA / "intel" / season
+    rounds = [[wt for wt in (r.get("warTags") or []) if wt and wt != "#0"] for r in g.get("rounds", [])]
+    clans = [{"tag": c["tag"], "name": c.get("name"), "level": c.get("clanLevel"),
+              "badge": (c.get("badgeUrls") or {}).get("large"),
+              "members": [{"tag": m["tag"], "name": m.get("name"), "th": m.get("townHallLevel") or 0} for m in c.get("members", [])]}
+             for c in g["clans"]]
+    save_json(base / "group.json", {"season": season, "state": g.get("state"), "our_tag": CLAN, "clans": clans, "rounds": rounds})
+
+    # 1) todas las guerras del grupo
+    new_wars = 0
+    for idx, tags in enumerate(rounds, 1):
+        for wt in tags:
+            path = base / "wars" / f"{wt.lstrip('#')}.json"
+            if is_final(path):
+                continue
+            raw = api_get(f"/clanwarleagues/wars/{enc(wt)}")
+            if not raw or raw.get("state") in (None, "notInWar"):
+                continue
+            a, b = raw.get("clan", {}), raw.get("opponent", {})
+            rec = {"war_tag": wt, "round": idx, "state": raw.get("state"), "start": iso(raw.get("startTime")),
+                   "end": iso(raw.get("endTime")), "team_size": raw.get("teamSize"),
+                   "a": norm_side(a), "b": norm_side(b)}
+            if save_json(path, rec):
+                new_wars += 1
+
+    # 2) registro de guerras de cada clan (una vez por temporada)
+    lp = base / "warlog.json"
+    logs = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
+    for c in clans:
+        if c["tag"] in logs:
+            continue
+        try:
+            r = api_get(f"/clans/{enc(c['tag'])}/warlog?limit=30")
+            logs[c["tag"]] = {"public": True, "items": _compact_log((r or {}).get("items"))} if r is not None else {"public": False, "items": []}
+        except ApiError as e:
+            if e.code != 403:
+                raise
+            logs[c["tag"]] = {"public": False, "items": []}      # registro privado
+    save_json(lp, logs)
+
+    # 3) perfiles de los jugadores de los 8 clanes
+    pp = DATA / "intel" / "players.json"
+    players = json.loads(pp.read_text(encoding="utf-8")) if pp.exists() else {}
+    now = datetime.now(timezone.utc)
+    def stale(t):
+        rec = players.get(t)
+        return not rec or (now - _utc(rec["fetched"])).days >= INTEL_PLAYER_DAYS
+    todo = [m["tag"] for c in clans for m in c["members"] if stale(m["tag"])][:INTEL_MAX_PLAYERS]
+    got = 0
+    for t in todo:
+        try:
+            r = api_get(f"/players/{enc(t)}")
+        except ApiError as e:
+            print(f"Intel: jugador {t} omitido ({e}).")
+            continue
+        if r:
+            players[t] = _compact_player(r)
+            got += 1
+    if got:
+        save_json(pp, players)
+    print(f"Intel {season}: {new_wars} guerra(s) nuevas/actualizadas, {got} perfil(es) guardados, {sum(1 for c in clans for m in c['members'] if stale(m['tag']))} pendientes.")
+
+
 def collect_clan():
     """Ficha de nuestro clan: GET /clans/{tag} (1 consulta). Se refresca cada 3 h o si cambia la plantilla."""
     path = DATA / "clan.json"
@@ -492,7 +594,7 @@ def main():
                     file=sys.stderr,
                 )
     # extras: si fallan, solo avisan (no marcan el workflow en rojo)
-    for fn in (collect_capital, collect_contrib, collect_scout, collect_clan, collect_history):
+    for fn in (collect_capital, collect_contrib, collect_scout, collect_intel, collect_clan, collect_history):
         try:
             fn()
         except ApiError as e:
