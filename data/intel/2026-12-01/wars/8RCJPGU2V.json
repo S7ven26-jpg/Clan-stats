@@ -125,13 +125,6 @@
   "destruction": 0,
   "members": [
    {
-    "tag": "#82V280JJU",
-    "name": "БРОДЯГА АВАРЕЦ.",
-    "th": 18,
-    "pos": 7,
-    "attacks": []
-   },
-   {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
@@ -181,6 +174,13 @@
     "attacks": []
    },
    {
+    "tag": "#GJCR98R0R",
+    "name": "Ганц",
+    "th": 19,
+    "pos": 16,
+    "attacks": []
+   },
+   {
     "tag": "#Y0U9CJ0UG",
     "name": "Хищник",
     "th": 18,
@@ -216,10 +216,10 @@
     "attacks": []
    },
    {
-    "tag": "#2R00L289Y",
-    "name": "мага",
+    "tag": "#GRL8UPLPV",
+    "name": "волк",
     "th": 18,
-    "pos": 14,
+    "pos": 25,
     "attacks": []
    },
    {
