@@ -1,5 +1,5 @@
 {
- "clan_members": 35,
+ "clan_members": 36,
  "members": [
   {
    "tag": "#2Q0V908P",
@@ -62,6 +62,11 @@
    "contributed": 548345
   },
   {
+   "tag": "#GRG9V2YCG",
+   "name": "Siegfried",
+   "contributed": 386324
+  },
+  {
    "tag": "#GRGPG228C",
    "name": "diego29",
    "contributed": 214271
@@ -89,7 +94,7 @@
   {
    "tag": "#P0YRJCV",
    "name": "S7ven26",
-   "contributed": 1314146
+   "contributed": 1336875
   },
   {
    "tag": "#PVJJGC8GY",
@@ -177,5 +182,5 @@
    "contributed": 1344605
   }
  ],
- "fetched": "2026-12-02T21:22:01Z"
+ "fetched": "2026-12-02T23:30:41Z"
 }

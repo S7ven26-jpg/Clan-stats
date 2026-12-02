@@ -4,8 +4,8 @@
  "description": "Clan Activo y amigable. Buscamos gente activa para guerra y subir de rango en liga de clanes . Si sos respetuoso , buena onda y competivo no dudes en unirte 💪🏽💪🏽",
  "type": "open",
  "level": 14,
- "points": 88000,
- "bb_points": 28835,
+ "points": 89000,
+ "bb_points": 29050,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 520,
+   "trophies": 755,
    "bb_trophies": 3935,
    "rank": 1,
    "donations": 15,
@@ -88,7 +88,7 @@
    "bb_trophies": 3800,
    "rank": 2,
    "donations": 441,
-   "received": 1005,
+   "received": 1094,
    "league": "Titan League I"
   },
   {
@@ -100,7 +100,7 @@
    "trophies": 456,
    "bb_trophies": 2486,
    "rank": 3,
-   "donations": 1049,
+   "donations": 1162,
    "received": 208,
    "league": "Unranked"
   },
@@ -295,7 +295,7 @@
    "trophies": 322,
    "bb_trophies": 3345,
    "rank": 18,
-   "donations": 694,
+   "donations": 806,
    "received": 415,
    "league": "Unranked"
   },
@@ -303,13 +303,13 @@
    "tag": "#LCUVG0202",
    "name": "JTRC",
    "role": "member",
-   "th": 17,
+   "th": 18,
    "exp": 184,
-   "trophies": 128,
+   "trophies": 198,
    "bb_trophies": 3423,
    "rank": 19,
-   "donations": 505,
-   "received": 664,
+   "donations": 535,
+   "received": 830,
    "league": "Unranked"
   },
   {
@@ -352,6 +352,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GRG9V2YCG",
+   "name": "Siegfried",
+   "role": "member",
+   "th": 16,
+   "exp": 118,
+   "trophies": 27,
+   "bb_trophies": 2146,
+   "rank": 23,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GQQ90LY0V",
    "name": "Daark1",
    "role": "member",
@@ -359,7 +372,7 @@
    "exp": 119,
    "trophies": 0,
    "bb_trophies": 1327,
-   "rank": 23,
+   "rank": 24,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -372,7 +385,7 @@
    "exp": 143,
    "trophies": 0,
    "bb_trophies": 2620,
-   "rank": 24,
+   "rank": 25,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -385,7 +398,7 @@
    "exp": 135,
    "trophies": 95,
    "bb_trophies": 2470,
-   "rank": 25,
+   "rank": 26,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -398,7 +411,7 @@
    "exp": 101,
    "trophies": 11,
    "bb_trophies": 2107,
-   "rank": 26,
+   "rank": 27,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -411,7 +424,7 @@
    "exp": 127,
    "trophies": 28,
    "bb_trophies": 2281,
-   "rank": 27,
+   "rank": 28,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -424,7 +437,7 @@
    "exp": 152,
    "trophies": 0,
    "bb_trophies": 2600,
-   "rank": 28,
+   "rank": 29,
    "donations": 0,
    "received": 0,
    "league": "Master League III"
@@ -437,7 +450,7 @@
    "exp": 102,
    "trophies": 0,
    "bb_trophies": 2348,
-   "rank": 29,
+   "rank": 30,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -450,7 +463,7 @@
    "exp": 113,
    "trophies": 0,
    "bb_trophies": 2400,
-   "rank": 30,
+   "rank": 31,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -463,7 +476,7 @@
    "exp": 72,
    "trophies": 0,
    "bb_trophies": 2060,
-   "rank": 31,
+   "rank": 32,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -476,7 +489,7 @@
    "exp": 100,
    "trophies": 0,
    "bb_trophies": 2128,
-   "rank": 32,
+   "rank": 33,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -489,7 +502,7 @@
    "exp": 130,
    "trophies": 0,
    "bb_trophies": 1621,
-   "rank": 33,
+   "rank": 34,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -502,7 +515,7 @@
    "exp": 134,
    "trophies": 0,
    "bb_trophies": 2727,
-   "rank": 34,
+   "rank": 35,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -515,11 +528,11 @@
    "exp": 138,
    "trophies": 0,
    "bb_trophies": 2213,
-   "rank": 35,
+   "rank": 36,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-02T21:22:03Z"
+ "fetched": "2026-12-02T23:30:42Z"
 }

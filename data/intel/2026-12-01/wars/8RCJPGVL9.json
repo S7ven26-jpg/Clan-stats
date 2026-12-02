@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 21,
+  "destruction": 51.87,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -180,7 +180,15 @@
     "name": "Rudi A4",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#YQU999U9",
@@ -194,7 +202,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#PPPUY8CR2",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",
@@ -252,14 +268,30 @@
     "name": "PaiiinZz",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#8R8R8V8PJ",
+      "stars": 1,
+      "destruction": 81,
+      "duration": 101
+     }
+    ]
    },
    {
     "tag": "#82Q0PGV8G",
     "name": "Andiiii",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#2V9GYUJPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    }
   ]
  }
