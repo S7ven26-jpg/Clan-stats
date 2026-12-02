@@ -1,6 +1,616 @@
 {
   "_como_editar": "Cada TH vive en armies['<nivel>']. Para añadir un TH nuevo, agrega otro bloque con la misma forma (th, fuente, confianzaIDs, ejercitos). Los nombres en null se muestran como 'Tropa #ID'.",
   "armies": {
+    "19": {
+      "th": 19,
+      "fuente": {
+        "canal": "Style_CC",
+        "video": "https://www.youtube.com/watch?v=LCmlliGde9U",
+        "nota": "Dar crédito al canal en la web. Los resúmenes salen del transcript automático del video."
+      },
+      "ejercitos": [
+        {
+          "id": "super-boleros",
+          "orden": 1,
+          "nombre": "Super Boleros (Queen Walk)",
+          "etiquetas": [
+            "meta",
+            "guerra"
+          ],
+          "resumen": "El ejército terrestre más fuerte en TH19 según el video: caminata de la Archer Queen con Monolith Arrow y Super Bowlers que cruzan la aldea con la Heroic Torch. Sin escuadrones.",
+          "comoUsarlo": [
+            "Empieza con la caminata de la Archer Queen (medusa de mascota, Monolith Arrow y Giant Arrow; la Monolith Arrow es imprescindible). Acompáñala con un Ice Golem, el esqueleto de distracción, una Rage y la doble Invisibility.",
+            "Su objetivo no siempre es quitar las mejores defensas: muchas veces es abrir un camino claro, a menudo desde el lado opuesto al Ayuntamiento. Alarga su uso lo que puedas y haz Recall si recibe mucho daño.",
+            "El Barbarian King y el Dragon Duke cortan el embudo y abren hacia el compartimento de la torre vengativa o similar.",
+            "Entran el Golem de tanque, los Super Bowlers, la Archer Queen, el Grand Warden y el Troop Launcher; la doble Valkyrie y el Baby Dragon sirven para el castillo rival.",
+            "Primera Rage para entrar al compartimento central, Totem para el Log Launcher y la torre vengativa, y Eternal Tome con Heroic Torch para cruzar la aldea de lado a lado con la última Rage.",
+            "Los Ice Golems del castillo congelan la zona final; completa con Totem, Freeze y el stun del Dragon Duke. Exige algo más de calidad que los otros dos, pero es muy efectivo."
+          ],
+          "heroes": [
+            {
+              "nombre": "Barbarian King",
+              "equipoSegunVideo": [
+                "Spiky Ball",
+                "Snake Bracelet"
+              ]
+            },
+            {
+              "nombre": "Archer Queen",
+              "equipoSegunVideo": [
+                "Monolith Arrow",
+                "Giant Arrow"
+              ],
+              "mascota": "Medusa"
+            },
+            {
+              "nombre": "Grand Warden",
+              "equipoSegunVideo": [
+                "Eternal Tome",
+                "Heroic Torch"
+              ],
+              "mascota": "Lagarto"
+            },
+            {
+              "nombre": "Dragon Duke",
+              "equipoSegunVideo": [
+                "Electro Fangs"
+              ],
+              "mascota": "Spirit Fox"
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 5,
+                "id": 7,
+                "nombre": "Healer",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 5,
+                "id": 80,
+                "nombre": "Super Bowler",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Archer",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 28,
+                "nombre": "Super Wall Breaker",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Ice Golem",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 12,
+                "nombre": "Valkyrie",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Wizard",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 97,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 91,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 188,
+                "nombre": "Sky Wagon",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 135,
+                "nombre": null,
+                "confianza": null
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 2,
+                "nombre": "Rage",
+                "confianza": "documentado"
+              },
+              {
+                "cantidad": 2,
+                "id": 35,
+                "nombre": "Invisibility",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 120,
+                "nombre": "Totem",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Poison",
+                "confianza": "documentado"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 4,
+                  "id": 58,
+                  "nombre": "Ice Golem",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 87,
+                  "nombre": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 1,
+                  "id": 188,
+                  "nombre": "Sky Wagon",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 53,
+                  "nombre": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 1,
+                  "id": 17,
+                  "nombre": "Skeleton",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 5,
+                  "nombre": "Freeze",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p9e14_32-1p11e16_48-2p7e4_19-7p10e56_59i1x87-1x188-4x58d1x53-1x17-1x5u3x1-3x28-3x5-2x58-5x7-5x80-1x97-1x23-2x12-1x82-2x6-1x91-1x188-1x135s2x35-3x2-2x120-1x9",
+          "banner": "th19/super-boleros.webp",
+          "bannerMovil": "3/2"
+        },
+        {
+          "id": "dragones-duque",
+          "orden": 2,
+          "nombre": "Dragones (Duque Dragón)",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "Caminata del Dragon Duke con Revenge Deck e Ice Block, y después spam de Dragones y Dragon Riders. Fácil de usar y muy efectiva. Sin escuadrones.",
+          "comoUsarlo": [
+            "Busca un buen valor de caminata del Dragon Duke (Revenge Deck, medusa de mascota) con Earthquake y Zap para eliminar un Air Sweeper que lo moleste; la Lightning se puede pedir al castillo si no la tienes al máximo.",
+            "Aguanta los Ice Block lo máximo posible para que reciba golpes de más defensas y devuelva más daño con el Revenge Deck. Elimina un compartimento lateral al Ayuntamiento para entrar luego directo.",
+            "La Royal Champion (Seeking Shield, Rocket Spear, Fénix) va en paralelo para ayudarle y limpiar otra sección; así, al revivir al Duque, irá hacia el centro.",
+            "Entran el Ice Hound de tanque, los Dragones y los Dragon Riders; el Minion Prince (Meteor Staff, Dark Orb) ralentiza las defensas y su habilidad es clave.",
+            "Totem o Freeze contra los guardianes rivales; el Grand Warden (modo aire, Eternal Tome y Healing Tome) con Rage.",
+            "Cuando caiga el Ayuntamiento usa Overgrowth, y combínalo con Revive del Duque. Los Super Balloons limpian la periferia."
+          ],
+          "heroes": [
+            {
+              "nombre": "Dragon Duke",
+              "equipoSegunVideo": [
+                "Revenge Deck"
+              ],
+              "mascota": "Medusa"
+            },
+            {
+              "nombre": "Minion Prince",
+              "equipoSegunVideo": [
+                "Meteor Staff",
+                "Dark Orb"
+              ]
+            },
+            {
+              "nombre": "Grand Warden",
+              "equipoSegunVideo": [
+                "Eternal Tome",
+                "Healing Tome"
+              ]
+            },
+            {
+              "nombre": "Royal Champion",
+              "equipoSegunVideo": [
+                "Seeking Shield",
+                "Rocket Spear"
+              ],
+              "mascota": "Fénix"
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 7,
+                "id": 8,
+                "nombre": "Dragon",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 6,
+                "id": 57,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 4,
+                "id": 65,
+                "nombre": "Dragon Rider",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 188,
+                "nombre": "Sky Wagon",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Archer",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 76,
+                "nombre": "Ice Hound",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 12,
+                "nombre": "Valkyrie",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 6,
+                "nombre": "Wizard",
+                "confianza": "media"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 109,
+                "nombre": "Ice Block",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Freeze",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 10,
+                "nombre": "Earthquake",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 0,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Rage",
+                "confianza": "documentado"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Poison",
+                "confianza": "documentado"
+              },
+              {
+                "cantidad": 1,
+                "id": 120,
+                "nombre": "Totem",
+                "confianza": "media"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 188,
+                  "nombre": "Sky Wagon",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 76,
+                  "nombre": "Ice Hound",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 8,
+                  "nombre": "Dragon",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 70,
+                  "nombre": "Overgrowth",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 98,
+                  "nombre": "Revive",
+                  "confianza": "media"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h7p11e60_52-6p17e49_43-2m1p16e4_34-4p4e6_13i1x76-1x8-2x188d1x70-1x98u2x1-1x76-7x8-4x65-1x23-6x57-1x12-1x6-3x188s1x10-1x0-3x109-1x2-1x9-1x120-2x5",
+          "banner": "th19/dragones-duque.webp",
+          "bannerMovil": "16/9"
+        },
+        {
+          "id": "super-yetis",
+          "orden": 3,
+          "nombre": "Super Yetis",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Spam fácil de Super Yetis entre el Dragon Duke y la Archer Queen. Más complicado en TH19 que antes, pero sigue siendo viable. Sin escuadrones.",
+          "comoUsarlo": [
+            "El Dragon Duke (Revenge Deck, Electro Fangs) limpia y embuda por un lateral; la Archer Queen con Sky Wagon va por el otro, tanqueada por un Golem y un esqueleto.",
+            "Usa Wall Breakers si necesitas abrir. Los Super Yetis entran entre la Queen y el Duque, muchas veces directo al Ayuntamiento y otras por el lateral.",
+            "Cuatro Revive: revive al Dragon Duke continuamente mientras entras al centro.",
+            "Freeze (triple) para el daño de salpicadura (Multi-Infernos, torres pirotécnicas) y Totem para los guardianes rivales.",
+            "Asegura que la Queen no muera y haga el mejor embudo. Si queda Totem o Veneno y no salió el castillo, úsalos en esa sección.",
+            "Lo ideal es acabar con el Duque, la Queen y algún Super Yeti vivos."
+          ],
+          "heroes": [
+            {
+              "nombre": "Barbarian King",
+              "equipoSegunVideo": [
+                "Earthquake Boots",
+                "Spiky Ball"
+              ],
+              "mascota": "Pangolín"
+            },
+            {
+              "nombre": "Archer Queen",
+              "equipoSegunVideo": [
+                "Espejo"
+              ],
+              "mascota": "Morsa"
+            },
+            {
+              "nombre": "Grand Warden",
+              "equipoSegunVideo": [
+                "Heroic Torch",
+                "Rage Gem"
+              ],
+              "mascota": "Lagarto"
+            },
+            {
+              "nombre": "Dragon Duke",
+              "equipoSegunVideo": [
+                "Revenge Deck",
+                "Electro Fangs"
+              ],
+              "mascota": "Fénix"
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 7,
+                "id": 147,
+                "nombre": "Super Yeti",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 4,
+                "id": 1,
+                "nombre": "Archer",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 123,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 2,
+                "id": 23,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 28,
+                "nombre": "Super Wall Breaker",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 58,
+                "nombre": "Ice Golem",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 97,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 12,
+                "nombre": "Valkyrie",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 135,
+                "nombre": null,
+                "confianza": null
+              },
+              {
+                "cantidad": 1,
+                "id": 188,
+                "nombre": "Sky Wagon",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 75,
+                "nombre": null,
+                "confianza": null
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 98,
+                "nombre": "Revive",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Freeze",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 58,
+                  "nombre": "Ice Golem",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "PEKKA",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 26,
+                  "nombre": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 1,
+                  "id": 188,
+                  "nombre": "Sky Wagon",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 87,
+                  "nombre": null,
+                  "confianza": null
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Totem",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 17,
+                  "nombre": "Skeleton",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Poison",
+                  "confianza": "documentado"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p8e14_8-1p9e39_48-2p7e19_24-7p4e59_60i2x58-1x9-1x26-1x188-1x87d1x17-1x9-2x120u4x1-1x28-1x58-7x147-1x97-2x123-2x23-1x12-1x135-1x188-1x75s4x98-3x5",
+          "banner": "th19/super-yetis.webp",
+          "bannerMovil": "3/2"
+        }
+      ]
+    },
     "18": {
       "th": 18,
       "fuente": {
