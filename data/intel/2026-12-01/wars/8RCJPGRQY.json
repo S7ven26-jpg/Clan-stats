@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RCJPGRQY",
+ "round": 1,
+ "state": "preparation",
+ "start": "2026-12-02T18:29:10Z",
+ "end": "2026-12-03T18:29:10Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#Q9LGCJRPY",
+    "name": "lucas 2",
+    "th": 19,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#Y8UQPVYQ",
+    "name": "Mucio_Avepa",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8CQQG8J88",
+    "name": "ZOM3R",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GVYPV8PJG",
+    "name": "lamb",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#PVJJGC8GY",
+    "name": "D1ZZZoe",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GCQRV9U0R",
+    "name": "martin",
+    "th": 16,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#2CUC0GU29",
+  "name": "LİDERLER",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#LJ02YLY9",
+    "name": "AmIMad",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#G2GLLLC9P",
+    "name": "sorrybro",
+    "th": 17,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#8CVQPY0L8",
+    "name": "BEŞİKTAŞ",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R2JYYUUJ9",
+    "name": "TÜĞBAA",
+    "th": 16,
+    "pos": 26,
+    "attacks": []
+   },
+   {
+    "tag": "#22UV8GVLR",
+    "name": "Bilge Kağan",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0QCR9LQY",
+    "name": "☠️JØ₭ɆⱤ☠️",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#LY88VY8QQ",
+    "name": "Eyyuup",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#GQLQL8LJY",
+    "name": "MAESTRO",
+    "th": 16,
+    "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#G99L2YV0U",
+    "name": "donor",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#R9CG2P8R8",
+    "name": "karizmatik",
+    "th": 16,
+    "pos": 27,
+    "attacks": []
+   },
+   {
+    "tag": "#PQRCYQYV9",
+    "name": "Tolgahan",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#RY229PQPY",
+    "name": "Fanta",
+    "th": 15,
+    "pos": 30,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9JYGUJ99",
+    "name": "♟C҉A҉V҉R҉E҉S҉҉",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QP0U0PCRV",
+    "name": "SoYuTcA",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#YGV8URV9P",
+    "name": "YUSUF EMİR",
+    "th": 18,
+    "pos": 8,
+    "attacks": []
+   }
+  ]
+ }
+}

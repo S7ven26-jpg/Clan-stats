@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RCJPGU2V",
+ "round": 1,
+ "state": "preparation",
+ "start": "2026-12-02T18:29:12Z",
+ "end": "2026-12-03T18:29:12Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#29LCLGYU9",
+  "name": "LINGKAR TIMUR",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#8QUGL2Q2P",
+    "name": "Dukun Cabul",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#P82RQJU99",
+    "name": "♥ Dilla_96 ♥",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#R00U8VY",
+    "name": "guitar",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#20RYR8Q9Y",
+    "name": "Miqo",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R0VLY0L0",
+    "name": "Ferdy™",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#CVVUJCUU",
+    "name": "Kwei Cheng",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#VL8CV98Y",
+    "name": "FIRMAN FLN",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#RV9PQQ9V",
+    "name": "Princess⚪Kanaya",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#Y2J9V2JQR",
+    "name": "Tukang Suntik",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#8CYRR0JG0",
+    "name": "putra",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#2L222P2GU",
+    "name": "doeloer dewe",
+    "th": 18,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#QQPUYJQGY",
+    "name": "Nicky Shinten",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#VL9PLJGC",
+    "name": "Batosai",
+    "th": 18,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#L2PYJQQG2",
+    "name": "Najma",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#9JVJ0G0JU",
+    "name": "WEWE GOMBEL",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#VQC82VCY",
+  "name": "Реал 05",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#82V280JJU",
+    "name": "БРОДЯГА АВАРЕЦ.",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#PG920QVQG",
+    "name": "Samira 05",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#LUYPGV98G",
+    "name": "Билал Вацал",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QJGGQVPPG",
+    "name": "ХИЩНИК 2",
+    "th": 18,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#9RRL9GP8J",
+    "name": "анжи",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#YVLV9YJLP",
+    "name": "ХАЛК 2018",
+    "th": 18,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#L00CGUVGY",
+    "name": "R_o_m_a`",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#PCP9882V0",
+    "name": "Анжи сила",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0U9CJ0UG",
+    "name": "Хищник",
+    "th": 18,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8JGCR880U",
+    "name": "RIZA>05",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QRYJY0YJY",
+    "name": "Рамазан 2025",
+    "th": 18,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#Q2LPP9908",
+    "name": "самурай",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#YGYUJLPGC",
+    "name": "nizam",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#2R00L289Y",
+    "name": "мага",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#8PJCUJJC0",
+    "name": "АББАСС",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   }
+  ]
+ }
+}

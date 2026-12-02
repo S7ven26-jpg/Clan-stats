@@ -1,0 +1,12787 @@
+{
+ "#8CQQG8J88": {
+  "name": "ZOM3R",
+  "th": 18,
+  "trophies": 245,
+  "war_stars": 1478,
+  "attack_wins": 5,
+  "defense_wins": 2,
+  "war_pref": "in",
+  "cwl_stars_total": 552,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 51,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 90,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 23,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:13Z"
+ },
+ "#LGVGYRY9Y": {
+  "name": "Andrewx0206",
+  "th": 12,
+  "trophies": 0,
+  "war_stars": 6,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 0,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 35,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 35,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 25,
+    "max": 90
+   },
+   {
+    "name": "Minion Prince",
+    "level": 33,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:13Z"
+ },
+ "#8LR9GY8V9": {
+  "name": "Andrewx0202",
+  "th": 18,
+  "trophies": 168,
+  "war_stars": 2089,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 542,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 104,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 106,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 83,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 52,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 83,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 25,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:13Z"
+ },
+ "#R2C8PUVQJ": {
+  "name": "8A",
+  "th": 18,
+  "trophies": 33,
+  "war_stars": 667,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 204,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 72,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 79,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 76,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 53,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 75,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 25,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Rocket Spear",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 25,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 22,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 22,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:13Z"
+ },
+ "#QRUR00J0P": {
+  "name": "lucas",
+  "th": 17,
+  "trophies": 309,
+  "war_stars": 461,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 223,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 70,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 45,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 73,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:13Z"
+ },
+ "#GCQRV9U0R": {
+  "name": "martin",
+  "th": 16,
+  "trophies": 26,
+  "war_stars": 265,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 138,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 52,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 82,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 62,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 60,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 13,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:14Z"
+ },
+ "#2Q0V908P": {
+  "name": "Dasher KILLER",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 782,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 286,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 88,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 85,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 62,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 31,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 64,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Rocket Spear",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:14Z"
+ },
+ "#Y8UQPVYQ": {
+  "name": "Mucio_Avepa",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 562,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 195,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 82,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 97,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 73,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 46,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 70,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 16,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 3,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:14Z"
+ },
+ "#Q8C8UJCPG": {
+  "name": "Daniel",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 187,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 64,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 43,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 40,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 34,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 18,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 37,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 4,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:14Z"
+ },
+ "#QJQ0U9RGV": {
+  "name": "ave fenix",
+  "th": 14,
+  "trophies": 0,
+  "war_stars": 576,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 208,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 62,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 71,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 50,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 25,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 21,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:16Z"
+ },
+ "#R20CGVRQQ": {
+  "name": "shinra xz11",
+  "th": 14,
+  "trophies": 55,
+  "war_stars": 384,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 122,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 55,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 55,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 33,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 30,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 34,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:16Z"
+ },
+ "#LCUVG0202": {
+  "name": "JTRC",
+  "th": 17,
+  "trophies": 106,
+  "war_stars": 664,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 323,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 55,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 62,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 49,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 12,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 41,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 11,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 19,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:17Z"
+ },
+ "#QCPVC0GU0": {
+  "name": "Abusamadres",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 739,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 320,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 50,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 85,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:17Z"
+ },
+ "#YC9Y9CRRU": {
+  "name": "octugo",
+  "th": 14,
+  "trophies": 0,
+  "war_stars": 178,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 77,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 77,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 52,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 25,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 51,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Rocket Spear",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:17Z"
+ },
+ "#GG2GGQ80V": {
+  "name": "8A3",
+  "th": 13,
+  "trophies": 11,
+  "war_stars": 80,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 6,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 58,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 64,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 41,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 21,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 46,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 16,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:17Z"
+ },
+ "#PVJJGC8GY": {
+  "name": "D1ZZZoe",
+  "th": 19,
+  "trophies": 0,
+  "war_stars": 640,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 251,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 56,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 52,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 43,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 9,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:17Z"
+ },
+ "#2U8JYG9V8": {
+  "name": "kevin daniel",
+  "th": 19,
+  "trophies": 581,
+  "war_stars": 1231,
+  "attack_wins": 18,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 261,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 107,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 110,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 85,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 68,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 25,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#GCG2PYY2R": {
+  "name": "Greeyhawk",
+  "th": 18,
+  "trophies": 0,
+  "war_stars": 620,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 262,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 87,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 46,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 68,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 23,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#GQQ90LY0V": {
+  "name": "Daark1",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 137,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 112,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 36,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 50,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 31,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 16,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 20,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 1,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rage Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#L8JLQPU28": {
+  "name": "Jandrovillaa",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 258,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 138,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 71,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 72,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 64,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 27,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 54,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 9,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#2R0PGVQL": {
+  "name": "DESTROYERS",
+  "th": 15,
+  "trophies": 254,
+  "war_stars": 1024,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 377,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 69,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 77,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 62,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 20,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 47,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 5,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#QGCV09UU9": {
+  "name": "LDPM",
+  "th": 13,
+  "trophies": 0,
+  "war_stars": 219,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 110,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 41,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 31,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 25,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 6,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 29,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:18Z"
+ },
+ "#R0GVRJ00C": {
+  "name": "8A2",
+  "th": 16,
+  "trophies": 13,
+  "war_stars": 302,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 57,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 64,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 60,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 64,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 61,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:19Z"
+ },
+ "#QUC2L8QRP": {
+  "name": "pipemono",
+  "th": 17,
+  "trophies": 42,
+  "war_stars": 809,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 297,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 98,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 99,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 50,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 61,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:19Z"
+ },
+ "#GLVJLU020": {
+  "name": "×{•KAISER•}×",
+  "th": 17,
+  "trophies": 452,
+  "war_stars": 459,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 220,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 89,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 50,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:22Z"
+ },
+ "#GLJYP0JP0": {
+  "name": "AGUA DE COCO",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 90,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 13,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 20,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 32,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 9,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 7,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 12,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:22Z"
+ },
+ "#P0YRJCV": {
+  "name": "S7ven26",
+  "th": 19,
+  "trophies": 441,
+  "war_stars": 1031,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 238,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 110,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 112,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 89,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 55,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 95,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 30,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 25,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:22Z"
+ },
+ "#GRGPG228C": {
+  "name": "diego29",
+  "th": 14,
+  "trophies": 28,
+  "war_stars": 52,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 23,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 77,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 65,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 36,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 30,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 55,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 3,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 16,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:22Z"
+ },
+ "#GVYPV8PJG": {
+  "name": "lamb",
+  "th": 17,
+  "trophies": 111,
+  "war_stars": 173,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 38,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 66,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 73,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 57,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 45,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 77,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:22Z"
+ },
+ "#Q228U9LY2": {
+  "name": "J.ENP21",
+  "th": 15,
+  "trophies": 0,
+  "war_stars": 240,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 68,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 52,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 67,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 47,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 31,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 48,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 22,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#Q9LGCJRPY": {
+  "name": "lucas 2",
+  "th": 19,
+  "trophies": 0,
+  "war_stars": 167,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 121,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 46,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 61,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 54,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 28,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 42,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 18,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#R2RV2RRV0": {
+  "name": "Greeyhawk_Jr",
+  "th": 18,
+  "trophies": 0,
+  "war_stars": 414,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 186,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 51,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 71,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 59,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 43,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 54,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 21,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#YLL22GQRQ": {
+  "name": "josephe",
+  "th": 16,
+  "trophies": 0,
+  "war_stars": 222,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 59,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 90,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 91,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 65,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 70,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 13,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#QV82CU9RV": {
+  "name": "ANGELTRE#",
+  "th": 16,
+  "trophies": 0,
+  "war_stars": 302,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 122,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 72,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 63,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 51,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 32,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 46,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 7,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 19,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 19,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#GJ92LJP0Y": {
+  "name": "kojiro_PK",
+  "th": 13,
+  "trophies": 0,
+  "war_stars": 106,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 29,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 70,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 70,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 33,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 11,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 33,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 10,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:23Z"
+ },
+ "#9YLLQPGL2": {
+  "name": "DANGEROUS ATIF",
+  "th": 17,
+  "trophies": 105,
+  "war_stars": 891,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 344,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 79,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 90,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 60,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 47,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 52,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:24Z"
+ },
+ "#2VL0YQCRR": {
+  "name": "baba ji",
+  "th": 17,
+  "trophies": 75,
+  "war_stars": 3060,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 713,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 48,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 83,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 19,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:24Z"
+ },
+ "#Q8L0G9QUV": {
+  "name": "KALU DON",
+  "th": 18,
+  "trophies": 0,
+  "war_stars": 2215,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 895,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 96,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 99,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 72,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 44,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 74,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 17,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:24Z"
+ },
+ "#2QPVYVL8P": {
+  "name": "Slim Nashedi",
+  "th": 18,
+  "trophies": 9,
+  "war_stars": 2230,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 510,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 99,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 100,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 77,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 50,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 85,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 19,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 10,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:24Z"
+ },
+ "#GG8YP8QQ8": {
+  "name": "sopho",
+  "th": 18,
+  "trophies": 670,
+  "war_stars": 1227,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 381,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 96,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 71,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 46,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 63,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 19,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:24Z"
+ },
+ "#8UR8GYVPQ": {
+  "name": "ghost",
+  "th": 15,
+  "trophies": 379,
+  "war_stars": 1079,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 42,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 89,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 86,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 65,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 56,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 5,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#9CL828LPP": {
+  "name": "Raja Shoaib#RSC",
+  "th": 14,
+  "trophies": 0,
+  "war_stars": 366,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 143,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 59,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 52,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 20,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 20,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 9,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#YL90PPGY8": {
+  "name": "$idhu",
+  "th": 17,
+  "trophies": 334,
+  "war_stars": 1703,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 505,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 97,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 96,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 72,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 47,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 76,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 16,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 2,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#Q9LJQR99G": {
+  "name": "Daddy Zurich",
+  "th": 16,
+  "trophies": 0,
+  "war_stars": 520,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 83,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 47,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 49,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 40,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 24,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 26,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#GGPR0Q2L2": {
+  "name": "ABINASH",
+  "th": 11,
+  "trophies": 113,
+  "war_stars": 135,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 18,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 50,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 50,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 20,
+    "max": 90
+   },
+   {
+    "name": "Minion Prince",
+    "level": 30,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 13,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 10,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 10,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#2V00CPY8C": {
+  "name": "NitYam",
+  "th": 19,
+  "trophies": 218,
+  "war_stars": 1966,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 487,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 105,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 108,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 85,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 55,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 92,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 25,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:25Z"
+ },
+ "#L0VG88LC0": {
+  "name": "SATAN",
+  "th": 16,
+  "trophies": 481,
+  "war_stars": 747,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 256,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 70,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 45,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 71,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 19,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#QU9VYRC0G": {
+  "name": "King",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 574,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 227,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 98,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 72,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 45,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 80,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#2GPJ8GYVG": {
+  "name": "BazzinGa",
+  "th": 14,
+  "trophies": 0,
+  "war_stars": 1226,
+  "attack_wins": 0,
+  "defense_wins": 6,
+  "war_pref": "out",
+  "cwl_stars_total": 243,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 77,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 53,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 29,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 51,
+    "max": 100
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 7,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 21,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#Y2LQCQP9L": {
+  "name": "RUSHIKESH",
+  "th": 16,
+  "trophies": 0,
+  "war_stars": 1645,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 509,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 92,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 91,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 68,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 39,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 72,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 12,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#8CY92PLPG": {
+  "name": "Abhoy",
+  "th": 16,
+  "trophies": 224,
+  "war_stars": 1493,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 501,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 93,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 70,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 45,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 73,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 16,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 25,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 10,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 10,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#2LPV9GY8J": {
+  "name": "ajin smasher",
+  "th": 17,
+  "trophies": 81,
+  "war_stars": 1480,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 298,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 86,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 82,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 60,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 46,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 57,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 7,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:26Z"
+ },
+ "#Q8L9VPU9L": {
+  "name": "King Zurich",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 780,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 194,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 78,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 76,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 61,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 37,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 55,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 15,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 6,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:27Z"
+ },
+ "#8UG2L0Y8C": {
+  "name": "Rajashoaib",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 1087,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 329,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 84,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 86,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 64,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 39,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 51,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 8,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 4,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 16,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:27Z"
+ },
+ "#R8J00PCYV": {
+  "name": "Shaitaan",
+  "th": 15,
+  "trophies": 120,
+  "war_stars": 201,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 49,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 49,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 45,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 49,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 35,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 17,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 10,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 18,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 6,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 9,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 12,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 24,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 9,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 12,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:27Z"
+ },
+ "#9UP8JCCLV": {
+  "name": "APJ INDIA 1947",
+  "th": 17,
+  "trophies": 0,
+  "war_stars": 1361,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 510,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 96,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 72,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 46,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 74,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 20,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 2,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 2,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Portal Pendant",
+    "level": 14,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 3,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:27Z"
+ },
+ "#P098VU2CG": {
+  "name": "SWASTIK",
+  "th": 17,
+  "trophies": 397,
+  "war_stars": 1618,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 529,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 79,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 95,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 70,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 40,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 51,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 14,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Monolith Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 11,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 10,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 11,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:27Z"
+ },
+ "#2VJ09YRR9": {
+  "name": "Bagdadi",
+  "th": 18,
+  "trophies": 0,
+  "war_stars": 946,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "in",
+  "cwl_stars_total": 439,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 82,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 78,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 73,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 34,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 61,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 16,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 8,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 5,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 17,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:28Z"
+ },
+ "#YP0R2UL8J": {
+  "name": "Kalia",
+  "th": 19,
+  "trophies": 0,
+  "war_stars": 2092,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 1017,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 92,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 107,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 75,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 44,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 65,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 16,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Heroic Torch",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Snake Bracelet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 20,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 27,
+    "max": 27
+   },
+   {
+    "name": "Frost Flake",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Stick Horse",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 26,
+    "max": 27
+   },
+   {
+    "name": "Revenge Deck",
+    "level": 17,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 14,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 8,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 18,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:28Z"
+ },
+ "#JLC22V9L": {
+  "name": "muddassar",
+  "th": 18,
+  "trophies": 0,
+  "war_stars": 1795,
+  "attack_wins": 0,
+  "defense_wins": 0,
+  "war_pref": "out",
+  "cwl_stars_total": 368,
+  "heroes": [
+   {
+    "name": "Barbarian King",
+    "level": 101,
+    "max": 115
+   },
+   {
+    "name": "Archer Queen",
+    "level": 110,
+    "max": 115
+   },
+   {
+    "name": "Grand Warden",
+    "level": 81,
+    "max": 90
+   },
+   {
+    "name": "Royal Champion",
+    "level": 53,
+    "max": 60
+   },
+   {
+    "name": "Minion Prince",
+    "level": 91,
+    "max": 100
+   },
+   {
+    "name": "Dragon Duke",
+    "level": 12,
+    "max": 30
+   }
+  ],
+  "equipment": [
+   {
+    "name": "Giant Gauntlet",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Rocket Spear",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Spiky Ball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Frozen Arrow",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Fireball",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Dark Crown",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Magic Mirror",
+    "level": 23,
+    "max": 27
+   },
+   {
+    "name": "Electro Boots",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Lavaloon Puppet",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Action Figure",
+    "level": 1,
+    "max": 27
+   },
+   {
+    "name": "Meteor Staff",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Rocket Backpack",
+    "level": 15,
+    "max": 27
+   },
+   {
+    "name": "Barbarian Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Rage Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Archer Puppet",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Invisibility Vial",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Eternal Tome",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Life Gem",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Seeking Shield",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Royal Gem",
+    "level": 15,
+    "max": 18
+   },
+   {
+    "name": "Earthquake Boots",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Hog Rider Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Vampstache",
+    "level": 7,
+    "max": 18
+   },
+   {
+    "name": "Giant Arrow",
+    "level": 13,
+    "max": 18
+   },
+   {
+    "name": "Healer Puppet",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Healing Tome",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Henchmen Puppet",
+    "level": 11,
+    "max": 18
+   },
+   {
+    "name": "Dark Orb",
+    "level": 18,
+    "max": 18
+   },
+   {
+    "name": "Metal Pants",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Noble Iron",
+    "level": 5,
+    "max": 18
+   },
+   {
+    "name": "Fire Heart",
+    "level": 2,
+    "max": 18
+   },
+   {
+    "name": "Haste Vial",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Rage Gem",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Stun Blaster",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Flame Blower",
+    "level": 1,
+    "max": 18
+   },
+   {
+    "name": "Electro Fangs",
+    "level": 1,
+    "max": 18
+   }
+  ],
+  "fetched": "2026-12-02T00:27:28Z"
+ }
+}
