@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 14,
-  "destruction": 35.93,
+  "stars": 17,
+  "destruction": 42.6,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -112,7 +112,15 @@
     "name": "SAHIL GEN3",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#P2LJJRVYU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     }
+    ]
    },
    {
     "tag": "#P08Y2JQV8",

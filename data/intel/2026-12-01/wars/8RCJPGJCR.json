@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 21,
-  "destruction": 53.4,
+  "stars": 23,
+  "destruction": 58.73,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -142,7 +142,15 @@
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",
@@ -201,8 +209,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 30,
-  "destruction": 70.73,
+  "stars": 33,
+  "destruction": 77.4,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -298,7 +306,15 @@
     "name": "♾️DRIVER♾️",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#2VJ09YRR9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
+     }
+    ]
    },
    {
     "tag": "#2Y2LYLVJG",
