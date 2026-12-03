@@ -514,6 +514,7 @@ tr.me td{background:rgba(255,207,90,.12)}
 .plhead{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;border:2px solid #d9a93a88;background:linear-gradient(135deg,#3a2610 0%,#1a2554 60%,#101a3c 100%);box-shadow:inset 0 0 0 1px #00000055,0 6px 18px rgba(0,0,0,.35)}
 .plhead img{border-radius:14px;border:2px solid #d9a93a;flex:none}.plhead h2{color:#ffcf5a;text-shadow:0 2px 0 #000}
 .esb{font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px}
+label.esb{display:inline-flex;align-items:center;box-sizing:border-box}
 .esb[aria-pressed="true"]{background:linear-gradient(180deg,#ffd86b,#e0a526);color:#2b1a00;border-color:#a56e0b}
 .esb:active{transform:translateY(1px)}
 .esc{width:36px;height:36px;border-radius:50%;border:3px solid var(--line);cursor:pointer;padding:0}.esc[aria-pressed="true"]{border-color:var(--text);box-shadow:0 0 0 2px #d9a93a}
@@ -1922,7 +1923,7 @@ function viewEstrategia() {
         <div id="plGrid" class="plgrid">${plLibHTML()}</div>
       </aside>
       <div class="plmain">
-        <div class="estool"><span class="plonlyfull">${b("full", "✖️ Salir")}</span>${b("lib", ES.lib ? "🧰 Ocultar iconos" : "🧰 Mostrar iconos")}${b("rotate", "🔄 Girar")}${b("fit", "🔍 Ajustar")}${b("zoomin", "➕", 'aria-label="Acercar"')}${b("zoomout", "➖", 'aria-label="Alejar"')}</div>
+        <div class="estool"><span class="plonlyfull">${b("full", "✖️ Salir")}<label class="esb" style="cursor:pointer">📷 Nueva base<input id="esFile2" type="file" accept="image/*" hidden></label></span>${b("lib", ES.lib ? "🧰 Ocultar iconos" : "🧰 Mostrar iconos")}${b("rotate", "🔄 Girar")}${b("fit", "🔍 Ajustar")}${b("zoomin", "➕", 'aria-label="Acercar"')}${b("zoomout", "➖", 'aria-label="Alejar"')}</div>
         <div class="estool" role="toolbar" aria-label="Herramientas">${tools}</div>
         <div class="estool"><span class="small muted">Color</span>${cols}<span class="small muted" style="margin-left:6px">Grosor</span>${wid}</div>
         <div class="estool"><input id="esText" class="esin" type="text" maxlength="50" placeholder="📝 Texto de la nota" value="${esc(ES.text)}" aria-label="Texto de la nota"><span class="small muted">Siguiente número: <b id="esNum">${ES.num}</b></span>${b("undo", "↩️ Deshacer")}${b("redo", "↪️ Rehacer")}</div>
@@ -2001,7 +2002,7 @@ document.addEventListener("input", e => {
   else if (e.target.id === "plQ") { ES.q = e.target.value; plLibRefresh(); }
 });
 document.addEventListener("change", async e => {
-  if (e.target.id === "esFile") { plLoadFile(e.target.files && e.target.files[0]); e.target.value = ""; }
+  if (e.target.id === "esFile" || e.target.id === "esFile2") { plLoadFile(e.target.files && e.target.files[0]); e.target.value = ""; }
   else if (e.target.id === "plJson") {
     const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
     if (f.size > 15e6) { plMsg("Ese archivo es demasiado grande para ser un plan."); return; }
