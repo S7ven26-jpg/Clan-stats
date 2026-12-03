@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 41,
+  "destruction": 92.13,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -46,14 +46,30 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#GQLQL8LJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 97
+     }
+    ]
    },
    {
     "tag": "#Y8UQPVYQ",
     "name": "Mucio_Avepa",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#Y0QCR9LQY",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 169
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",
@@ -217,8 +233,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 33,
-  "destruction": 78.6,
+  "stars": 39,
+  "destruction": 91.93,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -412,14 +428,30 @@
     "name": "SoYuTcA",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#Y8UQPVYQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#YGV8URV9P",
     "name": "YUSUF EMİR",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#GLVJLU020",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 79
+     }
+    ]
    }
   ]
  }
