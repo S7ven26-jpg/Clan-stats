@@ -84,10 +84,10 @@
    "role": "member",
    "th": 19,
    "exp": 221,
-   "trophies": 581,
+   "trophies": 597,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 441,
+   "donations": 699,
    "received": 1094,
    "league": "Titan League I"
   },
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 53,
+   "trophies": 133,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 0,
@@ -170,6 +170,19 @@
    "league": "Gold League II"
   },
   {
+   "tag": "#R0GVRJ00C",
+   "name": "8A2",
+   "role": "admin",
+   "th": 17,
+   "exp": 135,
+   "trophies": 358,
+   "bb_trophies": 1970,
+   "rank": 9,
+   "donations": 5,
+   "received": 341,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GVYPV8PJG",
    "name": "lamb",
    "role": "admin",
@@ -177,22 +190,9 @@
    "exp": 158,
    "trophies": 205,
    "bb_trophies": 3859,
-   "rank": 9,
+   "rank": 10,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R0GVRJ00C",
-   "name": "8A2",
-   "role": "admin",
-   "th": 16,
-   "exp": 135,
-   "trophies": 13,
-   "bb_trophies": 1970,
-   "rank": 10,
-   "donations": 5,
-   "received": 83,
    "league": "Unranked"
   },
   {
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 17,
    "exp": 188,
-   "trophies": 341,
+   "trophies": 421,
    "bb_trophies": 2868,
    "rank": 17,
    "donations": 0,
@@ -396,7 +396,7 @@
    "role": "admin",
    "th": 14,
    "exp": 135,
-   "trophies": 95,
+   "trophies": 115,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-02T23:30:42Z"
+ "fetched": "2026-12-03T01:35:00Z"
 }

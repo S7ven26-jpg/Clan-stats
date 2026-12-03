@@ -8,15 +8,23 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 14,
+  "destruction": 35.93,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
     "name": "ThAnOs",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#YQU999U9",
+      "stars": 1,
+      "destruction": 91,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#LC2Q0CG8L",
@@ -37,28 +45,60 @@
     "name": "HERO",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#QYQ9LVYVR",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 158
+     }
+    ]
    },
    {
     "tag": "#2V9GYUJPG",
     "name": "prince..:-)",
     "th": 15,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#82Q0PGV8G",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8R8R8V8PJ",
     "name": "Pushpit",
     "th": 15,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#P8UCJ09VR",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 84
+     }
+    ]
    },
    {
     "tag": "#9Q2J2080U",
     "name": "shashank singh",
     "th": 14,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#9QJ0LGP2P",
+      "stars": 2,
+      "destruction": 57,
+      "duration": 71
+     }
+    ]
    },
    {
     "tag": "#8YJ892RC0",
@@ -79,7 +119,15 @@
     "name": "Shashank singh2",
     "th": 14,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#8GVLQUGL2",
+      "stars": 2,
+      "destruction": 68,
+      "duration": 65
+     }
+    ]
    },
    {
     "tag": "#GCGLJ2RYP",
@@ -114,15 +162,23 @@
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#PCR0GL28",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 21,
-  "destruction": 51.87,
+  "stars": 24,
+  "destruction": 58.53,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -246,7 +302,15 @@
     "name": "$Compton$",
     "th": 19,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#9QJ0LGP2P",
