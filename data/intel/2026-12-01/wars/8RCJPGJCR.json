@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 19,
-  "destruction": 48.47,
+  "stars": 21,
+  "destruction": 53.4,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -179,7 +179,15 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#PYYR2V90",
+      "stars": 2,
+      "destruction": 74,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#QU9VYRC0G",
@@ -193,8 +201,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 28,
-  "destruction": 65.93,
+  "stars": 30,
+  "destruction": 70.73,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -230,7 +238,15 @@
     "name": "Poppetje1",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#P098VU2CG",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#20QY2UYQ2",
