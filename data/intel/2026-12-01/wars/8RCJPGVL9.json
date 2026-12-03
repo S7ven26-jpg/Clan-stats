@@ -185,8 +185,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 32,
-  "destruction": 77.2,
+  "stars": 34,
+  "destruction": 82.6,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -275,7 +275,15 @@
     "name": "FloWack23",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2PY0Q8P92",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#P2LJJRVYU",

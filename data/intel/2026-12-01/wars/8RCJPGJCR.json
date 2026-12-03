@@ -9,7 +9,7 @@
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
   "stars": 25,
-  "destruction": 62.6,
+  "destruction": 65.53,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -76,7 +76,15 @@
     "name": "Abhoy",
     "th": 16,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#29PUU9LVP",
+      "stars": 0,
+      "destruction": 44,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2VJ09YRR9",
@@ -217,8 +225,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 33,
-  "destruction": 77.4,
+  "stars": 36,
+  "destruction": 84.07,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -232,7 +240,15 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#2QPVYVL8P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",

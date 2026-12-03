@@ -12,31 +12,10 @@
   "destruction": 0,
   "members": [
    {
-    "tag": "#Q9LGCJRPY",
-    "name": "lucas 2",
-    "th": 19,
-    "pos": 18,
-    "attacks": []
-   },
-   {
     "tag": "#QRUR00J0P",
     "name": "lucas",
     "th": 17,
     "pos": 9,
-    "attacks": []
-   },
-   {
-    "tag": "#GLVJLU020",
-    "name": "×{•KAISER•}×",
-    "th": 17,
-    "pos": 12,
-    "attacks": []
-   },
-   {
-    "tag": "#Y8UQPVYQ",
-    "name": "Mucio_Avepa",
-    "th": 17,
-    "pos": 11,
     "attacks": []
    },
    {
@@ -54,6 +33,20 @@
     "attacks": []
    },
    {
+    "tag": "#2R0PGVQL",
+    "name": "DESTROYERS",
+    "th": 15,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8C8UJCPG",
+    "name": "Daniel",
+    "th": 15,
+    "pos": 25,
+    "attacks": []
+   },
+   {
     "tag": "#GCG2PYY2R",
     "name": "Greeyhawk",
     "th": 18,
@@ -61,17 +54,17 @@
     "attacks": []
    },
    {
-    "tag": "#GVYPV8PJG",
-    "name": "lamb",
-    "th": 17,
-    "pos": 13,
-    "attacks": []
-   },
-   {
     "tag": "#PVJJGC8GY",
     "name": "D1ZZZoe",
     "th": 19,
     "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 17,
+    "pos": 19,
     "attacks": []
    },
    {
@@ -89,10 +82,17 @@
     "attacks": []
    },
    {
-    "tag": "#R2RV2RRV0",
-    "name": "Greeyhawk_Jr",
-    "th": 18,
-    "pos": 14,
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 14,
+    "pos": 27,
+    "attacks": []
+   },
+   {
+    "tag": "#Q228U9LY2",
+    "name": "J.ENP21",
+    "th": 15,
+    "pos": 21,
     "attacks": []
    },
    {
@@ -103,10 +103,10 @@
     "attacks": []
    },
    {
-    "tag": "#2U8JYG9V8",
-    "name": "kevin daniel",
-    "th": 19,
-    "pos": 2,
+    "tag": "#GCQRV9U0R",
+    "name": "martin",
+    "th": 16,
+    "pos": 16,
     "attacks": []
    },
    {

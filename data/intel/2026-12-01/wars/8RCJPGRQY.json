@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 41,
-  "destruction": 92.13,
+  "stars": 43,
+  "destruction": 98.33,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -136,7 +136,15 @@
     "name": "D1ZZZoe",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#LJ02YLY9",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -233,8 +241,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 39,
-  "destruction": 91.93,
+  "stars": 41,
+  "destruction": 97.47,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -346,7 +354,15 @@
     "name": "MAESTRO",
     "th": 16,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#GVYPV8PJG",
+      "stars": 2,
+      "destruction": 83,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G99L2YV0U",
