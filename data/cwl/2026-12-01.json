@@ -192,7 +192,7 @@
   "1": {
    "round": 1,
    "war_tag": "#8RCJPGRQY",
-   "state": "inWar",
+   "state": "warEnded",
    "start": "2026-12-02T18:29:10Z",
    "end": "2026-12-03T18:29:10Z",
    "team_size": 15,
@@ -392,12 +392,12 @@
      }
     ]
    },
-   "captured": "2026-12-02T19:17:05Z"
+   "captured": "2026-12-03T18:55:55Z"
   },
   "2": {
    "round": 2,
    "war_tag": "#8RCU22GCR",
-   "state": "preparation",
+   "state": "inWar",
    "start": "2026-12-03T18:48:58Z",
    "end": "2026-12-04T18:48:58Z",
    "team_size": 15,
@@ -470,7 +470,7 @@
      {
       "tag": "#LCUVG0202",
       "name": "JTRC",
-      "th": 17,
+      "th": 18,
       "pos": 19
      },
      {
@@ -597,7 +597,7 @@
      }
     ]
    },
-   "captured": "2026-12-03T16:56:48Z"
+   "captured": "2026-12-03T18:55:55Z"
   }
  },
  "rounds_published": 2,

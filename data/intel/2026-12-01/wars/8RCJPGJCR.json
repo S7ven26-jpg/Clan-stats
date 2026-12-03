@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RCJPGJCR",
  "round": 1,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-02T18:29:12Z",
  "end": "2026-12-03T18:29:12Z",
  "team_size": 15,
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 25,
-  "destruction": 65.53,
+  "stars": 28,
+  "destruction": 72.2,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -91,7 +91,15 @@
     "name": "Bagdadi",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#2889PC89C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#8QV9LVP0R",

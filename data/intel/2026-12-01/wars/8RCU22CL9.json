@@ -96,6 +96,13 @@
     "attacks": []
    },
    {
+    "tag": "#8UR8GYVPQ",
+    "name": "ghost",
+    "th": 15,
+    "pos": 23,
+    "attacks": []
+   },
+   {
     "tag": "#GG8YP8QQ8",
     "name": "sopho",
     "th": 18,
@@ -107,13 +114,6 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
-   },
-   {
-    "tag": "#QU9VYRC0G",
-    "name": "King",
-    "th": 17,
-    "pos": 13,
     "attacks": []
    }
   ]

@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RCJPGU2V",
  "round": 1,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-02T18:29:12Z",
  "end": "2026-12-03T18:29:12Z",
  "team_size": 15,
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 34,
-  "destruction": 80.07,
+  "stars": 38,
+  "destruction": 92.87,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -61,7 +61,15 @@
     "name": "Miqo",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#8PJCUJJC0",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#R0VLY0L0",
@@ -83,7 +91,15 @@
     "name": "Kwei Cheng",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#8JGCR880U",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#VL8CV98Y",
@@ -225,8 +241,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 17,
-  "destruction": 41.87,
+  "stars": 35,
+  "destruction": 88.87,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -248,7 +264,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#VL9PLJGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -270,7 +294,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#R00U8VY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -307,7 +339,15 @@
     "name": "Анжи сила",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#R0VLY0L0",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
@@ -344,7 +384,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#CVVUJCUU",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",
@@ -366,28 +414,60 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#8QUGL2Q2P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#VL8CV98Y",
+      "stars": 2,
+      "destruction": 94,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
     "name": "волк",
     "th": 18,
     "pos": 25,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#Y2J9V2JQR",
+      "stars": 1,
+      "destruction": 49,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#8PJCUJJC0",
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#20RYR8Q9Y",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    }
   ]
  }

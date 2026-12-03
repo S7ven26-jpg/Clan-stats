@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RCU22GCR",
  "round": 2,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-03T18:48:58Z",
  "end": "2026-12-04T18:48:58Z",
  "team_size": 15,
@@ -63,7 +63,7 @@
    {
     "tag": "#LCUVG0202",
     "name": "JTRC",
-    "th": 17,
+    "th": 18,
     "pos": 19,
     "attacks": []
    },

@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RCJPGVL9",
  "round": 1,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-02T18:29:14Z",
  "end": "2026-12-03T18:29:14Z",
  "team_size": 15,
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 17,
-  "destruction": 42.6,
+  "stars": 24,
+  "destruction": 57.47,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -31,7 +31,15 @@
     "name": "GHØST XDM",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#8UYYGRUC",
+      "stars": 2,
+      "destruction": 55,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#LV0VR88U2",
@@ -142,7 +150,15 @@
     "name": "Warrior",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#P2QJUGJ0C",
+      "stars": 2,
+      "destruction": 58,
+      "duration": 68
+     }
+    ]
    },
    {
     "tag": "#8QQVYVLQY",
@@ -156,14 +172,30 @@
     "name": "paul warkar",
     "th": 14,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#QVYCQ89CP",
+      "stars": 2,
+      "destruction": 62,
+      "duration": 52
+     }
+    ]
    },
    {
     "tag": "#8VJ9YL029",
     "name": "Deepak",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#L2CPLVYVC",
+      "stars": 1,
+      "destruction": 48,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#2PY0Q8P92",
