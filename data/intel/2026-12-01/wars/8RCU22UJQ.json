@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 7,
-  "destruction": 19.07,
+  "stars": 11,
+  "destruction": 29.13,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -193,7 +193,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#20RYR8Q9Y",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",
@@ -251,7 +259,15 @@
     "name": "Andiiii",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#Y2J9V2JQR",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 180
+     }
+    ]
    }
   ]
  }

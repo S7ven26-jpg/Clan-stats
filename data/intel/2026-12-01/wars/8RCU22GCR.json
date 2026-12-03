@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 27,
+  "destruction": 60.0,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -45,7 +45,15 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#JP2ULGP2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 99
+     }
+    ]
    },
    {
     "tag": "#Q8C8UJCPG",
@@ -66,14 +74,30 @@
     "name": "D1ZZZoe",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#2PY0Q8P92",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 169
+     }
+    ]
    },
    {
     "tag": "#LCUVG0202",
     "name": "JTRC",
     "th": 18,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -117,7 +141,15 @@
     "name": "J.ENP21",
     "th": 15,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -146,7 +178,15 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#2V9GYUJPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 93
+     }
+    ]
    }
   ]
  },

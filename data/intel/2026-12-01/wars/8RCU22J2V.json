@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 28,
-  "destruction": 64.93,
+  "stars": 34,
+  "destruction": 78.27,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -46,7 +46,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#8CVQPY0L8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -164,7 +172,15 @@
     "name": "CL0WN",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#22UV8GVLR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#Y9L2Y8CJ",
