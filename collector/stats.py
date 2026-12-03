@@ -388,6 +388,87 @@ def build_lineup(data_dir):
     return None
 
 
+def _cwl_winner(a, b):
+    if a["stars"] != b["stars"]:
+        return a["tag"] if a["stars"] > b["stars"] else b["tag"]
+    if a["destruction"] != b["destruction"]:
+        return a["tag"] if a["destruction"] > b["destruction"] else b["tag"]
+    return "tie"
+
+
+def _cwl_table(clans, wars):
+    """Clasificacion como la muestra el juego: estrellas (+10 por guerra ganada y terminada), desempate por destruccion total
+    (suma de la destruccion de cada guerra x tamano del equipo)."""
+    t = {c["tag"]: {"tag": c["tag"], "name": c["name"], "badge": c.get("badge"), "level": c.get("level"), "stars": 0, "destruction": 0.0,
+                    "won": 0, "lost": 0, "tie": 0, "attacks": 0, "attacks_max": 0, "missed": 0, "played": 0} for c in clans}
+    for w in wars:
+        if w["state"] not in ("inWar", "warEnded"):
+            continue
+        win = _cwl_winner(w["a"], w["b"]) if w["state"] == "warEnded" else None
+        for me in (w["a"], w["b"]):
+            r = t.get(me["tag"])
+            if not r:
+                continue
+            r["stars"] += me["stars"] + (10 if win == me["tag"] else 0)
+            r["destruction"] += me["destruction"] * (w.get("team_size") or 0)
+            r["attacks"] += me["attacks"]
+            r["attacks_max"] += w.get("team_size") or 0
+            if w["state"] == "warEnded":
+                r["played"] += 1
+                r["missed"] += max(0, (w.get("team_size") or 0) - me["attacks"])
+                if win == "tie":
+                    r["tie"] += 1
+                elif win == me["tag"]:
+                    r["won"] += 1
+                else:
+                    r["lost"] += 1
+    rows = sorted(t.values(), key=lambda r: (-r["stars"], -r["destruction"]))
+    for i, r in enumerate(rows, 1):
+        r["rank"] = i
+        r["destruction"] = round(r["destruction"])
+    return rows
+
+
+def build_cwlgroup(data_dir):
+    """Estado del grupo de CWL (los 8 clanes): clasificacion y resultado de cada guerra de cada ronda.
+    Lee lo que archiva collect_intel en data/intel/<temporada>/ (group.json + wars/*.json)."""
+    seasons = sorted(p for p in (data_dir / "intel").glob("*") if (p / "group.json").exists()) if (data_dir / "intel").exists() else []
+    if not seasons:
+        return None
+    base = seasons[-1]
+    g = load_json(base / "group.json")
+    us = (g.get("our_tag") or "").upper()
+    raw = {}
+    for p in (base / "wars").glob("*.json"):
+        w = load_json(p)
+        raw[w.get("war_tag")] = w
+    def side(s):
+        return {"tag": s.get("tag"), "name": s.get("name"), "stars": s.get("stars") or 0, "destruction": s.get("destruction") or 0,
+                "attacks": sum(len(m.get("attacks") or []) for m in s.get("members") or [])}
+    rounds, wars = [], []
+    for idx, tags in enumerate(g.get("rounds") or [], 1):
+        rw = []
+        for wt in tags:
+            w = raw.get(wt)
+            if not w:
+                continue
+            e = {"round": idx, "state": w.get("state"), "start": w.get("start"), "end": w.get("end"), "team_size": w.get("team_size"), "a": side(w["a"]), "b": side(w["b"])}
+            if (e["b"]["tag"] or "").upper() == us:   # nuestro clan siempre a la izquierda
+                e["a"], e["b"] = e["b"], e["a"]
+            e["winner"] = _cwl_winner(e["a"], e["b"]) if e["state"] == "warEnded" else None
+            rw.append(e)
+            wars.append(e)
+        rw.sort(key=lambda e: (e["a"]["tag"] or "").upper() != us)
+        states = {e["state"] for e in rw}
+        st = "pending" if not rw else "inWar" if "inWar" in states else "preparation" if "preparation" in states else "warEnded" if states == {"warEnded"} else rw[0]["state"]
+        rounds.append({"round": idx, "state": st, "start": min((e["start"] for e in rw if e["start"]), default=None),
+                       "end": max((e["end"] for e in rw if e["end"]), default=None), "wars": rw})
+    table = _cwl_table(g.get("clans") or [], wars)
+    return {"season": g.get("season"), "state": g.get("state"), "our_tag": g.get("our_tag"), "rounds_total": len(rounds),
+            "rounds_done": sum(1 for r in rounds if r["state"] == "warEnded"), "table": table, "rounds": rounds,
+            "updated": max((e.get("end") or "" for e in wars), default=None)}
+
+
 def build_clan(data_dir):
     p = data_dir / "clan.json"
     return load_json(p) if p.exists() else None
@@ -532,7 +613,7 @@ def main():
         cap_out = out.with_name("capital.json" if out.name == "stats.json" else f"capital_{out.stem}.json")
         if write_if_changed(cap_out, cap):
             print(f"Capital: {len(cap['seasons'])} temporada(s) de incursion escritas en {cap_out}.")
-    for nm, obj in (("scout", build_scout(data_dir)), ("clan", build_clan(data_dir)), ("historial", build_history(data_dir)), ("lineup", build_lineup(data_dir)), ("actividad", build_activity(data_dir, now, cfg.get("inactivity_days", ACT_DAYS)))):
+    for nm, obj in (("scout", build_scout(data_dir)), ("clan", build_clan(data_dir)), ("historial", build_history(data_dir)), ("lineup", build_lineup(data_dir)), ("cwlgroup", build_cwlgroup(data_dir)), ("actividad", build_activity(data_dir, now, cfg.get("inactivity_days", ACT_DAYS)))):
         if obj is not None and write_if_changed(side_out(out, nm), obj):
             print(f"{nm}: datos escritos en {side_out(out, nm)}.")
     if out.exists():
