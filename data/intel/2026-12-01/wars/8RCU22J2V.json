@@ -8,22 +8,38 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 28,
+  "destruction": 64.93,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#YY2YJ9LVP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 105
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
     "name": "$--djayro--$",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#Y9JYGUJ99",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
@@ -44,14 +60,30 @@
     "name": "boboss",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#YGV8URV9P",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 174
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",
     "name": "JTMinimax",
     "th": 19,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 94
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -65,21 +97,45 @@
     "name": "probo123",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#QP0U0PCRV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 170
+     }
+    ]
    },
    {
     "tag": "#R2GGCQUG",
     "name": "Thierry. M.",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#PQRCYQYV9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#22UY0CRRV",
     "name": "Robin M",
     "th": 19,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#G2GLLLC9P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 109
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
@@ -93,7 +149,15 @@
     "name": "Bastiaan",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#Y0QCR9LQY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#2U9VU2L2L",
@@ -107,71 +171,143 @@
     "name": "joeri",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#GQLQL8LJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 99
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
     "name": "DeBrugH",
     "th": 19,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#R9CG2P8R8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 75
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 31,
+  "destruction": 70.27,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#2889PC89C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 110
+     }
+    ]
    },
    {
     "tag": "#8CVQPY0L8",
     "name": "BEŞİKTAŞ",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#RQRUC0LU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#YPUULCPP0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#20QY2UYQ2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 157
+     }
+    ]
    },
    {
     "tag": "#Y0QCR9LQY",
     "name": "☠️JØ₭ɆⱤ☠️",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#2U9VU2L2L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#LY88VY8QQ",
     "name": "Eyyuup",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#RPLU0PGY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 118
+     }
+    ]
    },
    {
     "tag": "#GQLQL8LJY",
@@ -185,21 +321,45 @@
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#2Y2LYLVJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 145
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#LJR0JR9UG",
+      "stars": 2,
+      "destruction": 71,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#YY2YJ9LVP",
     "name": "ridvan67",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#2CVRRP8QJ",
+      "stars": 2,
+      "destruction": 83,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
@@ -213,7 +373,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#R2GGCQUG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",

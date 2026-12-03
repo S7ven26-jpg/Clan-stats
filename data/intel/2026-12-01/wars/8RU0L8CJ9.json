@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RU0L8CJ9",
+ "round": 3,
+ "state": "preparation",
+ "start": "2026-12-04T19:47:19Z",
+ "end": "2026-12-05T19:47:19Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#9RCU8VC0",
+  "name": "Dragon boys",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#2CVRRP8QJ",
+    "name": "Mariska",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#RPLU0PGY",
+    "name": "$--djayro--$",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#2889PC89C",
+    "name": "jelle",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#PYYR2V90",
+    "name": "Poppetje1",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#20QY2UYQ2",
+    "name": "boboss",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#YPUULCPP0",
+    "name": "JTMinimax",
+    "th": 19,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#RQRUC0LU",
+    "name": "♾️DRIVER♾️",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2Y2LYLVJG",
+    "name": "probo123",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2GGCQUG",
+    "name": "Thierry. M.",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#22UY0CRRV",
+    "name": "Robin M",
+    "th": 19,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#9JUCCVULC",
+    "name": "Thierry 4",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#29PUU9LVP",
+    "name": "Bastiaan",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#2U9VU2L2L",
+    "name": "CL0WN",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9L2Y8CJ",
+    "name": "joeri",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#LJR0JR9UG",
+    "name": "DeBrugH",
+    "th": 19,
+    "pos": 23,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#29LCLGYU9",
+  "name": "LINGKAR TIMUR",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#8QUGL2Q2P",
+    "name": "Dukun Cabul",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P82RQJU99",
+    "name": "♥ Dilla_96 ♥",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#R00U8VY",
+    "name": "guitar",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#20RYR8Q9Y",
+    "name": "Miqo",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R0VLY0L0",
+    "name": "Ferdy™",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#CVVUJCUU",
+    "name": "Kwei Cheng",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#VL8CV98Y",
+    "name": "FIRMAN FLN",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#RV9PQQ9V",
+    "name": "Princess⚪Kanaya",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#Y2J9V2JQR",
+    "name": "Tukang Suntik",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#8CYRR0JG0",
+    "name": "putra",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#2L222P2GU",
+    "name": "doeloer dewe",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#QQPUYJQGY",
+    "name": "Nicky Shinten",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#VL9PLJGC",
+    "name": "Batosai",
+    "th": 19,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#L2PYJQQG2",
+    "name": "Najma",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#9JVJ0G0JU",
+    "name": "WEWE GOMBEL",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   }
+  ]
+ }
+}

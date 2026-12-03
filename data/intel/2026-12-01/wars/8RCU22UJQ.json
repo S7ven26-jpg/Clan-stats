@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 7,
+  "destruction": 19.07,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -136,7 +136,15 @@
     "name": "Portgas D Ace",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#R00U8VY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     }
+    ]
    },
    {
     "tag": "#8GVLQUGL2",
@@ -206,7 +214,15 @@
     "name": "JohnausLissabon",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#VL8CV98Y",
+      "stars": 2,
+      "destruction": 98,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#P2QJUGJ0C",
@@ -220,7 +236,15 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#9JVJ0G0JU",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 150
+     }
+    ]
    },
    {
     "tag": "#82Q0PGV8G",

@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89000,
- "bb_points": 29050,
+ "bb_points": 29084,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -75,7 +75,7 @@
    "bb_trophies": 3935,
    "rank": 1,
    "donations": 82,
-   "received": 362,
+   "received": 412,
    "league": "Unranked"
   },
   {
@@ -88,7 +88,7 @@
    "bb_trophies": 4791,
    "rank": 2,
    "donations": 182,
-   "received": 260,
+   "received": 345,
    "league": "Titan League I"
   },
   {
@@ -110,10 +110,10 @@
    "role": "coLeader",
    "th": 18,
    "exp": 177,
-   "trophies": 456,
+   "trophies": 464,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1162,
+   "donations": 1247,
    "received": 208,
    "league": "Unranked"
   },
@@ -126,7 +126,7 @@
    "trophies": 765,
    "bb_trophies": 3411,
    "rank": 5,
-   "donations": 173,
+   "donations": 251,
    "received": 0,
    "league": "Unranked"
   },
@@ -139,8 +139,8 @@
    "trophies": 133,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 0,
-   "received": 57,
+   "donations": 30,
+   "received": 115,
    "league": "Unranked"
   },
   {
@@ -291,11 +291,11 @@
    "name": "DESTROYERS",
    "role": "member",
    "th": 15,
-   "exp": 210,
+   "exp": 211,
    "trophies": 322,
-   "bb_trophies": 3345,
+   "bb_trophies": 3395,
    "rank": 18,
-   "donations": 806,
+   "donations": 889,
    "received": 415,
    "league": "Unranked"
   },
@@ -306,10 +306,10 @@
    "th": 18,
    "exp": 184,
    "trophies": 198,
-   "bb_trophies": 3423,
+   "bb_trophies": 3440,
    "rank": 19,
    "donations": 535,
-   "received": 830,
+   "received": 913,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-03T16:57:08Z"
+ "fetched": "2026-12-03T21:00:23Z"
 }
