@@ -510,6 +510,31 @@ tr.me td{background:rgba(255,207,90,.12)}
 .sharewrap{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:18px;align-items:start}#shareCanvas{width:100%;height:auto;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);background:#050b24}
 .sharebtns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}#shareTxt{width:100%;box-sizing:border-box;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:14px;resize:vertical}
 @media (max-width:760px){.sharewrap{grid-template-columns:1fr}}
+.plsec .estool{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.plhead{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;border:2px solid #d9a93a88;background:linear-gradient(135deg,#3a2610 0%,#1a2554 60%,#101a3c 100%);box-shadow:inset 0 0 0 1px #00000055,0 6px 18px rgba(0,0,0,.35)}
+.plhead img{border-radius:14px;border:2px solid #d9a93a;flex:none}.plhead h2{color:#ffcf5a;text-shadow:0 2px 0 #000}
+.esb{font:inherit;font-weight:700;font-size:14px;cursor:pointer;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px}
+.esb[aria-pressed="true"]{background:linear-gradient(180deg,#ffd86b,#e0a526);color:#2b1a00;border-color:#a56e0b}
+.esb:active{transform:translateY(1px)}
+.esc{width:36px;height:36px;border-radius:50%;border:3px solid var(--line);cursor:pointer;padding:0}.esc[aria-pressed="true"]{border-color:var(--text);box-shadow:0 0 0 2px #d9a93a}
+.esin{font:inherit;font-size:16px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 11px;min-width:160px;flex:1 1 160px;max-width:320px;box-sizing:border-box;width:100%}
+.plwrap{display:grid;grid-template-columns:280px minmax(0,1fr);gap:12px;align-items:start}
+.plwrap:has(.pllib[hidden]){grid-template-columns:minmax(0,1fr)}
+.pllib{border:2px solid #b07a2c;border-radius:16px;padding:10px;background:linear-gradient(180deg,#3b2a14,#24180b);box-shadow:inset 0 0 0 2px #00000055;position:sticky;top:8px}
+.pllib[hidden]{display:none}
+.plcats{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 2px}.plcats .fchip{font-size:12px;padding:5px 9px}
+.plgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:6px;max-height:min(62vh,620px);overflow:auto;overscroll-behavior:contain;padding:2px}
+.plic{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;font:inherit;color:#f3e6c8;background:#00000033;border:1px solid #ffffff14;border-radius:12px;padding:6px 2px;cursor:pointer;min-height:44px}
+.plic[aria-pressed="true"]{background:#ffcf5a33;border-color:#ffcf5a;box-shadow:0 0 0 2px #ffcf5a88}
+.plcirc{width:48px;height:48px;border-radius:50%;background:#0b1530;box-shadow:0 0 0 3px var(--ring),0 3px 6px rgba(0,0,0,.5);display:grid;place-items:center;overflow:hidden}
+.plcirc img{width:84%;height:84%;object-fit:contain}.plcirc b{font-size:16px;color:#fff}
+.plnm{font-size:11px;line-height:1.15;text-align:center;max-width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.plic.plfail::after{content:"pendiente";position:absolute;top:2px;right:2px;font-size:9px;font-weight:800;background:#5a3a14;color:#ffd9a0;border-radius:6px;padding:1px 4px}.plrev{background:#14425a!important;color:#bfe8ff!important}.plpend{position:absolute;top:2px;right:2px;font-size:9px;font-weight:800;background:#5a3a14;color:#ffd9a0;border-radius:6px;padding:1px 4px}
+.plsel{position:absolute;z-index:2;top:8px;left:8px;right:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 10px;border-radius:12px;background:rgba(20,14,4,.88);border:1px solid #ffcf5a99;box-shadow:0 6px 16px rgba(0,0,0,.5)}.plsel .esb{min-height:40px;padding:6px 10px}.pltip{margin:4px 0;min-height:2.6em}.plsel[hidden]{display:none}.plsel b{margin-right:4px}
+.estage{position:relative;height:clamp(360px,72vh,780px);border-radius:16px;overflow:hidden;border:2px solid #d9a93a88;background:#050b24;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+#esCanvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.esl{display:grid;gap:6px}.esli{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+@media (max-width:760px){.plsec .estool{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin:6px 0}.plsec .estool::-webkit-scrollbar{display:none}.plsec .esb{font-size:13px;padding:6px 10px;min-height:42px;white-space:nowrap;flex:none}.plsec .esc{flex:none;width:34px;height:34px}.plsec .btn{white-space:nowrap;flex:none;padding:9px 14px}.plsel{flex-wrap:nowrap;overflow-x:auto}.plsel b{white-space:nowrap;font-size:13px}.plsec .estool .esin{min-width:200px}.plsec .estool .small{white-space:nowrap}.plwrap{grid-template-columns:minmax(0,1fr)}.pllib{position:static}.plgrid{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));max-height:34vh}.estage{height:62vh}.plhead img{width:56px;height:56px}}
 .lnsec{margin:0 0 18px}.lnsec h2{margin-top:0}
 .lnhero{position:relative;border-radius:22px;overflow:hidden;border:1px solid #d9a93a55;container-type:inline-size;background:#050b24}.lnbg{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
 .lnpanel{position:absolute;left:3cqw;top:4cqw;bottom:4cqw;width:36cqw;display:flex;flex-direction:column;justify-content:center;gap:1.3cqw}
@@ -601,7 +626,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const fmt = (n, d = 1) => n == null ? "–" : Number(n).toLocaleString("es", {minimumFractionDigits: d, maximumFractionDigits: d});
 const int = n => n == null ? "–" : Number(n).toLocaleString("es");
 const ICON = n => `<img class="ticon" src="img/ui/banner-${n}.webp" alt="">`;
-const TABS = [["clan","🏠 Inicio del clan"],["resumen","🏆 Resumen"],["perfil","👤 Mi perfil"],["jugadores",ICON("green") + "Jugadores"],["guerras",ICON("red") + "Guerras"],["cwl",ICON("blue") + "CWL"],["scout","🔭 Scouting CWL"],["coaching","🎯 Coaching"],["bonos","🎖️ Bonos CWL"],["capital","🏰 Asaltos de la Capital"],["donaciones","💝 Donaciones"],["inactivos","🚨 Inactivos"],["fama","🏛️ Salón de la fama"],["tendencias","📈 Tendencias"],["guia","❓ Guía"]];
+const TABS = [["clan","🏠 Inicio del clan"],["resumen","🏆 Resumen"],["perfil","👤 Mi perfil"],["jugadores",ICON("green") + "Jugadores"],["guerras",ICON("red") + "Guerras"],["cwl",ICON("blue") + "CWL"],["scout","🔭 Scouting CWL"],["coaching","🎯 Coaching"],["estrategia","🗺️ Planificador de Ataques"],["bonos","🎖️ Bonos CWL"],["capital","🏰 Asaltos de la Capital"],["donaciones","💝 Donaciones"],["inactivos","🚨 Inactivos"],["fama","🏛️ Salón de la fama"],["tendencias","📈 Tendencias"],["guia","❓ Guía"]];
 const state = {donFilter: "all", donKey: null, scoutSel: null, scoutKey: null, capWeek: null, capKey: null, season: null, tab: "clan", mode: "all", sort: {key: "score", dir: -1}, player: null};
 let DATA = null;
 
@@ -1041,13 +1066,13 @@ async function loadExtra(name) {
   if (name in EXTRA) return;
   EXTRA[name] = undefined;
   try {
-    const r = await fetch(`data/${name}${name !== "armies" && new URLSearchParams(location.search).has("demo") ? "_demo" : ""}.json`, {cache: "no-store"});
+    const r = await fetch(`data/${name}${!["armies", "planner-icons"].includes(name) && new URLSearchParams(location.search).has("demo") ? "_demo" : ""}.json`, {cache: "no-store"});
     if (r.ok) EXTRA[name] = await r.json();
     else EXTRA[name] = [403, 404, 410].includes(r.status) ? null : {error: true, detail: "HTTP " + r.status};
   } catch (e) { EXTRA[name] = {error: true, detail: String((e && e.message) || e)}; }
   if ((EXTRA_TABS[name] || [name]).includes(state.tab)) render({quiet: true});
 }
-const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"]};
+const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"], "planner-icons": ["estrategia"]};
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-retry]"); if (!b) return;
   delete EXTRA[b.dataset.retry]; render({quiet: true});
@@ -1617,6 +1642,339 @@ document.addEventListener("click", async e => {
   } catch (err) { if (err && err.name !== "AbortError") say("No se pudo completar la acción. Intenta con «Descargar PNG»."); }
 });
 
+/* ---------- Planificador de Ataques: captura de base + iconos + flechas ---------- */
+const PL_KEY = "arepa-planificador-v1", PL_OLD = "arepa-estrategia-v1", PL_DRAFT = "arepa-planificador-borrador", PL_OLD_DRAFT = "arepa-estrategia-borrador", PL_MAXSAVE = 6;
+const PL_CATS = [["all", "Todas"], ["troop", "Tropas"], ["super", "Supertropas"], ["hero", "Héroes"], ["pet", "Mascotas"], ["spell", "Hechizos"], ["siege", "Asedio"]];
+const PL_RING = {troop: "#4da3ff", super: "#b46bff", hero: "#ffcf5a", pet: "#4ddf8a", spell: "#ff7ad9", siege: "#d39a55"};
+const PL_COLORS = [["#ffcf5a", "Dorado"], ["#ff5a4d", "Rojo"], ["#4da3ff", "Azul"], ["#4ddf8a", "Verde"], ["#ffffff", "Blanco"]];
+const PL_TOOLS = [["select", "👆 Mover"], ["arrow", "➡️ Flecha"], ["route", "✏️ Ruta"], ["num", "🔢 Número"], ["danger", "⚠️ Peligro"], ["text", "📝 Nota"], ["pan", "🖐️ Desplazar"]];
+const PL_WIDTHS = [["Fino", 4], ["Medio", 7], ["Grueso", 11]];
+const PL_LEGACY = {dragon: "🐉", yeti: "🦍", bowler: "🎳", hero: "👑", rayo: "⚡", freeze: "❄️", veneno: "☠️", rabia: "💢", target: "🎯", entrada: "🚩"};
+const PL_POINT = ["icon", "num", "text", "danger", "mark"];
+const ES = {tool: "select", color: PL_COLORS[1][0], wi: 1, icon: null, cat: "all", q: "", text: "", items: [], hist: [], redo: [], sel: -1, bg: null, bgData: null, name: "", view: {s: 1, x: 0, y: 0}, num: 1, msg: "", confirmClear: false, fit: true, init: false, cur: null, ro: null, lib: true, imgs: new Map()};
+const plCat = () => { const A = EXTRA["planner-icons"]; return (A && Array.isArray(A.icons)) ? A.icons : []; };
+const plIcon = id => { const C = plCat(), k = String(id); return C.find(i => i.id === k) || C.find(i => i.id === k.replace(/-spell$/, "").replace(/-/g, "_")); };   // tambien acepta los ids viejos con guiones
+const plDims = () => ES.bg ? {W: ES.bg.width, H: ES.bg.height} : {W: 1600, H: 1200};
+const plU = () => { const {W, H} = plDims(); return Math.max(W, H) / 1000; };
+const plMsg = t => { ES.msg = t; const m = document.getElementById("esMsg"); if (m) m.textContent = t; };
+const plInit = n => { const w = String(n).replace(/\bSpell\b/gi, "").replace(/\./g, "").trim().split(/\s+/).filter(Boolean); return (w.length > 1 ? w[0][0] + w[1][0] : (w[0] || "?").slice(0, 2)).toUpperCase(); };
+const plImgSrc = ic => ic && typeof ic.img === "string" && /^img\/planner\/[\w-]+\/[\w.-]+\.(webp|png|jpg)$/.test(ic.img) ? ic.img : null;
+function plImg(ic) {   // imagen autentica del catalogo; null si no hay o no cargo
+  const src = plImgSrc(ic); if (!src) return null;
+  let r = ES.imgs.get(ic.id);
+  if (!r) { const im = new Image(); r = {im, ok: false, bad: false}; ES.imgs.set(ic.id, r); im.onload = () => { r.ok = true; plDraw(); plLibRefresh(); }; im.onerror = () => { r.bad = true; plLibRefresh(); }; im.src = src; }
+  return r.ok ? r.im : null;
+}
+const plReady = ic => { const r = ic && ES.imgs.get(ic.id); return !!(r && r.ok); };
+let plTimer = 0;
+function plSaveDraft() {
+  clearTimeout(plTimer);
+  plTimer = setTimeout(() => { try { localStorage.setItem(PL_DRAFT, JSON.stringify({name: ES.name, bgData: ES.bgData, items: ES.items, num: ES.num})); } catch (e) { /* sin espacio: el borrador es opcional */ } }, 500);
+}
+const plSnap = () => { ES.hist.push(JSON.stringify(ES.items)); if (ES.hist.length > 80) ES.hist.shift(); ES.redo = []; ES.confirmClear = false; };
+function plRad(it, u) {
+  const k = it.k || 1;
+  return it.t === "icon" ? 40 * u * k : it.t === "num" ? 24 * u * k : it.t === "danger" ? 80 * u * k : it.t === "mark" ? 28 * u * k : 0;
+}
+function plItem(ctx, it, u, sel) {
+  const k = it.k || 1; ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
+  if (it.t === "route" || it.t === "pen") { ctx.strokeStyle = ctx.fillStyle = it.c; ctx.lineWidth = it.w * u; ctx.setLineDash([it.w * u * 2.2, it.w * u * 1.6]); ctx.beginPath();
+    if (it.pts.length === 1) { ctx.arc(it.pts[0][0], it.pts[0][1], it.w * u / 2, 0, 7); ctx.fill(); } else { ctx.moveTo(it.pts[0][0], it.pts[0][1]); for (const p of it.pts.slice(1)) ctx.lineTo(p[0], p[1]); ctx.stroke(); } }
+  else if (it.t === "arrow") { const [x1, y1] = it.a, [x2, y2] = it.b, ang = Math.atan2(y2 - y1, x2 - x1), hl = 5 * it.w * u + 14 * u;
+    ctx.shadowColor = "rgba(0,0,0,.7)"; ctx.shadowBlur = 6 * u; ctx.strokeStyle = ctx.fillStyle = it.c; ctx.lineWidth = it.w * u; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2 - Math.cos(ang) * hl * .6, y2 - Math.sin(ang) * hl * .6); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - hl * Math.cos(ang - .45), y2 - hl * Math.sin(ang - .45)); ctx.lineTo(x2 - hl * Math.cos(ang + .45), y2 - hl * Math.sin(ang + .45)); ctx.closePath(); ctx.fill(); }
+  else if (it.t === "icon") { const ic = plIcon(it.id), r = plRad(it, u), ring = PL_RING[ic && ic.cat] || "#a9b8e6", im = plImg(ic);
+    ctx.shadowColor = "rgba(0,0,0,.6)"; ctx.shadowBlur = 8 * u; ctx.beginPath(); ctx.arc(it.x, it.y, r, 0, 7); ctx.fillStyle = "rgba(8,16,48,.88)"; ctx.fill(); ctx.shadowBlur = 0;
+    if (im) { const s = r * 1.62, iw = im.naturalWidth || im.width, ih = im.naturalHeight || im.height, f = Math.min(s / iw, s / ih); ctx.drawImage(im, it.x - iw * f / 2, it.y - ih * f / 2, iw * f, ih * f); }   // sin recortar: la ilustracion queda entera dentro del circulo
+    else { ctx.fillStyle = "#fff"; ctx.font = `800 ${r * .72}px Inter, system-ui, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(plInit(ic ? ic.name : it.id), it.x, it.y + r * .04);
+      ctx.font = `700 ${Math.max(10 * u, r * .34)}px Inter, system-ui, sans-serif`; ctx.lineWidth = 4 * u; ctx.strokeStyle = "rgba(0,0,0,.85)"; const nm = ic ? ic.nombre : it.id; ctx.strokeText(nm, it.x, it.y + r + 14 * u * k); ctx.fillText(nm, it.x, it.y + r + 14 * u * k); }
+    ctx.beginPath(); ctx.arc(it.x, it.y, r, 0, 7); ctx.strokeStyle = ring; ctx.lineWidth = 4 * u * Math.min(1.4, k); ctx.stroke(); }
+  else if (it.t === "num") { const r = plRad(it, u); ctx.shadowColor = "rgba(0,0,0,.6)"; ctx.shadowBlur = 6 * u; ctx.beginPath(); ctx.arc(it.x, it.y, r, 0, 7); ctx.fillStyle = it.c; ctx.fill(); ctx.shadowBlur = 0; ctx.strokeStyle = "#0b1a4a"; ctx.lineWidth = 3 * u; ctx.stroke();
+    ctx.font = `800 ${r * 1.2}px Inter, system-ui, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#0b1a4a"; ctx.fillText(String(it.n), it.x, it.y + r * .08); }
+  else if (it.t === "danger") { const r = plRad(it, u); ctx.beginPath(); ctx.arc(it.x, it.y, r, 0, 7); ctx.fillStyle = "rgba(255,60,50,.22)"; ctx.fill(); ctx.setLineDash([10 * u, 7 * u]); ctx.strokeStyle = "#ff4a3d"; ctx.lineWidth = 4 * u; ctx.stroke(); ctx.setLineDash([]);
+    ctx.font = `${22 * u * k}px system-ui, "Apple Color Emoji", "Segoe UI Emoji", sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("⚠️", it.x, it.y - r + 16 * u * k); }
+  else if (it.t === "text") { const fs = 32 * u * k; ctx.font = `800 ${fs}px Inter, system-ui, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; const w = ctx.measureText(it.s).width;
+    ctx.fillStyle = "rgba(43,28,10,.82)"; ctx.beginPath(); ctx.roundRect(it.x - w / 2 - 12 * u, it.y - fs * .75, w + 24 * u, fs * 1.5, 10 * u); ctx.fill(); ctx.strokeStyle = "#d9a93a"; ctx.lineWidth = 2.5 * u; ctx.stroke();
+    ctx.fillStyle = it.c; ctx.fillText(it.s, it.x, it.y + fs * .04); it._w = w + 24 * u; it._h = fs * 1.5; }
+  else if (it.t === "mark") { const r = plRad(it, u); ctx.beginPath(); ctx.arc(it.x, it.y, r, 0, 7); ctx.fillStyle = "rgba(11,26,74,.82)"; ctx.fill(); ctx.strokeStyle = it.c; ctx.lineWidth = 4 * u; ctx.stroke();
+    ctx.font = `${r * 1.1}px system-ui, "Apple Color Emoji", "Segoe UI Emoji", sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#fff"; ctx.fillText(PL_LEGACY[it.k2 || it.kind] || "📍", it.x, it.y + 2 * u); }
+  if (sel) { ctx.setLineDash([8 * u, 6 * u]); ctx.strokeStyle = "#ffcf5a"; ctx.lineWidth = 3 * u; const b = plBox(it, u); ctx.strokeRect(b[0] - 8 * u, b[1] - 8 * u, b[2] - b[0] + 16 * u, b[3] - b[1] + 16 * u); }
+  ctx.restore();
+}
+function plBox(it, u) {
+  if (it.t === "arrow") return [Math.min(it.a[0], it.b[0]), Math.min(it.a[1], it.b[1]), Math.max(it.a[0], it.b[0]), Math.max(it.a[1], it.b[1])];
+  if (it.t === "route" || it.t === "pen") { const xs = it.pts.map(p => p[0]), ys = it.pts.map(p => p[1]); return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; }
+  if (it.t === "text") { const w = (it._w || 100 * u) / 2, h = (it._h || 40 * u) / 2; return [it.x - w, it.y - h, it.x + w, it.y + h]; }
+  const r = plRad(it, u); return [it.x - r, it.y - r, it.x + r, it.y + r];
+}
+function plScene(ctx, W, H, items, sel) {
+  const u = Math.max(W, H) / 1000;
+  if (ES.bg) ctx.drawImage(ES.bg, 0, 0, W, H);
+  else { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#14235a"); g.addColorStop(1, "#070d24"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = "rgba(140,170,255,.12)"; ctx.lineWidth = 1; ctx.beginPath(); for (let x = 0; x <= W; x += 40 * u) { ctx.moveTo(x, 0); ctx.lineTo(x, H); } for (let y = 0; y <= H; y += 40 * u) { ctx.moveTo(0, y); ctx.lineTo(W, y); } ctx.stroke(); }
+  // capa de estrategia: zonas de peligro y rutas debajo, iconos y notas encima
+  const ord = t => ({danger: 0, route: 1, pen: 1, arrow: 2}[t] ?? 3);
+  items.map((it, i) => [it, i]).sort((a, b) => ord(a[0].t) - ord(b[0].t) || a[1] - b[1]).forEach(([it, i]) => plItem(ctx, it, u, i === sel));
+}
+function plDraw() {
+  const cv = document.getElementById("esCanvas"); if (!cv) return;
+  const ctx = cv.getContext("2d"), dpr = cv.width / (cv.clientWidth || 1), {W, H} = plDims(), v = ES.view;
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = "#050b24"; ctx.fillRect(0, 0, cv.width, cv.height);
+  ctx.setTransform(dpr * v.s, 0, 0, dpr * v.s, dpr * v.x, dpr * v.y);
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.clip();
+  plScene(ctx, W, H, ES.cur ? [...ES.items, ES.cur] : ES.items, ES.sel); ctx.restore();
+  if (!ES.bg && !ES.items.length && !ES.cur) { ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.fillStyle = "#a9b8e6"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.font = "700 17px Inter, system-ui, sans-serif"; ctx.fillText("Sube la captura de una base enemiga", cv.clientWidth / 2, cv.clientHeight / 2 - 12);
+    ctx.font = "600 14px Inter, system-ui, sans-serif"; ctx.fillText("o pégala con Ctrl+V · también puedes planear en blanco", cv.clientWidth / 2, cv.clientHeight / 2 + 14); }
+}
+function plFit() { const cv = document.getElementById("esCanvas"); if (!cv) return; const {W, H} = plDims(), cw = cv.clientWidth, ch = cv.clientHeight, s = Math.min(cw / W, ch / H) * .98; ES.view = {s, x: (cw - W * s) / 2, y: (ch - H * s) / 2}; ES.fit = false; }
+function plSize() { const cv = document.getElementById("esCanvas"); if (!cv || !cv.clientWidth) return; const dpr = Math.min(window.devicePixelRatio || 1, 2); cv.width = Math.round(cv.clientWidth * dpr); cv.height = Math.round(cv.clientHeight * dpr); if (ES.fit) plFit(); plDraw(); }
+function plHit(q, tolPx) {
+  const u = plU(), tol = tolPx / ES.view.s, dseg = (p, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], L = dx * dx + dy * dy || 1, t = Math.max(0, Math.min(1, ((p.x - a[0]) * dx + (p.y - a[1]) * dy) / L)); return Math.hypot(p.x - a[0] - t * dx, p.y - a[1] - t * dy); };
+  const ord = t => ({danger: 0, route: 1, pen: 1, arrow: 2}[t] ?? 3), idx = ES.items.map((it, i) => i).sort((a, b) => ord(ES.items[b].t) - ord(ES.items[a].t) || b - a);
+  for (const i of idx) { const it = ES.items[i];
+    if (it.t === "arrow" && dseg(q, it.a, it.b) < it.w * u / 2 + tol) return i;
+    if ((it.t === "route" || it.t === "pen") && it.pts.some((p, k) => k && dseg(q, it.pts[k - 1], p) < it.w * u / 2 + tol)) return i;
+    if (it.t === "text") { const b = plBox(it, u); if (q.x > b[0] - tol && q.x < b[2] + tol && q.y > b[1] - tol && q.y < b[3] + tol) return i; }
+    if (it.t === "danger") { const d = Math.hypot(q.x - it.x, q.y - it.y); if (d < plRad(it, u) + tol) return i; }
+    else if (PL_POINT.includes(it.t) && Math.hypot(q.x - it.x, q.y - it.y) < plRad(it, u) + tol) return i; }
+  return -1;
+}
+function plMoveBy(it, dx, dy) {
+  if (it.t === "arrow") { it.a = [it.a[0] + dx, it.a[1] + dy]; it.b = [it.b[0] + dx, it.b[1] + dy]; }
+  else if (it.t === "route" || it.t === "pen") it.pts = it.pts.map(p => [p[0] + dx, p[1] + dy]);
+  else { it.x += dx; it.y += dy; }
+}
+function plSelect(i) { ES.sel = i; const it = ES.items[i]; if (it && it.t === "text") { ES.text = it.s; const t = document.getElementById("esText"); if (t) t.value = it.s; } plUI(); plDraw(); }
+function plAdd(it) { plSnap(); ES.items.push(it); ES.sel = ES.items.length - 1; plSaveDraft(); plUI(); plDraw(); }
+function plMount() {
+  const cv = document.getElementById("esCanvas"); if (!cv) return;
+  if (ES.ro) ES.ro.disconnect(); ES.cur = null;
+  if (window.ResizeObserver) { ES.ro = new ResizeObserver(() => plSize()); ES.ro.observe(cv.parentNode); }
+  plSize(); plLibRefresh(); plUI();
+  if (!ES.init) { ES.init = true; try { const d = JSON.parse(localStorage.getItem(PL_DRAFT) || localStorage.getItem(PL_OLD_DRAFT) || "null"); if (d && (d.bgData || (d.items && d.items.length))) plApply(d, "Se recuperó tu último borrador."); } catch (e) { /* borrador dañado: se ignora */ } }
+  const ptrs = new Map(); let g = null, pinch = null;
+  const pos = e => { const r = cv.getBoundingClientRect(); return {x: e.clientX - r.left, y: e.clientY - r.top}; };
+  const toImg = p => ({x: (p.x - ES.view.x) / ES.view.s, y: (p.y - ES.view.y) / ES.view.s});
+  const zoomAt = (p, k) => { const ip = toImg(p), s = Math.min(10, Math.max(.15, ES.view.s * k)); ES.view = {s, x: p.x - ip.x * s, y: p.y - ip.y * s}; };
+  cv.addEventListener("wheel", e => { e.preventDefault(); zoomAt(pos(e), Math.pow(1.0015, -e.deltaY)); plDraw(); }, {passive: false});
+  cv.addEventListener("contextmenu", e => e.preventDefault());
+  cv.addEventListener("pointerdown", e => {
+    cv.setPointerCapture(e.pointerId); const p = pos(e); ptrs.set(e.pointerId, p);
+    if (ptrs.size === 2) { if (g && g.snapped) { ES.items = JSON.parse(ES.hist.pop()); } ES.cur = null; const [a, b] = [...ptrs.values()]; pinch = {d: Math.hypot(a.x - b.x, a.y - b.y) || 1, m: {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2}}; if (g) g.pinched = true; plDraw(); return; }
+    if (ptrs.size > 2) return;
+    const q = toImg(p), w = PL_WIDTHS[ES.wi][1], touch = e.pointerType === "touch";
+    g = {start: p, last: q, moved: false, pinched: false, vx: ES.view.x, vy: ES.view.y, drag: -1, snapped: false};
+    if (ES.tool === "arrow") ES.cur = {t: "arrow", c: ES.color, w, a: [q.x, q.y], b: [q.x, q.y]};
+    else if (ES.tool === "route") ES.cur = {t: "route", c: ES.color, w, pts: [[q.x, q.y]]};
+    else if (ES.tool !== "pan") { const h = plHit(q, touch ? 16 : 8); if (h >= 0) { g.drag = h; if (ES.sel !== h) plSelect(h); } }
+    plDraw();
+  });
+  cv.addEventListener("pointermove", e => {
+    if (!ptrs.has(e.pointerId)) return; const p = pos(e); ptrs.set(e.pointerId, p);
+    if (ptrs.size >= 2 && pinch) { const [a, b] = [...ptrs.values()], d = Math.hypot(a.x - b.x, a.y - b.y) || 1, m = {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2}, ip = toImg(pinch.m), s = Math.min(10, Math.max(.15, ES.view.s * d / pinch.d));
+      ES.view = {s, x: m.x - ip.x * s, y: m.y - ip.y * s}; pinch = {d, m}; plDraw(); return; }
+    if (!g || g.pinched) return; if (Math.hypot(p.x - g.start.x, p.y - g.start.y) > 6) g.moved = true; const q = toImg(p);
+    if (ES.cur && ES.cur.t === "route") { const l = ES.cur.pts[ES.cur.pts.length - 1]; if (Math.hypot(q.x - l[0], q.y - l[1]) * ES.view.s > 2) ES.cur.pts.push([q.x, q.y]); }
+    else if (ES.cur && ES.cur.t === "arrow") ES.cur.b = [q.x, q.y];
+    else if (g.drag >= 0 && g.moved) { if (!g.snapped) { plSnap(); g.snapped = true; } plMoveBy(ES.items[g.drag], q.x - g.last.x, q.y - g.last.y); }
+    else if (g.moved) ES.view = {...ES.view, x: g.vx + p.x - g.start.x, y: g.vy + p.y - g.start.y};
+    g.last = q; plDraw();
+  });
+  const end = (e, cancel) => {
+    if (!ptrs.has(e.pointerId)) return; const p = pos(e); ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null;
+    if (ptrs.size > 0 || !g) { if (!ptrs.size) g = null; return; }
+    const q0 = toImg(p), {W: BW, H: BH} = plDims(), q = {x: Math.min(BW, Math.max(0, q0.x)), y: Math.min(BH, Math.max(0, q0.y))}, c = ES.cur, G = g; ES.cur = null; g = null;
+    if (cancel || G.pinched) { plDraw(); return; }
+    if (c && c.t === "route") { if (c.pts.length > 1) plAdd(c); else plDraw(); return; }
+    if (c && c.t === "arrow") { if (Math.hypot(c.b[0] - c.a[0], c.b[1] - c.a[1]) * ES.view.s > 14) plAdd(c); else { plMsg("Arrastra para dibujar la flecha, desde el inicio hasta el final."); plDraw(); } return; }
+    if (G.drag >= 0) { if (G.snapped) plSaveDraft(); plUI(); plDraw(); return; }
+    if (G.moved) { plDraw(); return; }
+    if (ES.tool === "select" || ES.tool === "pan") { ES.sel = -1; plUI(); plDraw(); return; }
+    if (ES.tool === "place" && ES.icon) plAdd({t: "icon", id: ES.icon, x: q.x, y: q.y, k: 1});
+    else if (ES.tool === "num") { plAdd({t: "num", n: ES.num, c: ES.color, x: q.x, y: q.y, k: 1}); ES.num++; plUI(); }
+    else if (ES.tool === "danger") plAdd({t: "danger", x: q.x, y: q.y, k: 1});
+    else if (ES.tool === "text") { const s = ES.text.trim().slice(0, 50); if (s) plAdd({t: "text", s, c: ES.color, x: q.x, y: q.y, k: 1}); else plMsg("Escribe primero la nota en el cuadro «Nota» y luego toca la base."); }
+  };
+  cv.addEventListener("pointerup", e => end(e, false)); cv.addEventListener("pointercancel", e => end(e, true));
+}
+function plUI() {   // actualiza botones sin redibujar la pestaña (no se pierde el foco ni el scroll del panel)
+  const S = document.querySelector(".plsec"); if (!S) return;
+  S.querySelectorAll("[data-es^='tool:']").forEach(b => b.setAttribute("aria-pressed", ES.tool === b.dataset.es.slice(5)));
+  S.querySelectorAll("[data-es^='color:']").forEach(b => b.setAttribute("aria-pressed", ES.color === b.dataset.es.slice(6)));
+  S.querySelectorAll("[data-es^='width:']").forEach(b => b.setAttribute("aria-pressed", ES.wi === +b.dataset.es.slice(6)));
+  S.querySelectorAll("[data-plicon]").forEach(b => b.setAttribute("aria-pressed", ES.tool === "place" && ES.icon === b.dataset.plicon));
+  const n = document.getElementById("esNum"); if (n) n.textContent = ES.num;
+  const it = ES.items[ES.sel], bar = document.getElementById("plSelBar");
+  if (bar) { if (!it) { bar.hidden = true; } else { bar.hidden = false; const ic = it.t === "icon" && plIcon(it.id);
+    document.getElementById("plSelName").textContent = it.t === "icon" ? (ic ? ic.nombre : it.id) : {num: `Número ${it.n}`, text: "Nota", danger: "Zona de peligro", arrow: "Flecha", route: "Ruta", pen: "Ruta", mark: "Marcador"}[it.t] || "Elemento";
+    bar.querySelectorAll("[data-es='bigger'],[data-es='smaller']").forEach(b => { b.hidden = !PL_POINT.includes(it.t); }); } }
+  const cl = S.querySelector("[data-es='clear']"); if (cl) { cl.textContent = ES.confirmClear ? "⚠️ ¿Borrar todo? Toca otra vez" : "🗑️ Limpiar todo"; cl.style.borderColor = ES.confirmClear ? "#ff5a4d" : ""; }
+  const lp = document.getElementById("plLib"), lb = S.querySelector("[data-es='lib']"); if (lp) lp.hidden = !ES.lib; if (lb) lb.textContent = ES.lib ? "🧰 Ocultar iconos" : "🧰 Mostrar iconos";
+  const tip = document.getElementById("plTip"); if (tip) tip.textContent = ES.tool === "place" && ES.icon ? `Toca la base para colocar: ${(plIcon(ES.icon) || {}).nombre || ES.icon}. Puedes tocar varias veces.` : {select: "Toca un elemento para seleccionarlo y arrástralo para moverlo. Arrastra en vacío para desplazar la base.", arrow: "Arrastra desde el inicio hasta el final de la flecha.", route: "Dibuja la ruta con el dedo o el ratón.", num: "Toca la base para poner el siguiente número.", danger: "Toca una defensa para marcarla como peligro.", text: "Escribe la nota y toca la base.", pan: "Arrastra para desplazar. Pellizca con dos dedos para hacer zoom.", place: "Elige un icono del panel."}[ES.tool] || "";
+}
+function plLibHTML() {
+  const q = ES.q.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""), norm = s => String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const L = plCat().filter(i => (ES.cat === "all" || i.cat === ES.cat) && (!q || norm(i.name).includes(q) || norm(i.nombre).includes(q)));
+  if (!plCat().length) return `<p class="muted small">${EXTRA["planner-icons"] === undefined ? "Cargando iconos…" : "No se pudo cargar el catálogo de iconos."}</p>`;
+  if (!L.length) return `<p class="muted small">Ningún icono coincide con «${esc(ES.q)}».</p>`;
+  return L.map(i => { const r = ES.imgs.get(i.id), src = plImgSrc(i), ok = src && !(r && r.bad);
+    return `<button class="plic" data-plicon="${esc(i.id)}" aria-pressed="${ES.tool === "place" && ES.icon === i.id}" title="${esc(i.nombre)} · ${esc(i.name)}${ok ? "" : " (icono pendiente)"}" style="--ring:${PL_RING[i.cat]}">
+      <span class="plcirc">${ok ? `<img data-src="${esc(src)}" alt="" width="48" height="48" decoding="async" onerror="this.closest('.plic').classList.add('plfail');this.replaceWith(Object.assign(document.createElement('b'),{textContent:'${esc(plInit(i.name))}'}))">` : `<b>${esc(plInit(i.name))}</b>`}</span><span class="plnm">${esc(i.nombre)}</span>${ok ? (i.estado === "revisar" ? '<span class="plpend plrev">revisar</span>' : "") : '<span class="plpend">pendiente</span>'}</button>`; }).join("");
+}
+let plIO = null;
+function plLazy(g) {   // carga diferida real: solo los iconos visibles dentro del panel (loading="lazy" no basta en un panel con scroll)
+  const imgs = g.querySelectorAll("img[data-src]"), go = im => { im.src = im.dataset.src; im.removeAttribute("data-src"); };
+  if (plIO) plIO.disconnect();
+  if (!window.IntersectionObserver) { imgs.forEach(go); return; }
+  plIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { plIO.unobserve(e.target); go(e.target); } }), {root: g, rootMargin: "150px"});
+  imgs.forEach(im => plIO.observe(im));
+}
+function plLibRefresh() { const g = document.getElementById("plGrid"); if (g) { g.innerHTML = plLibHTML(); plLazy(g); } const c = document.getElementById("plCount"); if (c) { const A = plCat(), v = A.filter(i => plImgSrc(i) && !(ES.imgs.get(i.id) || {}).bad).length; c.textContent = A.length ? `${v} de ${A.length} iconos con imagen` : ""; } }
+async function plImgFrom(src) { return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; }); }
+async function plSetBg(src, keepItems) {
+  const img = await plImgFrom(src), k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas");
+  c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k)); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  ES.bg = c; ES.bgData = c.toDataURL("image/jpeg", .74); if (!keepItems) { ES.items = []; ES.hist = []; ES.redo = []; ES.num = 1; ES.sel = -1; } ES.fit = true; plSize(); plSaveDraft();
+}
+async function plLoadFile(f) {
+  if (!f) return;
+  if (!/^image\//.test(f.type) && !/\.(heic|heif)$/i.test(f.name || "")) { plMsg("Ese archivo no es una imagen."); return; }
+  const url = URL.createObjectURL(f);
+  try { await plSetBg(url, false); plMsg("Captura cargada. Elige iconos del panel y tócalos sobre la base."); plUI(); }
+  catch (e) { plMsg(/heic|heif/i.test(f.type + f.name) ? "Este navegador no abre fotos HEIC. En el iPhone usa una captura de pantalla (PNG) o elige «Más compatible» en Ajustes › Cámara › Formatos." : "No se pudo leer la imagen. Prueba con otra captura."); }
+  finally { URL.revokeObjectURL(url); }
+}
+function plClean(items) {   // valida y normaliza elementos (de borradores, guardadas o JSON importado)
+  const num = v => Number.isFinite(+v) ? +v : 0, col = c => /^#[0-9a-f]{6}$/i.test(c) ? c : "#ffcf5a", k = v => Math.min(4, Math.max(.4, num(v) || 1)), pt = p => Array.isArray(p) ? [num(p[0]), num(p[1])] : [0, 0];
+  return (Array.isArray(items) ? items : []).slice(0, 600).map(i => {
+    if (!i || typeof i !== "object") return null;
+    if (i.t === "icon" && typeof i.id === "string") return {t: "icon", id: i.id.slice(0, 60), x: num(i.x), y: num(i.y), k: k(i.k)};
+    if (i.t === "num") return {t: "num", n: Math.max(1, Math.round(num(i.n))), c: col(i.c), x: num(i.x), y: num(i.y), k: k(i.k)};
+    if (i.t === "text") return {t: "text", s: String(i.s || "").slice(0, 50), c: col(i.c), x: num(i.x), y: num(i.y), k: k(i.k)};
+    if (i.t === "danger") return {t: "danger", x: num(i.x), y: num(i.y), k: k(i.k)};
+    if (i.t === "arrow") return {t: "arrow", a: pt(i.a), b: pt(i.b), c: col(i.c), w: Math.min(20, Math.max(2, num(i.w) || 7))};
+    if ((i.t === "route" || i.t === "pen") && Array.isArray(i.pts) && i.pts.length) return {t: "route", pts: i.pts.slice(0, 3000).map(pt), c: col(i.c), w: Math.min(20, Math.max(2, num(i.w) || 7))};
+    if (i.t === "mark") return {t: "mark", kind: String(i.k2 || (typeof i.k === "string" ? i.k : "") || i.kind || "").slice(0, 20), c: col(i.c), x: num(i.x), y: num(i.y), k: 1};
+    return null;
+  }).filter(Boolean);
+}
+async function plApply(d, note) {
+  ES.name = String(d.name || "").slice(0, 40); ES.items = plClean(d.items); ES.hist = []; ES.redo = []; ES.sel = -1; ES.num = Math.max(1, +d.num || 0, ...ES.items.filter(i => i.t === "num").map(i => i.n + 1));
+  if (typeof d.bgData === "string" && /^data:image\/(jpeg|png|webp);base64,/.test(d.bgData)) { try { await plSetBg(d.bgData, true); } catch (e) { ES.bg = null; ES.bgData = null; } } else { ES.bg = null; ES.bgData = null; ES.fit = true; }
+  if (note) ES.msg = note; if (state.tab === "estrategia") render({quiet: true});
+}
+const plSaved = () => { const rd = k => { try { const l = JSON.parse(localStorage.getItem(k) || "[]"); return Array.isArray(l) ? l : []; } catch (e) { return []; } }; return [...rd(PL_KEY), ...rd(PL_OLD).map(s => ({...s, old: true}))]; };
+function viewEstrategia() {
+  if (EXTRA["planner-icons"] === undefined) loadExtra("planner-icons");
+  const sv = plSaved(), A = EXTRA["planner-icons"], b = (id, t, x = "") => `<button class="esb" data-es="${id}" ${x}>${t}</button>`;
+  const tools = PL_TOOLS.map(([k, t]) => `<button class="esb" data-es="tool:${k}" aria-pressed="${ES.tool === k}">${t}</button>`).join("");
+  const cols = PL_COLORS.map(([c, n]) => `<button class="esc" data-es="color:${c}" aria-label="${n}" title="${n}" aria-pressed="${ES.color === c}" style="background:${c}"></button>`).join("");
+  const wid = PL_WIDTHS.map(([n], i) => `<button class="esb" data-es="width:${i}" aria-pressed="${ES.wi === i}">${n}</button>`).join("");
+  const cats = PL_CATS.map(([k, t]) => `<button class="fchip${ES.cat === k ? " on" : ""}" data-plcat="${k}">${t}</button>`).join("");
+  return `<section class="plsec">
+    <div class="plhead"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="72" height="72"><div><h2 style="margin:0">Planificador de Ataques</h2><p class="muted small" style="margin:2px 0 0">El entrenador dice: sube la base, coloca tus tropas y comparte el plan con el clan.</p></div></div>
+    <div class="estool"><label class="btn gold" style="cursor:pointer">📷 Subir base<input id="esFile" type="file" accept="image/*" hidden></label>${b("lib", ES.lib ? "🧰 Ocultar iconos" : "🧰 Mostrar iconos")}${b("fit", "🔍 Ajustar base")}${b("zoomin", "➕ Zoom", 'aria-label="Acercar"')}${b("zoomout", "➖ Zoom", 'aria-label="Alejar"')}</div>
+    <div class="plwrap">
+      <aside id="plLib" class="pllib" ${ES.lib ? "" : "hidden"} aria-label="Biblioteca de iconos">
+        <input id="plQ" class="esin" type="search" placeholder="Buscar tropa, héroe, hechizo…" value="${esc(ES.q)}" aria-label="Buscar icono" style="max-width:none">
+        <div class="plcats">${cats}</div><p id="plCount" class="small muted" style="margin:4px 0"></p>
+        <div id="plGrid" class="plgrid">${plLibHTML()}</div>
+      </aside>
+      <div class="plmain">
+        <div class="estool" role="toolbar" aria-label="Herramientas">${tools}</div>
+        <div class="estool"><span class="small muted">Color</span>${cols}<span class="small muted" style="margin-left:6px">Grosor</span>${wid}</div>
+        <div class="estool"><input id="esText" class="esin" type="text" maxlength="50" placeholder="📝 Nota (escríbela y toca la base)" value="${esc(ES.text)}" aria-label="Texto de la nota"><span class="small muted">Siguiente número: <b id="esNum">${ES.num}</b></span>${b("undo", "↩️ Deshacer")}${b("redo", "↪️ Rehacer")}</div>
+        <p id="plTip" class="small muted pltip"></p>
+        <div class="estage" id="esStage"><div id="plSelBar" class="plsel" hidden><b id="plSelName"></b>${b("smaller", "➖", 'aria-label="Más pequeño"')}${b("bigger", "➕", 'aria-label="Más grande"')}${b("dup", "📄 Duplicar")}${b("del", "🗑️ Eliminar")}${b("unsel", "✖️", 'aria-label="Quitar selección"')}</div><canvas id="esCanvas" role="img" aria-label="Base con el plan de ataque: iconos, flechas, números y notas sobre la captura."></canvas></div>
+      </div>
+    </div>
+    <div class="estool" style="margin-top:10px"><input id="esName" class="esin" type="text" maxlength="40" placeholder="Nombre del plan (ej. Base 3 · TH18)" value="${esc(ES.name)}" aria-label="Nombre de la estrategia">
+      ${b("save", "💾 Guardar")}${b("png", "⬇️ Descargar PNG")}${b("share", "📤 Compartir")}${b("json", "🧾 Exportar JSON")}<label class="esb" style="cursor:pointer">📂 Importar JSON<input id="plJson" type="file" accept=".json,application/json" hidden></label>${b("clear", "🗑️ Limpiar todo")}</div>
+    <p id="esMsg" class="small muted" role="status">${esc(ES.msg)}</p>
+    ${sv.length ? `<h3 style="margin:14px 0 6px">Guardadas en este dispositivo</h3><div class="esl">${sv.map(s => `<div class="esli"><span><b>${esc(s.name || "Sin nombre")}</b> <span class="muted small">· ${esc(shortDate(s.date))} · ${(s.items || []).length} elementos</span></span><span><button class="esb" data-esload="${esc(s.id)}">Abrir</button> <button class="esb" data-esdel="${esc(s.id)}" aria-label="Borrar ${esc(s.name || "estrategia")}">🗑️</button></span></div>`).join("")}</div>` : ""}
+    <p class="muted small" style="margin-top:12px">Los planes guardados se quedan solo en este navegador. Para pasarlos a otro dispositivo usa «Exportar JSON» o manda el PNG. La captura no se envía a ningún servidor.</p>
+    <p class="muted small">${esc((A && A.aviso) || "Este material no es oficial y no está respaldado por Supercell. Para obtener más información, consulta la Política de contenidos de fans de Supercell: www.supercell.com/fan-content-policy.")} Las ilustraciones de tropas, héroes y hechizos son propiedad de Supercell. Iconos obtenidos de ClashKing Assets (<a href="https://github.com/ClashKingInc/ClashKingAssets" target="_blank" rel="noopener">github.com/ClashKingInc/ClashKingAssets</a>), con su agradecimiento.</p></section>`;
+}
+async function plExportBlob() {
+  const {W, H} = plDims(), FH = Math.round(Math.max(80, W * .07)), c = document.createElement("canvas"); c.width = W; c.height = H + FH; const x = c.getContext("2d");
+  plScene(x, W, H, ES.items, -1); x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#0b1a4a"; x.fillRect(0, H, W, FH); x.fillStyle = "#d9a93a"; x.fillRect(0, H, W, 4);
+  const F = "Inter, system-ui, sans-serif"; x.textBaseline = "middle"; x.textAlign = "left"; x.fillStyle = "#ffcf5a"; x.font = `800 ${Math.round(FH * .34)}px ${F}`; x.fillText(`Arepa con queso · ${ES.name || "Plan de ataque"}`, 24, H + FH * .4, W - 48);
+  x.fillStyle = "#a9b8e6"; x.font = `600 ${Math.round(FH * .17)}px ${F}`; x.fillText("Material no oficial, no respaldado por Supercell · supercell.com/fan-content-policy", 24, H + FH * .78, W - 48);
+  return new Promise(r => c.toBlob(r, "image/png"));
+}
+function plDownload(blob, name) { const k = document.createElement("a"); k.href = URL.createObjectURL(blob); k.download = name; document.body.appendChild(k); k.click(); k.remove(); setTimeout(() => URL.revokeObjectURL(k.href), 4000); }
+document.addEventListener("click", async e => {
+  if (!e.target.closest || !e.target.closest(".plsec")) return;
+  const ic = e.target.closest("[data-plicon]"), ct = e.target.closest("[data-plcat]");
+  if (ic) { const same = ES.tool === "place" && ES.icon === ic.dataset.plicon; ES.tool = same ? "select" : "place"; ES.icon = same ? null : ic.dataset.plicon; ES.sel = -1; plUI(); plDraw(); return; }
+  if (ct) { ES.cat = ct.dataset.plcat; document.querySelectorAll("[data-plcat]").forEach(b => b.classList.toggle("on", b === ct)); plLibRefresh(); return; }
+  const t = e.target.closest("[data-es], [data-esload], [data-esdel]"); if (!t) return;
+  if (t.dataset.esload || t.dataset.esdel) {
+    const id = t.dataset.esload || t.dataset.esdel, s = plSaved().find(z => z.id === id); if (!s) return;
+    if (t.dataset.esdel) { for (const k of [PL_KEY, PL_OLD]) { try { const l = JSON.parse(localStorage.getItem(k) || "[]"); if (Array.isArray(l)) localStorage.setItem(k, JSON.stringify(l.filter(z => z.id !== id))); } catch (er) { /* nada */ } } ES.msg = "Plan borrado."; render({quiet: true}); return; }
+    await plApply(s, `Abierto: ${s.name || "plan"}.`); return;
+  }
+  const [a, v] = t.dataset.es.split(/:(.*)/s), cv = document.getElementById("esCanvas"), it = ES.items[ES.sel];
+  if (a === "tool") { ES.tool = v; ES.icon = null; ES.confirmClear = false; if (v !== "select") ES.sel = -1; plUI(); plDraw(); }
+  else if (a === "color") { ES.color = v; if (it && "c" in it && it.t !== "icon") { plSnap(); it.c = v; plSaveDraft(); } plUI(); plDraw(); }
+  else if (a === "width") { ES.wi = +v; if (it && "w" in it) { plSnap(); it.w = PL_WIDTHS[ES.wi][1]; plSaveDraft(); } plUI(); plDraw(); }
+  else if (a === "lib") { ES.lib = !ES.lib; plUI(); }
+  else if (a === "bigger" || a === "smaller") { if (it && PL_POINT.includes(it.t)) { plSnap(); it.k = Math.min(4, Math.max(.4, (it.k || 1) * (a === "bigger" ? 1.2 : 1 / 1.2))); plSaveDraft(); plDraw(); } }
+  else if (a === "dup") { if (it) { const c = JSON.parse(JSON.stringify(it)), d = 24 * plU(); plMoveBy(c, d, d); if (c.t === "num") { c.n = ES.num++; } plAdd(c); } }
+  else if (a === "del") { if (it) { plSnap(); ES.items.splice(ES.sel, 1); ES.sel = -1; plSaveDraft(); plUI(); plDraw(); } }
+  else if (a === "unsel") { ES.sel = -1; plUI(); plDraw(); }
+  else if (a === "undo" || a === "redo") { const from = a === "undo" ? ES.hist : ES.redo, to = a === "undo" ? ES.redo : ES.hist; if (!from.length) return; to.push(JSON.stringify(ES.items)); ES.items = JSON.parse(from.pop()); ES.sel = -1; plSaveDraft(); plUI(); plDraw(); }
+  else if (a === "zoomin" || a === "zoomout") { if (cv) { const k = a === "zoomin" ? 1.25 : .8, p = {x: cv.clientWidth / 2, y: cv.clientHeight / 2}, ip = {x: (p.x - ES.view.x) / ES.view.s, y: (p.y - ES.view.y) / ES.view.s}, s = Math.min(10, Math.max(.15, ES.view.s * k)); ES.view = {s, x: p.x - ip.x * s, y: p.y - ip.y * s}; plDraw(); } }
+  else if (a === "fit") { plFit(); plDraw(); }
+  else if (a === "clear") { if (!ES.items.length && !ES.bg) return; if (!ES.confirmClear) { ES.confirmClear = true; plUI(); return; } plSnap(); ES.items = []; ES.num = 1; ES.bg = null; ES.bgData = null; ES.fit = true; ES.confirmClear = false; ES.name = ""; ES.sel = -1; ES.hist = []; ES.redo = []; plSaveDraft(); render({quiet: true}); }
+  else if (a === "save") {
+    if (!ES.items.length && !ES.bg) { plMsg("No hay nada que guardar todavía."); return; }
+    let l = []; try { l = JSON.parse(localStorage.getItem(PL_KEY) || "[]"); if (!Array.isArray(l)) l = []; } catch (er) { l = []; }
+    const rec = {id: "p" + Date.now().toString(36), name: ES.name.trim() || "Plan " + (l.length + 1), date: new Date().toISOString(), bgData: ES.bgData, items: ES.items, num: ES.num};
+    try { localStorage.setItem(PL_KEY, JSON.stringify([rec, ...l].slice(0, PL_MAXSAVE))); ES.msg = l.length >= PL_MAXSAVE ? `Guardado. Se borró el más antiguo (máximo ${PL_MAXSAVE}).` : "Guardado en este dispositivo."; }
+    catch (er) { ES.msg = "No hay espacio en este dispositivo. Usa «Exportar JSON» o borra algún plan guardado."; }
+    render({quiet: true});
+  }
+  else if (a === "json") {
+    const data = {app: "arepa-planificador", v: 1, name: ES.name, date: new Date().toISOString(), num: ES.num, bgData: ES.bgData, items: ES.items.map(i => { const c = {...i}; delete c._w; delete c._h; return c; })};
+    plDownload(new Blob([JSON.stringify(data)], {type: "application/json"}), `arepa-plan-${slug(ES.name || "ataque")}.json`); plMsg("JSON descargado. Ábrelo con «Importar JSON» en cualquier dispositivo.");
+  }
+  else if (a === "png" || a === "share") {
+    try {
+      ES.sel = -1; plUI(); plDraw();
+      const blob = await plExportBlob(), name = `arepa-con-queso-plan-${slug(ES.name || "ataque")}.png`, file = new File([blob], name, {type: "image/png"});
+      if (a === "share" && navigator.canShare && navigator.canShare({files: [file]})) { await navigator.share({files: [file], title: ES.name || "Plan de ataque"}); return; }
+      plDownload(blob, name); plMsg(a === "share" ? "Este navegador no puede compartir archivos: se descargó el PNG para que lo envíes." : "PNG descargado.");
+    } catch (er) { if (er && er.name !== "AbortError") plMsg("No se pudo completar la acción. Intenta con «Descargar PNG»."); }
+  }
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "esText") { ES.text = e.target.value; const it = ES.items[ES.sel]; if (it && it.t === "text") { it.s = e.target.value.slice(0, 50); plSaveDraft(); plDraw(); } }
+  else if (e.target.id === "esName") { ES.name = e.target.value; plSaveDraft(); }
+  else if (e.target.id === "plQ") { ES.q = e.target.value; plLibRefresh(); }
+});
+document.addEventListener("change", async e => {
+  if (e.target.id === "esFile") { plLoadFile(e.target.files && e.target.files[0]); e.target.value = ""; }
+  else if (e.target.id === "plJson") {
+    const f = e.target.files && e.target.files[0]; e.target.value = ""; if (!f) return;
+    if (f.size > 15e6) { plMsg("Ese archivo es demasiado grande para ser un plan."); return; }
+    try { const d = JSON.parse(await f.text()); if (!d || d.app !== "arepa-planificador" || !Array.isArray(d.items)) throw new Error("formato"); await plApply(d, `Importado: ${d.name || f.name}.`); plSaveDraft(); }
+    catch (er) { plMsg("Ese archivo no es un plan del Planificador de Ataques."); }
+  }
+});
+document.addEventListener("paste", e => { if (state.tab !== "estrategia" || /^(INPUT|TEXTAREA)$/.test(e.target.tagName || "")) return; const it = [...(e.clipboardData ? e.clipboardData.items : [])].find(i => i.type.startsWith("image/")); if (it) { e.preventDefault(); plLoadFile(it.getAsFile()); } });
+document.addEventListener("dragover", e => { if (state.tab === "estrategia" && e.target.closest && e.target.closest("#esStage")) e.preventDefault(); });
+document.addEventListener("drop", e => { if (state.tab === "estrategia" && e.target.closest && e.target.closest("#esStage")) { e.preventDefault(); const f = e.dataTransfer && e.dataTransfer.files[0]; if (f) plLoadFile(f); } });
+document.addEventListener("keydown", e => {
+  if (state.tab !== "estrategia" || /^(INPUT|TEXTAREA)$/.test(e.target.tagName || "")) return;
+  const k = e.key.toLowerCase(), q = s => document.querySelector(`.plsec [data-es="${s}"]`);
+  if ((e.ctrlKey || e.metaKey) && k === "z") { e.preventDefault(); q("undo")?.click(); }
+  else if ((e.ctrlKey || e.metaKey) && k === "y") { e.preventDefault(); q("redo")?.click(); }
+  else if ((k === "delete" || k === "backspace") && ES.sel >= 0) { e.preventDefault(); q("del")?.click(); }
+  else if (k === "escape") { ES.sel = -1; ES.tool = ES.tool === "place" ? "select" : ES.tool; ES.icon = null; plUI(); plDraw(); }
+});
+
 /* ---------- Coaching (mejores ejércitos por TH) ---------- */
 const CO_TH = [19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8];
 /* Banner por ficha: campo "banner" del JSON (ruta bajo img/coaching/), así cada TH tiene sus propias imágenes aunque repita nombre. Decorativo. */
@@ -1760,7 +2118,7 @@ function viewCapital() {
     <p class="muted small">El oro saqueado de cada jugador y las medallas del clan salen del registro de asaltos de Supercell. El oro aportado es un acumulado de por vida (no se puede separar por fin de semana) y son tres métricas distintas.</p>`;
 }
 
-const VIEWS = {coaching: viewCoaching, fama: viewFama, tendencias: viewTendencias, donaciones: viewDonaciones, inactivos: viewInactivos, clan: viewClan, scout: viewScout, resumen: viewResumen, perfil: viewPerfil, jugadores: viewJugadores, guerras: viewGuerras, cwl: viewCwl, bonos: viewBonos, capital: viewCapital, guia: viewGuia};
+const VIEWS = {coaching: viewCoaching, estrategia: viewEstrategia, fama: viewFama, tendencias: viewTendencias, donaciones: viewDonaciones, inactivos: viewInactivos, clan: viewClan, scout: viewScout, resumen: viewResumen, perfil: viewPerfil, jugadores: viewJugadores, guerras: viewGuerras, cwl: viewCwl, bonos: viewBonos, capital: viewCapital, guia: viewGuia};
 
 
 /* ---------- banners por pestana (ilustraciones propias; opcional: docs/img/banner-<pestana>.jpg) ---------- */
@@ -1800,6 +2158,7 @@ function render(opts = {}) {
   if (state.tab === "cwl") drawShare();
   if (state.tab === "guerras") drawWarShare();
   drawRoster();
+  if (state.tab === "estrategia") plMount();
   if (!quiet) { countUp(v); celebrate(v); }
 }
 
