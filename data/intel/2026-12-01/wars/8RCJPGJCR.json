@@ -8,15 +8,23 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 5,
-  "destruction": 14.67,
+  "stars": 19,
+  "destruction": 48.47,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#YPUULCPP0",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
@@ -74,21 +82,45 @@
     "name": "Rahul",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#2Y2LYLVJG",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#2QPVYVL8P",
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#RPLU0PGY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#9U0P9GJ0C",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
@@ -117,14 +149,30 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#LJR0JR9UG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
     "name": "sopho",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#2CVRRP8QJ",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",
