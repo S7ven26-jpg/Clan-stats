@@ -541,6 +541,32 @@ label.esb{display:inline-flex;align-items:center;box-sizing:border-box}
 .plsec.plfull .pllib{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:1001;max-height:46vh;border-radius:16px 16px 0 0;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 .plsec.plfull .plgrid{max-height:30vh}
 html.plnoscroll,html.plnoscroll body{overflow:hidden;overscroll-behavior:none}
+.cg{background:linear-gradient(180deg,var(--panel2),var(--panel));border:2px solid #d9a93a88;border-radius:18px;padding:14px;margin:0 0 18px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.cg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.cg-live{font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}.cg-live.on{border-color:#ff8a3d;color:#ffcf9a;background:#ff8a3d22}
+.cg-tw{overflow-x:auto}.cg-t{width:100%;border-collapse:separate;border-spacing:0 5px}
+.cg-t th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700;padding:0 8px;text-align:right}.cg-t th.l,.cg-t td.l{text-align:left}
+.cg-t td{background:var(--panel);padding:8px;text-align:right;font-weight:700;white-space:nowrap}.cg-t td:first-child{border-radius:12px 0 0 12px}.cg-t td:last-child{border-radius:0 12px 12px 0}
+.cg-t tr.us td{background:linear-gradient(90deg,#2b4fa3,#1d3570);box-shadow:inset 0 1px 0 #ffffff22}.cg-t tr.us td:first-child{box-shadow:inset 3px 0 0 #ffcf5a}
+.cg-pos{width:34px;text-align:center!important;font-size:17px}.cg-stars{font-size:17px;color:#ffcf5a}.cg-stars span,.cg-st span{font-size:.75em;margin-left:2px}
+.cg-cl{display:flex;align-items:center;gap:8px;white-space:normal}.cg-cl>span{display:flex;flex-direction:column;min-width:0}.cg-cl b{overflow-wrap:break-word;word-break:normal;line-height:1.2}.cg-dm{display:none}.cg-cl .small{font-weight:600}
+.cg-bd{width:34px;height:34px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.5))}.cg-bd.ph{display:flex;align-items:center;justify-content:center;font-size:20px}
+.cg-path{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.cg-pi{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:132px;max-width:170px;font:inherit;color:var(--text);text-align:left;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:8px 10px}
+.cg-pi b{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}.cg-sc{font-weight:800;color:#ffcf5a}
+.cg-pi.win{border-left-color:#3ccf6e}.cg-pi.lose{border-left-color:#ff5a4d}.cg-pi.tie{border-left-color:#a9b8e6}.cg-pi.live{border-left-color:#ff8a3d}.cg-pi.prep{border-left-color:#6b7bb0;opacity:.85}
+.cg-rcs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.cg-rc{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}.cg-rc i{width:8px;height:8px;border-radius:50%;background:#6b7bb0}
+.cg-rc.warEnded i{background:#3ccf6e}.cg-rc.inWar i{background:#ff8a3d;box-shadow:0 0 8px #ff8a3d}.cg-rc.preparation i{background:#4da3ff}.cg-rc.pending{opacity:.45;cursor:not-allowed}
+.cg-rh{margin:4px 2px 8px;color:var(--muted)}.cg-rh b{color:var(--text)}
+.cg-m{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 6px;border-radius:14px;overflow:hidden}.cg-m.us{box-shadow:0 0 0 2px #ffcf5a}
+.cg-side{display:flex;align-items:center;gap:8px;padding:9px 10px;background:var(--panel);min-width:0}.cg-side.r{flex-direction:row-reverse;text-align:right}
+.cg-nm{display:flex;flex-direction:column;min-width:0;flex:1}.cg-nm b{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cg-nm .small{opacity:.85}
+.cg-st{font-size:20px;font-weight:800;color:#ffcf5a;flex:none}
+.cg-side.win{background:linear-gradient(90deg,#1f6b3c,#2a8a4e)}.cg-side.r.win{background:linear-gradient(270deg,#1f6b3c,#2a8a4e)}
+.cg-side.lose{background:linear-gradient(90deg,#7a2a26,#9a3a33)}.cg-side.r.lose{background:linear-gradient(270deg,#7a2a26,#9a3a33)}
+.cg-side.live{background:linear-gradient(90deg,#8a4512,#b85d17)}.cg-side.r.live{background:linear-gradient(270deg,#8a4512,#b85d17)}
+.cg-side.tie{background:#3a4470}.cg-side.prep{background:var(--panel)}
+@media (max-width:560px){.cg{padding:10px;border-radius:14px}.cg-t td{padding:7px 6px}.cg-dc{display:none}.cg-dm{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:1px}.cg-pos{width:26px;font-size:15px}.cg-t td.l{white-space:normal;width:100%}.cg-bd{width:28px;height:28px}.cg-side{padding:8px 7px;gap:6px}.cg-st{font-size:17px}.cg-nm b{font-size:12px}.cg-nm .small{font-size:10.5px}}
 .esl{display:grid;gap:6px}.esli{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
 @media (max-width:760px){.plsec .estool{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin:6px 0}.plsec .estool::-webkit-scrollbar{display:none}.plsec .esb{font-size:13px;padding:6px 10px;min-height:42px;white-space:nowrap;flex:none}.plsec .esc{flex:none;width:34px;height:34px}.plsec .btn{white-space:nowrap;flex:none;padding:9px 14px}.plsel{flex-wrap:nowrap;overflow-x:auto}.plsel b{white-space:nowrap;font-size:13px}.plsec .estool .esin{min-width:200px}.plsec .estool .small{white-space:nowrap}.plwrap{grid-template-columns:minmax(0,1fr)}.pllib{position:static}.plgrid{grid-template-columns:repeat(auto-fill,minmax(64px,1fr));max-height:34vh}.estage{height:62vh}.plhead img{width:56px;height:56px}}
 .lnsec{margin:0 0 18px}.lnsec h2{margin-top:0}
@@ -818,10 +844,53 @@ function viewGuerras() {
   return warShareCard() + (l.length ? l.map(warCard).join("") : '<div class="empty">No hay guerras normales registradas en este periodo.</div>');
 }
 
+/* ---------- Estado del grupo de CWL (clasificacion + rondas de los 8 clanes) ---------- */
+const CG_LEAGUE = [["Champion League", "Liga de Campeones"], ["Master League", "Liga de Maestros"], ["Crystal League", "Liga de Cristal"], ["Gold League", "Liga de Oro"], ["Silver League", "Liga de Plata"], ["Bronze League", "Liga de Bronce"], ["Titan League", "Liga de Titanes"], ["Legend League", "Liga de Leyendas"], ["Unranked", "Sin liga"]];
+const cgLeague = n => { if (!n) return ""; for (const [en, es] of CG_LEAGUE) if (n.startsWith(en)) return es + n.slice(en.length); return n; };
+const CG_ST = {warEnded: "Terminada", inWar: "En batalla", preparation: "Preparación", pending: "Por publicar"};
+function cgPick(G) {
+  const R = G.rounds, live = R.find(r => r.state === "inWar"), prep = R.find(r => r.state === "preparation"), last = [...R].reverse().find(r => r.state === "warEnded");
+  return R.find(r => r.round === state.cgRound) || live || prep || last || R[0];
+}
+function cgMatch(w, us) {
+  const mine = w.a.tag === us || w.b.tag === us, end = w.state === "warEnded", ts = w.team_size || 15;
+  const cls = s => !end ? (w.state === "inWar" ? "live" : "prep") : w.winner === "tie" ? "tie" : w.winner === s.tag ? "win" : "lose";
+  const side = (s, right) => `<div class="cg-side ${cls(s)}${right ? " r" : ""}">${badgeImg(EXTRA.cwlgroup.table.find(t => t.tag === s.tag)?.badge, "cg-bd", s.tag === us)}<div class="cg-nm"><b>${esc(s.name)}</b>
+      <span class="small">${w.state === "preparation" ? "—" : `⚔️ ${s.attacks}/${ts} · ${fmt(s.destruction, 1)}%`}</span></div><div class="cg-st">${w.state === "preparation" ? "–" : s.stars}<span>★</span></div></div>`;
+  return `<div class="cg-m${mine ? " us" : ""}">${side(w.a, false)}${side(w.b, true)}</div>`;
+}
+function cgBlock() {
+  const G = EXTRA.cwlgroup;
+  if (G === undefined) { loadExtra("cwlgroup"); return ""; }
+  if (!G || G.error || !Array.isArray(G.table) || !G.table.length) return "";
+  if (EXTRA.clan === undefined) loadExtra("clan");
+  const us = G.our_tag, lg = cgLeague(EXTRA.clan && EXTRA.clan.war_league), R = G.rounds, cur = cgPick(G);
+  const live = R.find(r => r.state === "inWar"), prep = R.find(r => r.state === "preparation"), done = R.filter(r => r.state === "warEnded").length;
+  const status = G.state === "ended" || done === R.length ? "Liga terminada" : live ? `Ronda ${live.round} en batalla${live.end ? ` · termina ${stamp(live.end)}` : ""}` : prep ? `Ronda ${prep.round} en preparación${prep.start ? ` · empieza ${stamp(prep.start)}` : ""}` : "Esperando la siguiente ronda";
+  const rows = G.table.map(r => `<tr class="${r.tag === us ? "us" : ""}"><td class="cg-pos">${r.rank === 1 ? "🥇" : r.rank === 2 ? "🥈" : r.rank === 3 ? "🥉" : r.rank}</td>
+    <td class="l"><span class="cg-cl">${badgeImg(r.badge, "cg-bd", r.tag === us)}<span><b>${esc(r.name)}</b><span class="small muted">${r.won}G · ${r.lost}P${r.tie ? ` · ${r.tie}E` : ""}${r.missed ? ` · <span class="bad">${r.missed} sin atacar</span>` : ""}</span></span></span></td>
+    <td class="cg-stars">${r.stars}<span>★</span><small class="cg-dm">${fmt(r.destruction, 0)} destr.</small></td><td class="cg-dc">${fmt(r.destruction, 0)}</td></tr>`).join("");
+  const chips = R.map(r => `<button class="fchip cg-rc ${r.state}${r.round === cur.round ? " on" : ""}" data-cground="${r.round}" ${r.state === "pending" ? "disabled" : ""} aria-pressed="${r.round === cur.round}" title="Ronda ${r.round}: ${CG_ST[r.state] || r.state}">R${r.round}<i></i></button>`).join("");
+  // nuestro recorrido: estrellas logradas contra cada rival
+  const ours = R.flatMap(r => r.wars.filter(w => w.a.tag === us).map(w => ({r: r.round, w})));
+  const path = ours.length ? `<div class="cg-path">${ours.map(({r, w}) => { const res = w.state !== "warEnded" ? (w.state === "inWar" ? ["live", "En batalla"] : ["prep", "Preparación"]) : w.winner === us ? ["win", "Victoria"] : w.winner === "tie" ? ["tie", "Empate"] : ["lose", "Derrota"];
+      return `<button class="cg-pi ${res[0]}" data-cground="${r}"><span class="small muted">R${r}</span><b>${esc(w.b.name)}</b><span class="cg-sc">${w.state === "preparation" ? "– vs –" : `${w.a.stars}★ vs ${w.b.stars}★`}</span><span class="small">${res[1]}</span></button>`; }).join("")}</div>` : "";
+  return `<section class="cg">
+    <div class="cg-head"><div><h2 style="margin:0">Estado de la CWL</h2><p class="small muted" style="margin:2px 0 0">${esc(lg || "Liga de guerra de clanes")} · ${done} de ${R.length} rondas terminadas</p></div><span class="cg-live ${live ? "on" : ""}">${live ? "🔴 " : ""}${esc(status)}</span></div>
+    <div class="cg-tw"><table class="cg-t"><thead><tr><th>#</th><th class="l">Clan</th><th>Estrellas</th><th class="cg-dc">Destrucción</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="small muted" style="margin:6px 2px 0">Las estrellas incluyen +10 por cada guerra ganada y terminada; con empate en estrellas manda la destrucción total. Se actualiza cada 20 minutos.</p>
+    ${path ? `<h3 style="margin:16px 0 8px">Nuestro recorrido</h3>${path}` : ""}
+    <h3 style="margin:16px 0 8px">Rondas</h3><div class="fchips cg-rcs">${chips}</div>
+    <div class="cg-rh"><b>Ronda ${cur.round}</b> · ${esc(CG_ST[cur.state] || cur.state)}${cur.state === "inWar" && cur.end ? ` · termina ${esc(stamp(cur.end))}` : cur.state === "preparation" && cur.start ? ` · empieza ${esc(stamp(cur.start))}` : ""}</div>
+    ${cur.wars.length ? cur.wars.map(w => cgMatch(w, us)).join("") : '<div class="empty" style="padding:20px">Esta ronda aún no está publicada.</div>'}
+  </section>`;
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-cground]"); if (!b || b.disabled) return; state.cgRound = +b.dataset.cground; render({quiet: true}); });
+
 function viewCwl() {
   const l = wars().filter(w => w.type === "cwl");
   const sorted = isAll() ? l : [...l].sort((a, b) => a.round - b.round);
-  return `<section class="sharesec">${shareCard()}</section><h2>Ranking CWL ${isAll() ? "histórico" : "de la temporada"}</h2>${playersTable(players("cwl"))}
+  return `${cgBlock()}<section class="sharesec">${shareCard()}</section><h2>Ranking CWL ${isAll() ? "histórico" : "de la temporada"}</h2>${playersTable(players("cwl"))}
     <h2>Rondas</h2>${sorted.length ? sorted.map(warCard).join("") : '<div class="empty">No hay rondas de CWL registradas.</div>'}`;
 }
 
@@ -1080,7 +1149,7 @@ async function loadExtra(name) {
   } catch (e) { EXTRA[name] = {error: true, detail: String((e && e.message) || e)}; }
   if ((EXTRA_TABS[name] || [name]).includes(state.tab)) render({quiet: true});
 }
-const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"], "planner-icons": ["estrategia"]};
+const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"], "planner-icons": ["estrategia"], cwlgroup: ["cwl"]};
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-retry]"); if (!b) return;
   delete EXTRA[b.dataset.retry]; render({quiet: true});
