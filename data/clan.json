@@ -79,6 +79,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#8CQQG8J88",
+   "name": "ZOM3R",
+   "role": "member",
+   "th": 18,
+   "exp": 233,
+   "trophies": 747,
+   "bb_trophies": 4791,
+   "rank": 2,
+   "donations": 60,
+   "received": 150,
+   "league": "Titan League I"
+  },
+  {
    "tag": "#2U8JYG9V8",
    "name": "kevin daniel",
    "role": "member",
@@ -86,7 +99,7 @@
    "exp": 221,
    "trophies": 597,
    "bb_trophies": 3800,
-   "rank": 2,
+   "rank": 3,
    "donations": 875,
    "received": 1094,
    "league": "Titan League I"
@@ -99,23 +112,10 @@
    "exp": 177,
    "trophies": 456,
    "bb_trophies": 2486,
-   "rank": 3,
+   "rank": 4,
    "donations": 1162,
    "received": 208,
    "league": "Unranked"
-  },
-  {
-   "tag": "#8CQQG8J88",
-   "name": "ZOM3R",
-   "role": "member",
-   "th": 18,
-   "exp": 232,
-   "trophies": 384,
-   "bb_trophies": 4791,
-   "rank": 4,
-   "donations": 60,
-   "received": 150,
-   "league": "Titan League I"
   },
   {
    "tag": "#8LR9GY8V9",
@@ -253,7 +253,7 @@
    "role": "admin",
    "th": 17,
    "exp": 153,
-   "trophies": 452,
+   "trophies": 470,
    "bb_trophies": 1883,
    "rank": 15,
    "donations": 0,
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 17,
    "exp": 188,
-   "trophies": 421,
+   "trophies": 449,
    "bb_trophies": 2868,
    "rank": 17,
    "donations": 0,
@@ -396,7 +396,7 @@
    "role": "admin",
    "th": 14,
    "exp": 135,
-   "trophies": 134,
+   "trophies": 144,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-03T06:47:21Z"
+ "fetched": "2026-12-03T12:00:17Z"
 }

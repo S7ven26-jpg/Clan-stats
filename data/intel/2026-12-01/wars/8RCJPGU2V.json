@@ -8,8 +8,8 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 17,
+  "destruction": 37.67,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -38,7 +38,15 @@
     "name": "guitar",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#LUYPGV98G",
+      "stars": 2,
+      "destruction": 65,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#20RYR8Q9Y",
@@ -161,15 +169,23 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 2,
-  "destruction": 4.87,
+  "stars": 17,
+  "destruction": 41.87,
   "members": [
    {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8CYRR0JG0",
+      "stars": 2,
+      "destruction": 71,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#LUYPGV98G",
@@ -183,7 +199,15 @@
     "name": "ХИЩНИК 2",
     "th": 18,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#RV9PQQ9V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#9RRL9GP8J",
@@ -197,14 +221,30 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#P82RQJU99",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",
     "name": "R_o_m_a`",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#L2PYJQQG2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#PCP9882V0",
@@ -233,7 +273,15 @@
     "name": "Хищник",
     "th": 18,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#9JVJ0G0JU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#8JGCR880U",
@@ -247,7 +295,15 @@
     "name": "Рамазан 2025",
     "th": 18,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#QQPUYJQGY",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Q2LPP9908",
