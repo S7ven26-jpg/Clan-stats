@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 2,
+  "destruction": 5.87,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -58,7 +58,15 @@
     "name": "King Zurich",
     "th": 17,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#Y0QCR9LQY",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8QV9LVP0R",
@@ -121,8 +129,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 27,
+  "destruction": 60.0,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -144,21 +152,45 @@
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#9YLLQPGL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#8CVQPY0L8",
     "name": "BEŞİKTAŞ",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#9UP8JCCLV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#8CY92PLPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 110
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
@@ -224,7 +256,15 @@
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#L0VG88LC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#YY2YJ9LVP",

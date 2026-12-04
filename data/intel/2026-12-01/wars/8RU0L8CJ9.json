@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 2,
-  "destruction": 5.67,
+  "stars": 13,
+  "destruction": 30.33,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -30,7 +30,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#CVVUJCUU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -51,7 +59,15 @@
     "name": "JTMinimax",
     "th": 19,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#VL9PLJGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -79,7 +95,15 @@
     "name": "Robin M",
     "th": 19,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#Y8R29YLCC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
@@ -107,7 +131,15 @@
     "name": "joeri",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#R0VLY0L0",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
