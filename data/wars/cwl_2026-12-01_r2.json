@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 33,
-  "destruction": 73.33,
+  "stars": 35,
+  "destruction": 79.93,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -35,7 +35,15 @@
     "name": "ZOM3R",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#9UP8UYQJ8",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",
@@ -213,8 +221,8 @@
  "opponent": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 11,
-  "destruction": 25.73,
+  "stars": 14,
+  "destruction": 32.4,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -301,7 +309,15 @@
     "name": "SAHIL GEN3",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#P08Y2JQV8",

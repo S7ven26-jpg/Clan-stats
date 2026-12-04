@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 25,
-  "destruction": 56.73,
+  "stars": 28,
+  "destruction": 63.4,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -45,7 +45,15 @@
     "name": "APJ INDIA 1947",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#9RRL9GP8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     }
+    ]
    },
    {
     "tag": "#8CY92PLPG",
