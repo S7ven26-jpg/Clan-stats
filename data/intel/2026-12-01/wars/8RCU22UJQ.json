@@ -169,8 +169,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 11,
-  "destruction": 29.13,
+  "stars": 14,
+  "destruction": 35.8,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -220,7 +220,15 @@
     "name": "Rudi A4",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#RV9PQQ9V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     }
+    ]
    },
    {
     "tag": "#YQU999U9",

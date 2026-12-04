@@ -225,8 +225,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 31,
-  "destruction": 70.27,
+  "stars": 33,
+  "destruction": 74.93,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -390,7 +390,15 @@
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#9JUCCVULC",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",
