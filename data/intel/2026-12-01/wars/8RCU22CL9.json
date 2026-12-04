@@ -8,15 +8,23 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 8,
-  "destruction": 17.33,
+  "stars": 23,
+  "destruction": 50.67,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#QJGGQVPPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
@@ -88,14 +96,30 @@
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#LUYPGV98G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 167
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#QRYJY0YJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
@@ -116,7 +140,15 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#GRL8UPLPV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
@@ -138,15 +170,23 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#PG920QVQG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 177
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 15,
+  "destruction": 33.33,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -197,7 +237,15 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8CY92PLPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",

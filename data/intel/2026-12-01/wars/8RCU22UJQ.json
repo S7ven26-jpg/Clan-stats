@@ -8,8 +8,8 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 7,
-  "destruction": 18.27,
+  "stars": 9,
+  "destruction": 23.73,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -95,7 +95,15 @@
     "name": "putra",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8UYYGRUC",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#2L222P2GU",

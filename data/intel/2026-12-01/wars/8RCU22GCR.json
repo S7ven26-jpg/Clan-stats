@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 30,
-  "destruction": 66.67,
+  "stars": 33,
+  "destruction": 73.33,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -142,7 +142,15 @@
     "name": "shinra xz11",
     "th": 14,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#Q228U9LY2",
@@ -201,8 +209,8 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 8,
-  "destruction": 19.07,
+  "stars": 11,
+  "destruction": 25.73,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -216,7 +224,15 @@
     "name": "GHØST XDM",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#LV0VR88U2",
