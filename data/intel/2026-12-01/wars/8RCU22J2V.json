@@ -241,8 +241,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 36,
-  "destruction": 81.6,
+  "stars": 38,
+  "destruction": 88.07,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -451,7 +451,15 @@
     "name": "YUSUF EMİR",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#29PUU9LVP",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 145
+     }
+    ]
    }
   ]
  }

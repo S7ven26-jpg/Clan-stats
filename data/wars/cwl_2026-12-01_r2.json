@@ -237,8 +237,8 @@
  "opponent": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 24,
-  "destruction": 57.73,
+  "stars": 35,
+  "destruction": 83.67,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -282,7 +282,15 @@
     "name": "HERO",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#2V9GYUJPG",
@@ -311,7 +319,15 @@
     "name": "shashank singh",
     "th": 14,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 61
+     }
+    ]
    },
    {
     "tag": "#8YJ892RC0",
@@ -393,7 +409,15 @@
     "name": "paul warkar",
     "th": 14,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#2R0PGVQL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 80
+     }
+    ]
    },
    {
     "tag": "#8VJ9YL029",
@@ -415,7 +439,15 @@
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#PVJJGC8GY",
+      "stars": 2,
+      "destruction": 89,
+      "duration": 180
+     }
+    ]
    }
   ]
  }
