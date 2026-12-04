@@ -201,8 +201,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 18,
+  "destruction": 40.0,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -268,7 +268,15 @@
     "name": "R_o_m_a`",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 111
+     }
+    ]
    },
    {
     "tag": "#PCP9882V0",

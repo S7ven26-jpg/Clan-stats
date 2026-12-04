@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 36,
-  "destruction": 81.8,
+  "stars": 39,
+  "destruction": 88.47,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -106,7 +106,15 @@
     "name": "♾️DRIVER♾️",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#LJ02YLY9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 172
+     }
+    ]
    },
    {
     "tag": "#2Y2LYLVJG",
