@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 17,
    "exp": 188,
-   "trophies": 569,
+   "trophies": 596,
    "bb_trophies": 2868,
    "rank": 17,
    "donations": 0,
@@ -447,7 +447,7 @@
    "name": "kojiro_PK",
    "role": "member",
    "th": 13,
-   "exp": 102,
+   "exp": 103,
    "trophies": 0,
    "bb_trophies": 2348,
    "rank": 30,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-04T08:43:51Z"
+ "fetched": "2026-12-04T12:46:10Z"
 }

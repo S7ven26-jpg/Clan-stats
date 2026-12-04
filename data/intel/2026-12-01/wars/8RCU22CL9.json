@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 28,
-  "destruction": 63.4,
+  "stars": 29,
+  "destruction": 69.2,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -38,7 +38,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8PJCUJJC0",
+      "stars": 1,
+      "destruction": 87,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
