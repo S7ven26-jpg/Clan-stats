@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 23,
-  "destruction": 50.67,
+  "stars": 25,
+  "destruction": 56.73,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -133,7 +133,15 @@
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#L00CGUVGY",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",

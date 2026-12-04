@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 34,
-  "destruction": 78.27,
+  "stars": 36,
+  "destruction": 81.8,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -61,7 +61,15 @@
     "name": "Poppetje1",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#G99L2YV0U",
+      "stars": 2,
+      "destruction": 53,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#20QY2UYQ2",
