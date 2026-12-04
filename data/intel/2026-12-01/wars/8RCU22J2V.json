@@ -233,8 +233,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 33,
-  "destruction": 74.93,
+  "stars": 36,
+  "destruction": 81.6,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -428,7 +428,15 @@
     "name": "SoYuTcA",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#PYYR2V90",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#YGV8URV9P",
