@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 5,
-  "destruction": 10.67,
+  "stars": 8,
+  "destruction": 17.33,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -123,7 +123,15 @@
     "name": "sopho",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#Y0U9CJ0UG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 159
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",
@@ -137,15 +145,23 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 6,
-  "destruction": 13.33,
+  "stars": 12,
+  "destruction": 26.67,
   "members": [
    {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#P098VU2CG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#LUYPGV98G",
@@ -159,7 +175,15 @@
     "name": "ХИЩНИК 2",
     "th": 18,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#L0VG88LC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#9RRL9GP8J",

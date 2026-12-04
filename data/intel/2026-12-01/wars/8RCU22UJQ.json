@@ -8,8 +8,8 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 7,
+  "destruction": 18.27,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -23,7 +23,15 @@
     "name": "♥ Dilla_96 ♥",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8GVLQUGL2",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 143
+     }
+    ]
    },
    {
     "tag": "#R00U8VY",
@@ -65,7 +73,15 @@
     "name": "Princess⚪Kanaya",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#L2CPLVYVC",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Y2J9V2JQR",
@@ -100,7 +116,15 @@
     "name": "Batosai",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#89U9982JV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#L2PYJQQG2",
