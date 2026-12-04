@@ -8,15 +8,23 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 27,
-  "destruction": 65.2,
+  "stars": 31,
+  "destruction": 72.87,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#PCR0GL28",
+      "stars": 2,
+      "destruction": 63,
+      "duration": 86
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -210,15 +218,23 @@
     "name": "WEWE GOMBEL",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9QJ0LGP2P",
+      "stars": 2,
+      "destruction": 52,
+      "duration": 79
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 22,
-  "destruction": 55.47,
+  "stars": 25,
+  "destruction": 62.13,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -247,7 +263,15 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#P82RQJU99",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 67
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",

@@ -241,8 +241,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 38,
-  "destruction": 88.07,
+  "stars": 40,
+  "destruction": 93.47,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -354,7 +354,15 @@
     "name": "MAESTRO",
     "th": 16,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#22UY0CRRV",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G99L2YV0U",

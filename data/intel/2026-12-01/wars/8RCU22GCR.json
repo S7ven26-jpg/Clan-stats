@@ -233,15 +233,23 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 35,
-  "destruction": 83.67,
+  "stars": 40,
+  "destruction": 95.8,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
     "name": "ThAnOs",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#8CQQG8J88",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#LC2Q0CG8L",
@@ -293,7 +301,15 @@
     "name": "prince..:-)",
     "th": 15,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#QCPVC0GU0",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#8R8R8V8PJ",
