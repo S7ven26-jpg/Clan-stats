@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RU0L8V0Q",
  "round": 3,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-04T19:47:21Z",
  "end": "2026-12-05T19:47:21Z",
  "team_size": 15,
@@ -121,15 +121,23 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 15,
+  "destruction": 33.33,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
@@ -164,14 +172,30 @@
     "name": "☠️JØ₭ɆⱤ☠️",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#2QPVYVL8P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
+     }
+    ]
    },
    {
     "tag": "#LY88VY8QQ",
     "name": "Eyyuup",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8QV9LVP0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#GQLQL8LJY",
@@ -185,7 +209,15 @@
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#2V00CPY8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
@@ -213,7 +245,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#2VJ09YRR9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 144
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",

@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RU0L8CJ9",
  "round": 3,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-04T19:47:19Z",
  "end": "2026-12-05T19:47:19Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 2,
+  "destruction": 5.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -114,7 +114,15 @@
     "name": "DeBrugH",
     "th": 19,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#20RYR8Q9Y",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    }
   ]
  },
@@ -141,7 +149,7 @@
    {
     "tag": "#Y8R29YLCC",
     "name": "IPMAN 7",
-    "th": 18,
+    "th": 19,
     "pos": 19,
     "attacks": []
    },
@@ -176,7 +184,7 @@
    {
     "tag": "#RV9PQQ9V",
     "name": "Princess⚪Kanaya",
-    "th": 18,
+    "th": 19,
     "pos": 15,
     "attacks": []
    },
@@ -197,7 +205,7 @@
    {
     "tag": "#2L222P2GU",
     "name": "doeloer dewe",
-    "th": 18,
+    "th": 19,
     "pos": 12,
     "attacks": []
    },

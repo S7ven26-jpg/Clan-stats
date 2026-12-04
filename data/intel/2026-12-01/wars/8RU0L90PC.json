@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RU0L90PC",
  "round": 3,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-04T19:47:21Z",
  "end": "2026-12-05T19:47:21Z",
  "team_size": 15,
@@ -121,8 +121,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -157,7 +157,15 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 116
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",

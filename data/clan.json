@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 233,
-   "trophies": 761,
+   "trophies": 790,
    "bb_trophies": 4791,
    "rank": 2,
    "donations": 284,
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 177,
-   "trophies": 464,
+   "trophies": 477,
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 1336,
@@ -214,7 +214,7 @@
    "role": "admin",
    "th": 16,
    "exp": 152,
-   "trophies": 258,
+   "trophies": 401,
    "bb_trophies": 2470,
    "rank": 12,
    "donations": 0,
@@ -395,8 +395,8 @@
    "name": "shinra xz11",
    "role": "admin",
    "th": 14,
-   "exp": 135,
-   "trophies": 236,
+   "exp": 136,
+   "trophies": 262,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-04T16:37:32Z"
+ "fetched": "2026-12-04T20:04:53Z"
 }

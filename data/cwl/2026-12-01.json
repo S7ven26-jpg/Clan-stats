@@ -190,7 +190,11 @@
   "#8RU0L8JYV": "ours",
   "#8RU0L8CJ9": "other",
   "#8RU0L8V0Q": "other",
-  "#8RU0L90PC": "other"
+  "#8RU0L90PC": "other",
+  "#8RU8R20VV": "ours",
+  "#8RU8R2PUC": "other",
+  "#8RU8R2L92": "other",
+  "#8RU8R2QQY": "other"
  },
  "lineups": {
   "1": {
@@ -401,7 +405,7 @@
   "2": {
    "round": 2,
    "war_tag": "#8RCU22GCR",
-   "state": "inWar",
+   "state": "warEnded",
    "start": "2026-12-03T18:48:58Z",
    "end": "2026-12-04T18:48:58Z",
    "team_size": 15,
@@ -601,12 +605,12 @@
      }
     ]
    },
-   "captured": "2026-12-03T18:55:55Z"
+   "captured": "2026-12-04T20:04:17Z"
   },
   "3": {
    "round": 3,
    "war_tag": "#8RU0L8JYV",
-   "state": "preparation",
+   "state": "inWar",
    "start": "2026-12-04T19:47:17Z",
    "end": "2026-12-05T19:47:17Z",
    "team_size": 15,
@@ -806,9 +810,214 @@
      }
     ]
    },
-   "captured": "2026-12-04T15:28:05Z"
+   "captured": "2026-12-04T20:04:17Z"
+  },
+  "4": {
+   "round": 4,
+   "war_tag": "#8RU8R20VV",
+   "state": "preparation",
+   "start": "2026-12-05T19:56:39Z",
+   "end": "2026-12-06T19:56:39Z",
+   "team_size": 15,
+   "ours": {
+    "tag": "#2RP29GPCG",
+    "name": "Arepa con queso",
+    "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
+    "level": 14,
+    "members": [
+     {
+      "tag": "#P0YRJCV",
+      "name": "S7ven26",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#2U8JYG9V8",
+      "name": "kevin daniel",
+      "th": 19,
+      "pos": 2
+     },
+     {
+      "tag": "#PVJJGC8GY",
+      "name": "D1ZZZoe",
+      "th": 19,
+      "pos": 3
+     },
+     {
+      "tag": "#8CQQG8J88",
+      "name": "ZOM3R",
+      "th": 18,
+      "pos": 4
+     },
+     {
+      "tag": "#8LR9GY8V9",
+      "name": "Andrewx0202",
+      "th": 18,
+      "pos": 5
+     },
+     {
+      "tag": "#GCG2PYY2R",
+      "name": "Greeyhawk",
+      "th": 18,
+      "pos": 6
+     },
+     {
+      "tag": "#R2C8PUVQJ",
+      "name": "8A",
+      "th": 18,
+      "pos": 7
+     },
+     {
+      "tag": "#QUC2L8QRP",
+      "name": "pipemono",
+      "th": 17,
+      "pos": 8
+     },
+     {
+      "tag": "#QRUR00J0P",
+      "name": "lucas",
+      "th": 17,
+      "pos": 9
+     },
+     {
+      "tag": "#QCPVC0GU0",
+      "name": "Abusamadres",
+      "th": 17,
+      "pos": 10
+     },
+     {
+      "tag": "#Y8UQPVYQ",
+      "name": "Mucio_Avepa",
+      "th": 17,
+      "pos": 11
+     },
+     {
+      "tag": "#GLVJLU020",
+      "name": "×{•KAISER•}×",
+      "th": 17,
+      "pos": 12
+     },
+     {
+      "tag": "#GVYPV8PJG",
+      "name": "lamb",
+      "th": 17,
+      "pos": 13
+     },
+     {
+      "tag": "#Q9LGCJRPY",
+      "name": "lucas 2",
+      "th": 19,
+      "pos": 18
+     },
+     {
+      "tag": "#LCUVG0202",
+      "name": "JTRC",
+      "th": 18,
+      "pos": 20
+     }
+    ]
+   },
+   "opp": {
+    "tag": "#VQC82VCY",
+    "name": "Реал 05",
+    "badge": "https://api-assets.clashofclans.com/badges/512/NjR7JDYeGn9AXMNYKRQ27hBgxlDQPFC2X76-JXSHjU4.png",
+    "level": 29,
+    "members": [
+     {
+      "tag": "#8PJCUJJC0",
+      "name": "АББАСС",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#8JGCR880U",
+      "name": "RIZA>05",
+      "th": 19,
+      "pos": 2
+     },
+     {
+      "tag": "#Q2LPP9908",
+      "name": "самурай",
+      "th": 19,
+      "pos": 3
+     },
+     {
+      "tag": "#LUYPGV98G",
+      "name": "Билал Вацал",
+      "th": 19,
+      "pos": 4
+     },
+     {
+      "tag": "#L00CGUVGY",
+      "name": "R_o_m_a`",
+      "th": 19,
+      "pos": 5
+     },
+     {
+      "tag": "#9RRL9GP8J",
+      "name": "анжи",
+      "th": 19,
+      "pos": 6
+     },
+     {
+      "tag": "#PCP9882V0",
+      "name": "Анжи сила",
+      "th": 18,
+      "pos": 9
+     },
+     {
+      "tag": "#YGYUJLPGC",
+      "name": "nizam",
+      "th": 18,
+      "pos": 10
+     },
+     {
+      "tag": "#Y0U9CJ0UG",
+      "name": "Хищник",
+      "th": 18,
+      "pos": 11
+     },
+     {
+      "tag": "#PG920QVQG",
+      "name": "Samira 05",
+      "th": 18,
+      "pos": 13
+     },
+     {
+      "tag": "#GJCR98R0R",
+      "name": "Ганц",
+      "th": 19,
+      "pos": 16
+     },
+     {
+      "tag": "#YVLV9YJLP",
+      "name": "ХАЛК 2018",
+      "th": 18,
+      "pos": 17
+     },
+     {
+      "tag": "#QRYJY0YJY",
+      "name": "Рамазан 2025",
+      "th": 18,
+      "pos": 21
+     },
+     {
+      "tag": "#QJGGQVPPG",
+      "name": "ХИЩНИК 2",
+      "th": 18,
+      "pos": 24
+     },
+     {
+      "tag": "#GRL8UPLPV",
+      "name": "волк",
+      "th": 18,
+      "pos": 25
+     }
+    ]
+   },
+   "captured": "2026-12-04T20:04:18Z"
   }
  },
- "rounds_published": 3,
+ "rounds_published": 4,
  "rounds_total": 7
 }

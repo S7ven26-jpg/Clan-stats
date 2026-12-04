@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RU8R2QQY",
+ "round": 4,
+ "state": "preparation",
+ "start": "2026-12-05T19:56:43Z",
+ "end": "2026-12-06T19:56:43Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#9RCU8VC0",
+  "name": "Dragon boys",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#2CVRRP8QJ",
+    "name": "Mariska",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#RPLU0PGY",
+    "name": "$--djayro--$",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#2889PC89C",
+    "name": "jelle",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#PYYR2V90",
+    "name": "Poppetje1",
+    "th": 18,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#20QY2UYQ2",
+    "name": "boboss",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#YPUULCPP0",
+    "name": "JTMinimax",
+    "th": 19,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#RQRUC0LU",
+    "name": "♾️DRIVER♾️",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2Y2LYLVJG",
+    "name": "probo123",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2GGCQUG",
+    "name": "Thierry. M.",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#22UY0CRRV",
+    "name": "Robin M",
+    "th": 19,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#9JUCCVULC",
+    "name": "Thierry 4",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#29PUU9LVP",
+    "name": "Bastiaan",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#2U9VU2L2L",
+    "name": "CL0WN",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9L2Y8CJ",
+    "name": "joeri",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#LJR0JR9UG",
+    "name": "DeBrugH",
+    "th": 19,
+    "pos": 22,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#RYVRQ99U",
+  "name": "HaCkErSs.....",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#9UP8UYQJ8",
+    "name": "ThAnOs",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#LC2Q0CG8L",
+    "name": "GHØST XDM",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#LV0VR88U2",
+    "name": "Vinit_007 (4)",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#LRVLU9P89",
+    "name": "HERO",
+    "th": 16,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2V9GYUJPG",
+    "name": "prince..:-)",
+    "th": 15,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8R8R8V8PJ",
+    "name": "Pushpit",
+    "th": 15,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#9Q2J2080U",
+    "name": "shashank singh",
+    "th": 14,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8YJ892RC0",
+    "name": "Vinit_007 (2)",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#PPPUY8CR2",
+    "name": "SAHIL GEN3",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#P08Y2JQV8",
+    "name": "Shashank singh2",
+    "th": 14,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#GCGLJ2RYP",
+    "name": "Warrior",
+    "th": 13,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#8QQVYVLQY",
+    "name": "Vinit_007 (3)",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#JP2ULGP2",
+    "name": "paul warkar",
+    "th": 14,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#8VJ9YL029",
+    "name": "Deepak",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#2PY0Q8P92",
+    "name": "akash",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   }
+  ]
+ }
+}
