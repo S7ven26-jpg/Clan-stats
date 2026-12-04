@@ -623,6 +623,12 @@
       "pos": 1
      },
      {
+      "tag": "#2U8JYG9V8",
+      "name": "kevin daniel",
+      "th": 19,
+      "pos": 2
+     },
+     {
       "tag": "#PVJJGC8GY",
       "name": "D1ZZZoe",
       "th": 19,
@@ -671,40 +677,34 @@
       "pos": 10
      },
      {
-      "tag": "#GCQRV9U0R",
-      "name": "martin",
-      "th": 16,
-      "pos": 16
+      "tag": "#Y8UQPVYQ",
+      "name": "Mucio_Avepa",
+      "th": 17,
+      "pos": 11
+     },
+     {
+      "tag": "#GLVJLU020",
+      "name": "×{•KAISER•}×",
+      "th": 17,
+      "pos": 12
+     },
+     {
+      "tag": "#GVYPV8PJG",
+      "name": "lamb",
+      "th": 17,
+      "pos": 13
+     },
+     {
+      "tag": "#Q9LGCJRPY",
+      "name": "lucas 2",
+      "th": 19,
+      "pos": 18
      },
      {
       "tag": "#LCUVG0202",
       "name": "JTRC",
       "th": 18,
       "pos": 20
-     },
-     {
-      "tag": "#Q228U9LY2",
-      "name": "J.ENP21",
-      "th": 15,
-      "pos": 21
-     },
-     {
-      "tag": "#2R0PGVQL",
-      "name": "DESTROYERS",
-      "th": 15,
-      "pos": 24
-     },
-     {
-      "tag": "#Q8C8UJCPG",
-      "name": "Daniel",
-      "th": 15,
-      "pos": 25
-     },
-     {
-      "tag": "#R20CGVRQQ",
-      "name": "shinra xz11",
-      "th": 14,
-      "pos": 27
      }
     ]
    },
@@ -806,7 +806,7 @@
      }
     ]
    },
-   "captured": "2026-12-03T21:00:09Z"
+   "captured": "2026-12-04T15:28:05Z"
   }
  },
  "rounds_published": 3,

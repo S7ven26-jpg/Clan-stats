@@ -209,8 +209,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 19,
-  "destruction": 46.13,
+  "stars": 38,
+  "destruction": 91.67,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -232,7 +232,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#YL90PPGY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 177
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -254,7 +262,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#2QPVYVL8P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -291,7 +307,15 @@
     "name": "Анжи сила",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#9UP8JCCLV",
+      "stars": 2,
+      "destruction": 89,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
@@ -328,7 +352,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#8QV9LVP0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",
@@ -350,21 +382,45 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#2VJ09YRR9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9YLLQPGL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
     "name": "волк",
     "th": 18,
     "pos": 25,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#8UR8GYVPQ",
+      "stars": 2,
+      "destruction": 94,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8PJCUJJC0",
