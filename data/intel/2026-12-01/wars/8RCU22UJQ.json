@@ -8,8 +8,8 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 13,
-  "destruction": 34.73,
+  "stars": 15,
+  "destruction": 38.47,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -45,7 +45,15 @@
     "name": "Miqo",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#P2LJJRVYU",
+      "stars": 2,
+      "destruction": 56,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#R0VLY0L0",
@@ -169,8 +177,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 16,
-  "destruction": 42.13,
+  "stars": 22,
+  "destruction": 55.47,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -206,7 +214,15 @@
     "name": "Blut Phil",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#8CYRR0JG0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 150
+     }
+    ]
    },
    {
     "tag": "#PCR0GL28",
@@ -235,7 +251,15 @@
     "name": "FloWack23",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#CVVUJCUU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#89U9982JV",

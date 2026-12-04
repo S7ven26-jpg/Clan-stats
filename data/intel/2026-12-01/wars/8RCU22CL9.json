@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 29,
-  "destruction": 69.2,
+  "stars": 31,
+  "destruction": 75.33,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -31,7 +31,15 @@
     "name": "DANGEROUS ATIF",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#PCP9882V0",
+      "stars": 2,
+      "destruction": 92,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#2V00CPY8C",
@@ -209,8 +217,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 38,
-  "destruction": 91.67,
+  "stars": 41,
+  "destruction": 98.33,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -427,7 +435,15 @@
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#2V00CPY8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    }
   ]
  }

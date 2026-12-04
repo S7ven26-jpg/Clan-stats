@@ -233,8 +233,8 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 21,
-  "destruction": 51.07,
+  "stars": 24,
+  "destruction": 57.73,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -396,7 +396,15 @@
     "name": "Deepak",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#R20CGVRQQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#2PY0Q8P92",
