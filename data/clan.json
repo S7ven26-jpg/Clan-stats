@@ -96,12 +96,12 @@
    "name": "kevin daniel",
    "role": "member",
    "th": 19,
-   "exp": 221,
+   "exp": 222,
    "trophies": 597,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 875,
-   "received": 1094,
+   "received": 1183,
    "league": "Titan League I"
   },
   {
@@ -113,7 +113,7 @@
    "trophies": 464,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1247,
+   "donations": 1336,
    "received": 208,
    "league": "Unranked"
   },
@@ -188,7 +188,7 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 205,
+   "trophies": 303,
    "bb_trophies": 3859,
    "rank": 10,
    "donations": 0,
@@ -292,7 +292,7 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 322,
+   "trophies": 334,
    "bb_trophies": 3395,
    "rank": 18,
    "donations": 972,
@@ -396,7 +396,7 @@
    "role": "admin",
    "th": 14,
    "exp": 135,
-   "trophies": 144,
+   "trophies": 236,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-04T01:10:40Z"
+ "fetched": "2026-12-04T04:41:04Z"
 }

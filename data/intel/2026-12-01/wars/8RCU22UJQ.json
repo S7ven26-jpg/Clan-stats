@@ -8,8 +8,8 @@
  "a": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 9,
-  "destruction": 23.73,
+  "stars": 13,
+  "destruction": 34.73,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -52,7 +52,15 @@
     "name": "Ferdy™",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#GJUPLGPGR",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#CVVUJCUU",
@@ -110,7 +118,15 @@
     "name": "doeloer dewe",
     "th": 18,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#QVYCQ89CP",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QQPUYJQGY",
