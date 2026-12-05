@@ -8,22 +8,38 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 7,
-  "destruction": 17.8,
+  "stars": 13,
+  "destruction": 33.93,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#GQLQL8LJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 89
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
     "name": "DANGEROUS ATIF",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#22UV8GVLR",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#2V00CPY8C",
@@ -131,7 +147,15 @@
     "name": "sopho",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#G99L2YV0U",
+      "stars": 1,
+      "destruction": 57,
+      "duration": 116
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",
