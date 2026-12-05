@@ -115,3 +115,35 @@ if len(sys.argv) > 4:
     out["sin_datos"] = sorted(sin)
     print("tiempos de la guia aplicados:", hit, "· sin nivel:", nohit, "· no estan en la base:", sorted(sin), "· quedan estimados:", [it["n"] for it in out["items"].values() if it.get("est")])
     json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+
+# ---- Zap Quake: dano de hechizos y equipo, y vida de las defensas por nivel ----
+def serie(d):
+    L = []
+    for l in d.get("levels") or []:
+        if "supercharge" in l or (L and l.get("level", 0) <= L[-1].get("level", 0)): break
+        L.append(l)
+    return L
+H = os.path.join(SRC, "data/home")
+lj = json.load(open(os.path.join(H, "spells/lightning-spell.json"))); qj = json.load(open(os.path.join(H, "spells/earthquake-spell.json")))
+zq = {"rayo": {"id": lj["dataId"], "lv": [[l["level"], l["damage"], l.get("townHallRequired") or 0] for l in serie(lj)]},
+      "terremoto": {"id": qj["dataId"], "lv": [[l["level"], l["buildingDamagePercent"], l.get("townHallRequired") or 0] for l in serie(qj)]},
+      "equipo": [], "defensas": []}
+EQ = {"giant-arrow": ("projectileDamage", "Flecha Gigante"), "fireball": ("projectileDamage", "Bola de Fuego"), "spiky-ball": ("projectileDamagePerTarget", "Bola de Pinchos"),
+      "seeking-shield": ("projectileDamage", "Escudo Rastreador"), "earthquake-boots": ("buildingDamagePercent", "Botas Sísmicas")}
+for fid, (key, es) in EQ.items():
+    d = json.load(open(os.path.join(H, f"hero-equipment/{fid}.json")))
+    lv = []
+    for l in d["levels"]:
+        v = (l.get("stats") or {}).get(key)
+        if v is None: continue
+        lv.append([l["level"], float(str(v).rstrip("%"))])
+    zq["equipo"].append({"id": d["dataId"], "n": d["name"], "es": es, "hero": d.get("hero"), "pct": key == "buildingDamagePercent", "lv": lv})
+for f in sorted(glob.glob(os.path.join(H, "defenses/*.json"))) + [os.path.join(H, "town-hall/town-hall.json")]:
+    d = json.load(open(f))
+    lv = [[l["level"], l["hitpoints"], l.get("townHallRequired") or 0] for l in serie(d) if l.get("hitpoints")]
+    if lv and d["id"] not in ("builders-hut", "crafting-station"):
+        zq["defensas"].append({"id": d["dataId"], "n": d["name"], "es": ES.get(d["name"], d["name"]), "lv": lv})
+zq["defensas"].sort(key=lambda x: x["es"])
+out["zq"] = zq
+json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+print("zap quake:", len(zq["defensas"]), "defensas,", len(zq["equipo"]), "equipos, rayo hasta", zq["rayo"]["lv"][-1], "terremoto hasta", zq["terremoto"]["lv"][-1])
