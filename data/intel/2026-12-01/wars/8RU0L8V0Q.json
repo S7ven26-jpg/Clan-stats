@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 13,
-  "destruction": 33.93,
+  "stars": 17,
+  "destruction": 46.4,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -96,7 +96,15 @@
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#Y9JYGUJ99",
+      "stars": 2,
+      "destruction": 92,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",
@@ -162,7 +170,15 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#YY2YJ9LVP",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
    }
   ]
  },
