@@ -147,3 +147,14 @@ zq["defensas"].sort(key=lambda x: x["es"])
 out["zq"] = zq
 json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
 print("zap quake:", len(zq["defensas"]), "defensas,", len(zq["equipo"]), "equipos, rayo hasta", zq["rayo"]["lv"][-1], "terremoto hasta", zq["terremoto"]["lv"][-1])
+
+# ---- TH19: fusiones y cantidades nuevas (guia de BDLegends / notas oficiales) ----
+#   Torre de Petardos = Torre de Arqueras 21 + Lanzadispersion 7 (x2): en TH19 ambas pueden quedar fusionadas.
+#   Nuevos: +1 Defensa Aerea (5) y +1 Trampa de Resorte (10).
+byname = {it["n"]: it for it in out["items"].values()}
+for n in ("Scattershot", "Archer Tower"):
+    byname[n].setdefault("cm", {})["19"] = 0
+byname["Air Defense"]["c"]["19"] = 5
+byname["Spring Trap"]["c"]["19"] = 10
+json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+print("fusiones TH19 aplicadas")
