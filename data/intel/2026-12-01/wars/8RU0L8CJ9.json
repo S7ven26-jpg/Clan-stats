@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 13,
-  "destruction": 30.33,
+  "stars": 16,
+  "destruction": 37.0,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -124,7 +124,15 @@
     "name": "CL0WN",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#2L222P2GU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#Y9L2Y8CJ",
@@ -161,8 +169,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 17,
-  "destruction": 39.53,
+  "stars": 19,
+  "destruction": 45.33,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -235,7 +243,15 @@
     "name": "FIRMAN FLN",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#20QY2UYQ2",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#RV9PQQ9V",
