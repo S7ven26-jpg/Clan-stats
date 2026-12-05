@@ -541,6 +541,16 @@ label.esb{display:inline-flex;align-items:center;box-sizing:border-box}
 .plsec.plfull .pllib{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:1001;max-height:46vh;border-radius:16px 16px 0 0;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 .plsec.plfull .plgrid{max-height:30vh}
 html.plnoscroll,html.plnoscroll body{overflow:hidden;overscroll-behavior:none}
+.pg-hero{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;border:2px solid #d9a93a88;background:linear-gradient(135deg,#3a2610,#1a2554 60%,#101a3c);margin-bottom:12px}.pg-hero img{border-radius:14px;border:2px solid #d9a93a;flex:none}.pg-hero h2{color:#ffcf5a}
+.pg-how{margin:10px 0 14px;padding-left:22px;line-height:1.7}.pg-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.pg-form details{flex-basis:100%}.pg-form textarea{width:100%;box-sizing:border-box;margin:8px 0;font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
+.pg-err{flex-basis:100%;color:#ffb0a4;margin:4px 0}
+.pg-total{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#2b4fa3,#1d3570);border:1px solid #ffcf5a77;margin:0 0 12px}.pg-total b{font-size:30px;color:#ffcf5a;line-height:1.1}
+.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.pg-c{display:flex;flex-direction:column;gap:3px;text-align:left;font:inherit;color:var(--text);cursor:pointer;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}.pg-c[aria-expanded="true"]{border-color:#ffcf5a;box-shadow:0 0 0 1px #ffcf5a66}
+.pg-ct{font-size:13px;font-weight:700}.pg-big{font-size:24px;color:#ffcf5a;line-height:1.15}
+.pg-bar{height:8px;border-radius:99px;background:#00000055;overflow:hidden;margin-top:6px}.pg-bar i{display:block;height:100%;background:linear-gradient(90deg,#e0a526,#ffd86b);border-radius:99px}
+.pg-list{display:grid;gap:5px}.pg-li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.pg-li>span:first-child{min-width:0}.pg-t{font-weight:800;color:#ffcf5a;white-space:nowrap;font-size:13px}
+@media (max-width:560px){.pg-grid{grid-template-columns:1fr 1fr;gap:8px}.pg-c{padding:10px}.pg-big{font-size:20px}.pg-li{flex-wrap:wrap}.pg-t{margin-left:auto}}
 .cg{background:linear-gradient(180deg,var(--panel2),var(--panel));border:2px solid #d9a93a88;border-radius:18px;padding:14px;margin:0 0 18px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
 .cg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .cg-live{font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}.cg-live.on{border-color:#ff8a3d;color:#ffcf9a;background:#ff8a3d22}
@@ -660,7 +670,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const fmt = (n, d = 1) => n == null ? "–" : Number(n).toLocaleString("es", {minimumFractionDigits: d, maximumFractionDigits: d});
 const int = n => n == null ? "–" : Number(n).toLocaleString("es");
 const ICON = n => `<img class="ticon" src="img/ui/banner-${n}.webp" alt="">`;
-const TABS = [["clan","🏠 Inicio del clan"],["resumen","🏆 Resumen"],["perfil","👤 Mi perfil"],["jugadores",ICON("green") + "Jugadores"],["guerras",ICON("red") + "Guerras"],["cwl",ICON("blue") + "CWL"],["scout","🔭 Scouting CWL"],["coaching","🎯 Coaching"],["estrategia","🗺️ Planificador de Ataques"],["bonos","🎖️ Bonos CWL"],["capital","🏰 Asaltos de la Capital"],["donaciones","💝 Donaciones"],["inactivos","🚨 Inactivos"],["fama","🏛️ Salón de la fama"],["tendencias","📈 Tendencias"],["guia","❓ Guía"]];
+const TABS = [["clan","🏠 Inicio del clan"],["resumen","🏆 Resumen"],["perfil","👤 Mi perfil"],["jugadores",ICON("green") + "Jugadores"],["guerras",ICON("red") + "Guerras"],["cwl",ICON("blue") + "CWL"],["scout","🔭 Scouting CWL"],["coaching","🎯 Coaching"],["progreso","⏳ Progreso"],["estrategia","🗺️ Planificador de Ataques"],["bonos","🎖️ Bonos CWL"],["capital","🏰 Asaltos de la Capital"],["donaciones","💝 Donaciones"],["inactivos","🚨 Inactivos"],["fama","🏛️ Salón de la fama"],["tendencias","📈 Tendencias"],["guia","❓ Guía"]];
 const state = {donFilter: "all", donKey: null, scoutSel: null, scoutKey: null, capWeek: null, capKey: null, season: null, tab: "clan", mode: "all", sort: {key: "score", dir: -1}, player: null};
 let DATA = null;
 
@@ -843,6 +853,135 @@ function viewGuerras() {
   const l = wars().filter(w => w.type === "war");
   return warShareCard() + (l.length ? l.map(warCard).join("") : '<div class="empty">No hay guerras normales registradas en este periodo.</div>');
 }
+
+/* ---------- Progreso: tiempo que le falta a una aldea para maximizar su TH (exportacion del juego) ---------- */
+const PG_KEY = "arepa-progreso-export";
+const PG = {raw: null, err: "", open: {}};
+try { PG.raw = localStorage.getItem(PG_KEY) || null; } catch (e) { /* sin almacenamiento */ }
+const pgDays = s => s / 86400;
+function pgDur(s) {
+  if (!s) return "0";
+  const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+  return d >= 1 ? `${fmt(d, 0)} d${h ? ` ${h} h` : ""}` : h ? `${h} h${m ? ` ${m} min` : ""}` : `${m} min`;
+}
+const pgNum = n => n >= 1e6 ? `${fmt(n / 1e6, n >= 1e7 ? 0 : 1)} M` : n >= 1e3 ? `${fmt(n / 1e3, 0)} mil` : fmt(n, 0);
+const pgCap = (obj, th) => { if (!obj) return 0; let v = 0; for (const [k, c] of Object.entries(obj)) if (+k <= th) v = c; return v; };
+function pgParse(text) {
+  const t = String(text || "").trim(), a = t.indexOf("{"), b = t.lastIndexOf("}");
+  if (a < 0 || b <= a) throw new Error("No encuentro los datos. Copia la exportación completa desde el juego y pégala de nuevo.");
+  let d; try { d = JSON.parse(t.slice(a, b + 1)); } catch (e) { throw new Error("El texto pegado está incompleto o dañado. Vuelve a copiarlo desde el juego."); }
+  if (!d || !Array.isArray(d.buildings)) throw new Error("Esto no parece una exportación de la aldea de Clash of Clans.");
+  return d;
+}
+function pgCalc(x, D) {
+  const I = D.items, get = id => I[String(id)];
+  const thE = (x.buildings || []).find(e => get(e.data) && get(e.data).id === "town-hall");
+  const th = thE ? thE.lvl : 0, thc = Math.min(th, D.max_th);
+  const maxFor = (it, cap) => { let m = 0; for (const l of it.lv) if (l[1] <= cap) m = Math.max(m, l[0]); return m; };
+  const secsFor = (it, from, to) => it.lv.reduce((s, l) => s + (l[0] > from && l[0] <= to ? l[2] : 0), 0);
+  const cats = {b: {t: "🏗️ Edificios y trampas", list: [], rem: 0, tot: 0}, l: {t: "🧪 Laboratorio", list: [], rem: 0, tot: 0}, h: {t: "👑 Héroes", list: [], rem: 0, tot: 0},
+    p: {t: "🐾 Mascotas", list: [], rem: 0, tot: 0}, w: {t: "🧱 Muros", list: [], rem: 0, tot: 0, cost: true}, e: {t: "⚔️ Equipo de héroes", list: [], ore: [0, 0, 0], left: 0, tot: 0}};
+  const add = (c, it, cur, max, timer, cnt = 1) => {
+    if (max <= 0) return;
+    const full = secsFor(it, 0, max) * cnt, left = cur >= max ? 0 : (timer ? Math.min(timer, (it.lv.find(l => l[0] === cur + 1) || [0, 0, 0])[2]) + secsFor(it, cur + 1, max) : secsFor(it, cur, max)) * cnt;
+    cats[c].tot += full; cats[c].rem += left;
+    if (left > 0) cats[c].list.push({n: it.es, cur, max, left, cnt, up: !!timer});
+  };
+  // edificios, trampas y guardianes (cuentan las unidades que faltan por construir)
+  const seen = {};
+  for (const key of ["buildings", "traps", "guardians"]) for (const e of x[key] || []) {
+    const it = get(e.data); if (!it || it.skip || !"bwtg".includes(it.k)) continue;
+    const n = e.cnt || 1; seen[e.data] = (seen[e.data] || 0) + n;
+    if (it.k === "w") { const mx = maxFor(it, thc); cats.w.tot += it.lv.reduce((s, l) => s + (l[0] <= mx ? l[2] : 0), 0) * n; const lf = it.lv.reduce((s, l) => s + (l[0] > e.lvl && l[0] <= mx ? l[2] : 0), 0) * n; cats.w.rem += lf; if (lf) cats.w.list.push({n: it.es, cur: e.lvl, max: mx, left: lf, cnt: n, gold: true}); continue; }
+    add("b", it, e.lvl, maxFor(it, thc), e.timer, n);
+  }
+  for (const [id, it] of Object.entries(I)) {
+    if (it.skip || !"btg".includes(it.k)) continue;
+    let allowed = pgCap(it.c, thc); if (it.cm && pgCap(it.cm, thc) !== undefined && Object.keys(it.cm).some(k => +k <= thc)) allowed = Math.min(allowed, Math.max(seen[id] || 0, pgCap(it.cm, thc)));
+    const miss = allowed - (seen[id] || 0); if (miss > 0) add("b", it, 0, maxFor(it, thc), 0, miss);
+  }
+  // laboratorio y mascotas (lo que aun no esta desbloqueado tambien cuenta)
+  const lab = {}; for (const key of ["units", "spells", "siege_machines", "pets"]) for (const e of x[key] || []) lab[e.data] = e;
+  for (const [id, it] of Object.entries(I)) {
+    if (!"usmp".includes(it.k)) continue;
+    const mx = maxFor(it, thc); if (!mx) continue; const e = lab[id];
+    add(it.k === "p" ? "p" : "l", it, e ? e.lvl : 0, mx, e && e.timer);
+  }
+  // heroes: tope por el Salon de Heroes maximo de este TH
+  const hhl = (D.hero_hall || []).filter(l => l[1] <= thc).pop(), caps = hhl ? hhl[2] : {};
+  const hx = {}; for (const e of x.heroes || []) hx[e.data] = e;
+  for (const [id, it] of Object.entries(I)) {
+    if (it.k !== "h") continue; const key = it.n.toLowerCase().replace(/ (\w)/g, (m, c) => c.toUpperCase()), cap = caps[key] || 0;
+    const e = hx[id]; if (!cap && !e) continue; add("h", it, e ? e.lvl : 0, cap || (e ? e.lvl : 0), e && e.timer);
+  }
+  // equipo: mineral que falta (solo lo que ya tiene)
+  const bsl = (D.blacksmith || []).filter(l => l[1] <= thc).pop(), em = bsl ? bsl[2] : {};
+  for (const e of x.equipment || []) {
+    const it = get(e.data); if (!it || it.k !== "e") continue; const mx = em[String(it.r || "").toLowerCase()] || 0; if (!mx) continue;
+    cats.e.tot++; let o = [0, 0, 0]; for (const l of it.lv) if (l[0] > e.lvl && l[0] <= mx) { o[0] += l[2]; o[1] += l[3]; o[2] += l[4]; }
+    if (o[0] + o[1] + o[2]) { cats.e.left++; cats.e.ore = cats.e.ore.map((v, i) => v + o[i]); cats.e.list.push({n: it.n, cur: e.lvl, max: mx, ore: o}); }
+  }
+  let builders = 0; for (const e of x.buildings || []) { const it = get(e.data); if (it && (it.id === "builders-hut")) builders += e.cnt || 1; if (it && it.id === "bobs-hut") builders += 1; }
+  builders = Math.max(builders, 1);
+  for (const c of Object.values(cats)) {   // agrupa edificios iguales (mismo nivel actual y maximo)
+    const g = new Map(); for (const i of c.list) { const k = [i.n, i.cur, i.max, i.up, !!i.ore].join("|"), o = g.get(k); if (o && !i.ore) { o.cnt += i.cnt; o.left += i.left; } else g.set(k + (i.ore ? Math.random() : ""), {...i}); }
+    c.list = [...g.values()].sort((a, b) => (b.left || 0) - (a.left || 0) || ((b.ore || [0])[0] - (a.ore || [0])[0]));
+  }
+  return {th, thc, tag: x.tag, ts: x.timestamp, cats, builders};
+}
+function viewProgreso() {
+  const D = EXTRA.progreso;
+  if (D === undefined) { loadExtra("progreso"); return '<div class="empty">Cargando…</div>'; }
+  if (!D || D.error) return errBox("progreso");
+  let R = null, err = PG.err;
+  if (PG.raw && !err) { try { R = pgCalc(pgParse(PG.raw), D); } catch (e) { err = e.message; } }
+  const how = `<ol class="pg-how"><li>En el juego abre <b>Ajustes → Más ajustes</b>.</li><li>Toca <b>Exportación de datos → Copiar</b>.</li><li>Vuelve aquí y toca <b>📋 Pegar y calcular</b>.</li></ol>`;
+  const form = `<div class="pg-form"><button class="btn gold" data-pg="paste">📋 Pegar y calcular</button>
+    <details${R ? "" : " open"}><summary class="small muted">¿No funciona el botón? Pégalo a mano</summary><textarea id="pgText" rows="4" placeholder='Pega aquí el texto copiado (empieza con {"tag":…)' aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>
+    ${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>`;
+  if (!R) return `<section class="pg"><div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">¿Cuánto te falta para maximizar?</h2><p class="small muted" style="margin:2px 0 0">Calcula el tiempo que te queda en edificios, laboratorio, héroes y mascotas con los datos de tu aldea.</p></div></div>${how}${form}
+    <p class="small muted">Todo se calcula en tu teléfono: la exportación no se envía a ningún servidor. Solo contiene los niveles de tu aldea.</p></section>`;
+  const C = R.cats, mem = (EXTRA.clan && EXTRA.clan.members || []).find(m => m.tag === R.tag);
+  if (EXTRA.clan === undefined) loadExtra("clan");
+  const pct = c => c.tot ? Math.max(0, Math.min(100, 100 - c.rem / c.tot * 100)) : 100;
+  const bar = p => `<div class="pg-bar" role="img" aria-label="${fmt(p, 0)}% completado"><i style="width:${p.toFixed(1)}%"></i></div>`;
+  const realB = C.b.rem + C.h.rem;
+  const card = (k, big, sub, p) => `<button class="pg-c" data-pgopen="${k}" aria-expanded="${!!PG.open[k]}"><span class="pg-ct">${C[k].t}</span><b class="pg-big">${big}</b><span class="small muted">${sub}</span>${p == null ? "" : bar(p) + `<span class="small">${fmt(p, 0)}% completado</span>`}</button>`;
+  const list = k => { const L = C[k].list; if (!PG.open[k] || !L.length) return "";
+    return `<div class="pg-list">${L.slice(0, 40).map(i => `<div class="pg-li"><span><b>${esc(i.n)}</b>${i.cnt > 1 ? ` <span class="muted">×${i.cnt}</span>` : ""}<span class="small muted"> nivel ${i.cur} → ${i.max}${i.up ? " · mejorando ahora" : ""}</span></span><span class="pg-t">${i.ore ? `${pgNum(i.ore[0])} ✨ ${i.ore[1] ? `· ${pgNum(i.ore[1])} 💜` : ""} ${i.ore[2] ? `· ${pgNum(i.ore[2])} ⭐` : ""}` : i.gold ? `${pgNum(i.left)} oro/elixir` : pgDur(i.left)}</span></div>`).join("")}${L.length > 40 ? `<p class="small muted">y ${L.length - 40} más…</p>` : ""}</div>`; };
+  const when = R.ts ? new Date(R.ts * 1000).toLocaleString("es", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"}) : "";
+  return `<section class="pg">
+    <div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">${esc(mem ? mem.name : "Tu aldea")} · TH${R.th}</h2><p class="small muted" style="margin:2px 0 0">${esc(R.tag || "")}${when ? ` · datos del ${esc(when)}` : ""} · ${R.builders} constructores</p></div></div>
+    ${R.th > D.max_th ? `<div class="banner">Los tiempos de TH${R.th} todavía no están en la base de datos. Se calcula hasta el máximo de TH${D.max_th}, así que lo que te falta es <b>más</b> de lo que ves.</div>` : ""}
+    <div class="pg-total"><span class="small">Trabajo de constructores (edificios + héroes)</span><b>${fmt(pgDays(realB), 0)} días</b><span class="small">≈ <b>${fmt(pgDays(realB) / R.builders, 0)} días reales</b> con tus ${R.builders} constructores trabajando sin parar</span></div>
+    <div class="pg-grid">
+      ${card("b", `${fmt(pgDays(C.b.rem), 0)} días`, `de construcción · ${C.b.list.length} pendientes`, pct(C.b))}
+      ${card("h", `${fmt(pgDays(C.h.rem), 0)} días`, "también usan constructores", pct(C.h))}
+      ${card("l", `${fmt(pgDays(C.l.rem), 0)} días`, `de investigación · ${C.l.list.length} pendientes`, pct(C.l))}
+      ${card("p", `${fmt(pgDays(C.p.rem), 0)} días`, `en la Casa de Mascotas · ${C.p.list.length} pendientes`, pct(C.p))}
+      ${card("w", pgNum(C.w.rem), "de oro o elixir para los muros", pct(C.w))}
+      ${card("e", `${C.e.left} de ${C.e.tot}`, `equipos sin maximizar · ${pgNum(C.e.ore[0])} ✨ ${pgNum(C.e.ore[1])} 💜 ${pgNum(C.e.ore[2])} ⭐`, C.e.tot ? (C.e.tot - C.e.left) / C.e.tot * 100 : null)}
+    </div>
+    ${["b", "h", "l", "p", "w", "e"].map(k => PG.open[k] ? `<h3 style="margin:14px 0 6px">${C[k].t}</h3>${list(k)}` : "").join("")}
+    <p class="small muted" style="margin-top:12px">Toca una tarjeta para ver qué te falta. Tiempos sin Pase de Oro, pociones ni descuentos de eventos; el reparto entre constructores es aproximado. Equipo: ✨ mineral brillante, 💜 reluciente, ⭐ estelar.</p>
+    <div class="pg-form"><button class="btn gold" data-pg="paste">🔄 Actualizar con otra exportación</button><button class="btn" data-pg="clear">🗑️ Borrar mis datos</button>
+    <details><summary class="small muted">Pegar a mano</summary><textarea id="pgText" rows="3" aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>
+    <p class="small muted">Datos de tiempos: chiefpansancolt/clash-of-clans-data (licencia MIT). Este material no es oficial y no está respaldado por Supercell.</p></section>`;
+}
+function pgUse(text) {
+  try { pgParse(text); PG.raw = text.trim(); PG.err = ""; try { localStorage.setItem(PG_KEY, PG.raw); } catch (e) { /* sin espacio */ } }
+  catch (e) { PG.err = e.message; }
+  render({quiet: true});
+}
+document.addEventListener("click", async e => {
+  const o = e.target.closest("[data-pgopen]"); if (o) { PG.open[o.dataset.pgopen] = !PG.open[o.dataset.pgopen]; render({quiet: true}); return; }
+  const b = e.target.closest("[data-pg]"); if (!b) return; const a = b.dataset.pg;
+  if (a === "paste") {
+    try { if (!navigator.clipboard || !navigator.clipboard.readText) throw new Error("x"); const t = await navigator.clipboard.readText(); if (!t) throw new Error("x"); pgUse(t); }
+    catch (er) { PG.err = "Tu navegador no dejó leer el portapapeles. Abre «Pégalo a mano», mantén pulsado el cuadro y elige Pegar."; render({quiet: true}); const d = document.querySelector(".pg details"); if (d) d.open = true; }
+  } else if (a === "calc") { const t = document.getElementById("pgText"); pgUse(t ? t.value : ""); }
+  else if (a === "clear") { PG.raw = null; PG.err = ""; PG.open = {}; try { localStorage.removeItem(PG_KEY); } catch (er) { /* nada */ } render({quiet: true}); }
+});
 
 /* ---------- Estado del grupo de CWL (clasificacion + rondas de los 8 clanes) ---------- */
 const CG_LEAGUE = [["Champion League", "Liga de Campeones"], ["Master League", "Liga de Maestros"], ["Crystal League", "Liga de Cristal"], ["Gold League", "Liga de Oro"], ["Silver League", "Liga de Plata"], ["Bronze League", "Liga de Bronce"], ["Titan League", "Liga de Titanes"], ["Legend League", "Liga de Leyendas"], ["Unranked", "Sin liga"]];
@@ -1143,13 +1282,13 @@ async function loadExtra(name) {
   if (name in EXTRA) return;
   EXTRA[name] = undefined;
   try {
-    const r = await fetch(`data/${name}${!["armies", "planner-icons"].includes(name) && new URLSearchParams(location.search).has("demo") ? "_demo" : ""}.json`, {cache: "no-store"});
+    const r = await fetch(`data/${name}${!["armies", "planner-icons", "progreso"].includes(name) && new URLSearchParams(location.search).has("demo") ? "_demo" : ""}.json`, {cache: "no-store"});
     if (r.ok) EXTRA[name] = await r.json();
     else EXTRA[name] = [403, 404, 410].includes(r.status) ? null : {error: true, detail: "HTTP " + r.status};
   } catch (e) { EXTRA[name] = {error: true, detail: String((e && e.message) || e)}; }
   if ((EXTRA_TABS[name] || [name]).includes(state.tab)) render({quiet: true});
 }
-const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"], "planner-icons": ["estrategia"], cwlgroup: ["cwl"]};
+const EXTRA_TABS = {clan: ["clan", "donaciones", "fama", "cwl"], actividad: ["inactivos"], historial: ["tendencias"], lineup: ["scout"], armies: ["coaching"], "planner-icons": ["estrategia"], cwlgroup: ["cwl"], progreso: ["progreso"]};
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-retry]"); if (!b) return;
   delete EXTRA[b.dataset.retry]; render({quiet: true});
@@ -2234,7 +2373,7 @@ function viewCapital() {
     <p class="muted small">El oro saqueado de cada jugador y las medallas del clan salen del registro de asaltos de Supercell. El oro aportado es un acumulado de por vida (no se puede separar por fin de semana) y son tres métricas distintas.</p>`;
 }
 
-const VIEWS = {coaching: viewCoaching, estrategia: viewEstrategia, fama: viewFama, tendencias: viewTendencias, donaciones: viewDonaciones, inactivos: viewInactivos, clan: viewClan, scout: viewScout, resumen: viewResumen, perfil: viewPerfil, jugadores: viewJugadores, guerras: viewGuerras, cwl: viewCwl, bonos: viewBonos, capital: viewCapital, guia: viewGuia};
+const VIEWS = {coaching: viewCoaching, progreso: viewProgreso, estrategia: viewEstrategia, fama: viewFama, tendencias: viewTendencias, donaciones: viewDonaciones, inactivos: viewInactivos, clan: viewClan, scout: viewScout, resumen: viewResumen, perfil: viewPerfil, jugadores: viewJugadores, guerras: viewGuerras, cwl: viewCwl, bonos: viewBonos, capital: viewCapital, guia: viewGuia};
 
 
 /* ---------- banners por pestana (ilustraciones propias; opcional: docs/img/banner-<pestana>.jpg) ---------- */
