@@ -51,8 +51,10 @@ ES = {"Air Defense":"Defensa Aérea","Air Sweeper":"Barredora de Aire","Archer T
 pi = json.load(open(sys.argv[3], encoding="utf-8"))["icons"]
 for i in pi:
     ES.setdefault(i["name"], i["nombre"]); ES.setdefault(i["name"] + " Spell", i["nombre"])
+OF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "nombres_es_oficial.json"), encoding="utf-8"))["nombres"]
+ofi = lambda n: OF.get(n) or OF.get(n.replace(" Spell", "")) or n   # nombre oficial del juego en espanol; si no hay, el ingles
 for it in out["items"].values():
-    it["es"] = ES.get(it["n"], it["n"])
+    it["es"] = ofi(it["n"])
 missing = sorted({it["n"] for it in out["items"].values() if it["es"] == it["n"] and it["k"] != "e"})
 print("sin traducir:", missing)
 json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
@@ -128,8 +130,8 @@ lj = json.load(open(os.path.join(H, "spells/lightning-spell.json"))); qj = json.
 zq = {"rayo": {"id": lj["dataId"], "lv": [[l["level"], l["damage"], l.get("townHallRequired") or 0] for l in serie(lj)]},
       "terremoto": {"id": qj["dataId"], "lv": [[l["level"], l["buildingDamagePercent"], l.get("townHallRequired") or 0] for l in serie(qj)]},
       "equipo": [], "defensas": []}
-EQ = {"giant-arrow": ("projectileDamage", "Flecha Gigante"), "fireball": ("projectileDamage", "Bola de Fuego"), "spiky-ball": ("projectileDamagePerTarget", "Bola de Pinchos"),
-      "seeking-shield": ("projectileDamage", "Escudo Rastreador"), "earthquake-boots": ("buildingDamagePercent", "Botas Sísmicas")}
+EQ = {"giant-arrow": ("projectileDamage", ofi("Giant Arrow")), "fireball": ("projectileDamage", ofi("Fireball")), "spiky-ball": ("projectileDamagePerTarget", ofi("Spiky Ball")),
+      "seeking-shield": ("projectileDamage", ofi("Seeking Shield")), "earthquake-boots": ("buildingDamagePercent", ofi("Earthquake Boots"))}
 for fid, (key, es) in EQ.items():
     d = json.load(open(os.path.join(H, f"hero-equipment/{fid}.json")))
     lv = []
@@ -142,7 +144,7 @@ for f in sorted(glob.glob(os.path.join(H, "defenses/*.json"))) + [os.path.join(H
     d = json.load(open(f))
     lv = [[l["level"], l["hitpoints"], l.get("townHallRequired") or 0] for l in serie(d) if l.get("hitpoints")]
     if lv and d["id"] not in ("builders-hut", "crafting-station"):
-        zq["defensas"].append({"id": d["dataId"], "n": d["name"], "es": ES.get(d["name"], d["name"]), "lv": lv})
+        zq["defensas"].append({"id": d["dataId"], "n": d["name"], "es": ofi(d["name"]), "lv": lv})
 zq["defensas"].sort(key=lambda x: x["es"])
 out["zq"] = zq
 json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
@@ -158,3 +160,19 @@ byname["Air Defense"]["c"]["19"] = 5
 byname["Spring Trap"]["c"]["19"] = 10
 json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
 print("fusiones TH19 aplicadas")
+
+# ---- Edificios y hechizo nuevos que la base de datos no trae (ids sacados de una exportacion real) ----
+d_ = 86400
+NUEVOS = {
+  "1000106": {"id": "squad-barracks", "n": "Squad Barracks", "es": "Cuartel de escuadras", "k": "b",
+              "lv": [[1, 8, 0], [2, 9, 0], [3, 10, 0], [4, 11, 6*d_], [5, 12, 7*d_], [6, 13, round(7.5*d_)], [7, 14, 8*d_], [8, 15, round(9.5*d_)], [9, 16, 10*d_], [10, 17, 11*d_], [11, 18, round(13.5*d_)], [12, 19, 16*d_]],
+              "c": {str(t): 1 for t in range(8, 20)}},
+  "1000107": {"id": "spiky-tower", "n": "Spiky Tower", "es": "Spiky Tower", "k": "b", "lv": [[1, 19, 15*d_], [2, 19, round(15.5*d_)]], "c": {"19": 2}},
+  "1000108": {"id": "firecracker-tower", "n": "Firecracker Tower", "es": "Firecracker Tower", "k": "b", "lv": [[1, 19, round(14.5*d_)], [2, 19, 15*d_]], "c": {"19": 2}},
+  "1000105": {"id": "guardian-shrine", "n": "Guardian Shrine", "es": "Guardian Shrine", "k": "b", "lv": [[1, 19, 0]], "c": {"19": 1}},
+  "26000153": {"id": "heroic-spell", "n": "Heroic Spell", "es": "Heroic Spell", "k": "s", "lv": [[1, 17, 0], [2, 17, 13*d_], [3, 18, 14*d_], [4, 19, round(15.5*d_)]]},
+}
+out["items"].update(NUEVOS)
+out["sin_datos"] = ["Escuadrones"]
+json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+print("nuevos TH19 anadidos:", [v["n"] for v in NUEVOS.values()])
