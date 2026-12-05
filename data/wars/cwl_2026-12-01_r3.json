@@ -173,8 +173,8 @@
  "opponent": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 13,
-  "destruction": 31.67,
+  "stars": 16,
+  "destruction": 38.33,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -260,7 +260,15 @@
     "name": "dikdik",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#PVJJGC8GY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#QVYCQ89CP",
