@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 20,
-  "destruction": 53.07,
+  "stars": 22,
+  "destruction": 59.4,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -53,7 +53,15 @@
     "name": "APJ INDIA 1947",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#PQRCYQYV9",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8CY92PLPG",
@@ -193,8 +201,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 42,
+  "destruction": 93.33,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -343,14 +351,30 @@
     "name": "ridvan67",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9LVV282LG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#Q8L9VPU9L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 155
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",

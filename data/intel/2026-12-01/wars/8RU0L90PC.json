@@ -129,8 +129,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 20,
+  "destruction": 45.2,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -232,7 +232,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#2PY0Q8P92",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",
@@ -268,7 +276,15 @@
     "name": "волк",
     "th": 18,
     "pos": 25,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#8PJCUJJC0",
