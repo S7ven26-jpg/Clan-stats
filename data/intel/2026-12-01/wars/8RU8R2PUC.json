@@ -137,8 +137,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 19,
+  "destruction": 46.33,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -152,14 +152,30 @@
     "name": "♥ Dilla_96 ♥",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#P098VU2CG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 124
+     }
+    ]
    },
    {
     "tag": "#Y8R29YLCC",
     "name": "IPMAN 7",
     "th": 19,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#L0VG88LC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#20RYR8Q9Y",
@@ -173,7 +189,15 @@
     "name": "Ferdy™",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#2VJ09YRR9",
+      "stars": 1,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#CVVUJCUU",
@@ -194,7 +218,15 @@
     "name": "Princess⚪Kanaya",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#Q8L9VPU9L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#Y2J9V2JQR",
@@ -223,7 +255,15 @@
     "name": "doeloer dewe",
     "th": 19,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#8UR8GYVPQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#QQPUYJQGY",
@@ -237,7 +277,15 @@
     "name": "Batosai",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#9LVV282LG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#L2PYJQQG2",
