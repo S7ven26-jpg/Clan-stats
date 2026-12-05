@@ -3,9 +3,9 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 206771,
+ "total_loot": 211766,
  "raids_completed": 3,
- "total_attacks": 56,
+ "total_attacks": 57,
  "districts_destroyed": 22,
  "offensive_reward": 0,
  "defensive_reward": 0,
@@ -53,10 +53,10 @@
   {
    "tag": "#GVYPV8PJG",
    "name": "lamb",
-   "attacks": 5,
+   "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 18777
+   "looted": 23772
   },
   {
    "tag": "#LCUVG0202",

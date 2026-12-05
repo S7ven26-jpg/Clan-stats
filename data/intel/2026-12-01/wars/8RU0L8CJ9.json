@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 27,
-  "destruction": 64.47,
+  "stars": 30,
+  "destruction": 71.13,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -120,7 +120,15 @@
     "name": "Thierry. M.",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#RV9PQQ9V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#22UY0CRRV",
@@ -209,15 +217,23 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 25,
-  "destruction": 60.4,
+  "stars": 34,
+  "destruction": 85.47,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#RPLU0PGY",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -254,7 +270,15 @@
     "name": "Miqo",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#RQRUC0LU",
+      "stars": 2,
+      "destruction": 71,
+      "duration": 79
+     }
+    ]
    },
    {
     "tag": "#R0VLY0L0",
@@ -276,7 +300,15 @@
     "name": "Kwei Cheng",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#2Y2LYLVJG",
+      "stars": 1,
+      "destruction": 64,
+      "duration": 75
+     }
+    ]
    },
    {
     "tag": "#VL8CV98Y",
@@ -388,14 +420,30 @@
     "name": "Najma",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#2U9VU2L2L",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 106
+     }
+    ]
    },
    {
     "tag": "#9JVJ0G0JU",
     "name": "WEWE GOMBEL",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#9JUCCVULC",
+      "stars": 2,
+      "destruction": 83,
+      "duration": 95
+     }
+    ]
    }
   ]
  }

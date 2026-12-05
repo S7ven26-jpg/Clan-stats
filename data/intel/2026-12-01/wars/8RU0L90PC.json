@@ -201,8 +201,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 37,
-  "destruction": 83.53,
+  "stars": 42,
+  "destruction": 94.87,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -224,7 +224,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -366,7 +374,15 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9UP8UYQJ8",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",

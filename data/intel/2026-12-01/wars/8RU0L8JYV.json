@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 26,
-  "destruction": 66.6,
+  "stars": 28,
+  "destruction": 73.2,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -202,7 +202,15 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#9QJ0LGP2P",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    }
   ]
  },
