@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 6,
+  "destruction": 13.33,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -23,7 +23,15 @@
     "name": "GHØST XDM",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#9RRL9GP8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#LV0VR88U2",
