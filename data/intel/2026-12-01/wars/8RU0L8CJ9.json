@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 16,
-  "destruction": 37.0,
+  "stars": 20,
+  "destruction": 46.87,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -23,7 +23,15 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#8CYRR0JG0",
+      "stars": 2,
+      "destruction": 68,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
@@ -52,7 +60,15 @@
     "name": "boboss",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#VL8CV98Y",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",
@@ -169,8 +185,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 19,
-  "destruction": 45.33,
+  "stars": 21,
+  "destruction": 51.0,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -280,7 +296,15 @@
     "name": "putra",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2L222P2GU",
