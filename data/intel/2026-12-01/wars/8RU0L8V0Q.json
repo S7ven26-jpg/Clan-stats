@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 22,
-  "destruction": 59.4,
+  "stars": 26,
+  "destruction": 71.93,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -68,7 +68,15 @@
     "name": "Abhoy",
     "th": 16,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 100
+     }
+    ]
    },
    {
     "tag": "#2VJ09YRR9",
@@ -149,7 +157,15 @@
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#LY88VY8QQ",
+      "stars": 1,
+      "destruction": 88,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",

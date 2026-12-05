@@ -11,6 +11,14 @@
  "defensive_reward": 0,
  "members": [
   {
+   "tag": "#QV82CU9RV",
+   "name": "ANGELTRE#",
+   "attacks": 0,
+   "attack_limit": 5,
+   "bonus_attack_limit": 0,
+   "looted": 0
+  },
+  {
    "tag": "#QRUR00J0P",
    "name": "lucas",
    "attacks": 2,
