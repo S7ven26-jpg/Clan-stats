@@ -551,6 +551,19 @@ html.plnoscroll,html.plnoscroll body{overflow:hidden;overscroll-behavior:none}
 .pg-bar{height:8px;border-radius:99px;background:#00000055;overflow:hidden;margin-top:6px}.pg-bar i{display:block;height:100%;background:linear-gradient(90deg,#e0a526,#ffd86b);border-radius:99px}
 .pg-list{display:grid;gap:5px}.pg-li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.pg-li>span:first-child{min-width:0}.pg-t{font-weight:800;color:#ffcf5a;white-space:nowrap;font-size:13px}
 @media (max-width:560px){.pg-grid{grid-template-columns:1fr 1fr;gap:8px}.pg-c{padding:10px}.pg-big{font-size:20px}.pg-li{flex-wrap:wrap}.pg-t{margin-left:auto}}
+.pgt{margin:18px 0 0;padding:14px;border-radius:16px;background:var(--panel2);border:1px solid var(--line)}.pgt h3{margin:0 0 4px}
+.pgt-btns{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.pgt-tot{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:linear-gradient(135deg,#2b4fa3,#1d3570);margin:0 0 10px}.pgt-tot b{display:block;font-size:18px;color:#ffcf5a}
+.pgt-haves{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pgt-have{display:flex;flex-direction:column;gap:2px;font-size:12px}.pgt-have input,.pgt select{font:inherit;font-size:16px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-width:0;width:100%;box-sizing:border-box}
+.pgt-h{font-weight:800;color:#ffcf5a;margin:10px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+.pgt-r{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:0 0 5px}.pgt-r.done{opacity:.6}
+.pgt-sel{display:flex;align-items:center;gap:6px}.pgt-sel select{width:auto}.pgt-o{grid-column:1/-1;font-weight:700;font-size:13px;color:#ffcf5a}
+.pgt-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 10px}.pgt-f label{display:flex;flex-direction:column;gap:3px}
+.pgt-eq{display:grid;gap:6px;margin:0 0 10px}.pgt-chk{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.pgt-chk.on{border-color:#ffcf5a88}.pgt-chk input{width:20px;height:20px}.pgt-chk select{width:auto}
+.pgt-hp{margin:0 0 8px;font-size:14px}.pgt-res{display:grid;gap:6px}
+.pgt-c{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-weight:700}.pgt-c.top{border-color:#ffcf5a;background:#ffcf5a1a}.pgt-c.solo{border-color:#4da3ff99;background:#4da3ff14;margin-bottom:4px}
+.pgt-sp{display:flex;flex-direction:column;align-items:center;min-width:44px;font-size:22px;font-weight:800;color:#ffcf5a;line-height:1}.pgt-sp small{font-size:10px;color:var(--muted);font-weight:600}
+@media (max-width:560px){.pgt{padding:10px}.pgt-chk{grid-template-columns:auto 1fr}.pgt-chk select{grid-column:2}}
 .cg{background:linear-gradient(180deg,var(--panel2),var(--panel));border:2px solid #d9a93a88;border-radius:18px;padding:14px;margin:0 0 18px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
 .cg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .cg-live{font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}.cg-live.on{border-color:#ff8a3d;color:#ffcf9a;background:#ff8a3d22}
@@ -940,7 +953,7 @@ function viewProgreso() {
     <details${R ? "" : " open"}><summary class="small muted">¿No funciona el botón? Pégalo a mano</summary><textarea id="pgText" rows="4" placeholder='Pega aquí el texto copiado (empieza con {"tag":…)' aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>
     ${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>`;
   if (!R) return `<section class="pg"><div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">¿Cuánto te falta para maximizar?</h2><p class="small muted" style="margin:2px 0 0">Calcula el tiempo que te queda en edificios, laboratorio, héroes y mascotas con los datos de tu aldea.</p></div></div>${how}${form}
-    <p class="small muted">Todo se calcula en tu teléfono: la exportación no se envía a ningún servidor. Solo contiene los niveles de tu aldea.</p></section>`;
+    <p class="small muted">Todo se calcula en tu teléfono: la exportación no se envía a ningún servidor. Solo contiene los niveles de tu aldea.</p></section>${pgOreHTML(null, D)}${pgZQHTML(D, null)}`;
   const C = R.cats, mem = (EXTRA.clan && EXTRA.clan.members || []).find(m => m.tag === R.tag);
   if (EXTRA.clan === undefined) loadExtra("clan");
   const pct = c => c.tot ? Math.max(0, Math.min(100, 100 - c.rem / c.tot * 100)) : 100;
@@ -964,6 +977,7 @@ function viewProgreso() {
       ${card("e", `${C.e.left} de ${C.e.tot}`, `equipos sin maximizar · ${pgNum(C.e.ore[0])} ✨ ${pgNum(C.e.ore[1])} 💜 ${pgNum(C.e.ore[2])} ⭐`, C.e.tot ? (C.e.tot - C.e.left) / C.e.tot * 100 : null)}
     </div>
     ${["b", "h", "l", "p", "w", "e"].map(k => PG.open[k] ? `<h3 style="margin:14px 0 6px">${C[k].t}</h3>${list(k)}` : "").join("")}
+    ${(() => { let x = null; try { x = pgParse(PG.raw); } catch (e) { /* nada */ } return pgOreHTML(x, D) + pgZQHTML(D, x); })()}
     <p class="small muted" style="margin-top:12px">Toca una tarjeta para ver qué te falta. Tiempos sin Pase de Oro, pociones ni descuentos de eventos; el reparto entre constructores es aproximado. Equipo: ✨ mineral brillante, 💜 reluciente, ⭐ estelar.</p>
     <div class="pg-form"><button class="btn gold" data-pg="paste">🔄 Actualizar con otra exportación</button><button class="btn" data-pg="clear">🗑️ Borrar mis datos</button>
     <details><summary class="small muted">Pegar a mano</summary><textarea id="pgText" rows="3" aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>
@@ -982,6 +996,93 @@ document.addEventListener("click", async e => {
     catch (er) { PG.err = "Tu navegador no dejó leer el portapapeles. Abre «Pégalo a mano», mantén pulsado el cuadro y elige Pegar."; render({quiet: true}); const d = document.querySelector(".pg details"); if (d) d.open = true; }
   } else if (a === "calc") { const t = document.getElementById("pgText"); pgUse(t ? t.value : ""); }
   else if (a === "clear") { PG.raw = null; PG.err = ""; PG.open = {}; try { localStorage.removeItem(PG_KEY); } catch (er) { /* nada */ } render({quiet: true}); }
+});
+
+/* ---------- Minerales y Zap Quake (dentro de Progreso) ---------- */
+const PGT_KEY = "arepa-progreso-herramientas";
+const PGT = (() => { try { return Object.assign({tgt: {}, have: [0, 0, 0], def: null, dl: 0, rl: 0, ql: 0, eq: {}}, JSON.parse(localStorage.getItem(PGT_KEY) || "{}")); } catch (e) { return {tgt: {}, have: [0, 0, 0], eq: {}}; } })();
+const pgtSave = () => { try { localStorage.setItem(PGT_KEY, JSON.stringify(PGT)); } catch (e) { /* nada */ } };
+function pgOre(x, D) {
+  const thE = (x.buildings || []).find(e => (D.items[String(e.data)] || {}).id === "town-hall"), thc = Math.min(thE ? thE.lvl : D.max_th, D.max_th);
+  const bsl = (D.blacksmith || []).filter(l => l[1] <= thc).pop(), em = bsl ? bsl[2] : {};
+  const rows = (x.equipment || []).map(e => { const it = D.items[String(e.data)]; if (!it || it.k !== "e") return null; const mx = em[String(it.r || "").toLowerCase()] || e.lvl;
+    const t = Math.min(mx, Math.max(e.lvl, PGT.tgt[e.data] ?? mx)); const o = [0, 0, 0]; for (const l of it.lv) if (l[0] > e.lvl && l[0] <= t) { o[0] += l[2]; o[1] += l[3]; o[2] += l[4]; }
+    return {id: e.data, n: it.n, hero: it.hero || "", cur: e.lvl, mx, t, o}; }).filter(Boolean);
+  const HO = ["barbarian-king", "archer-queen", "minion-prince", "grand-warden", "royal-champion", "dragon-duke"];
+  rows.sort((a, b) => HO.indexOf(a.hero) - HO.indexOf(b.hero) || (b.mx - b.cur) - (a.mx - a.cur));
+  return rows;
+}
+const HERO_ES = {"barbarian-king": "Rey Bárbaro", "archer-queen": "Reina Arquera", "minion-prince": "Príncipe Esbirro", "grand-warden": "Gran Centinela", "royal-champion": "Campeona Real", "dragon-duke": "Duque Dragón"};
+function pgOreHTML(x, D) {
+  if (!x) return `<section class="pgt"><h3>💎 Calculadora de minerales</h3><p class="small muted">Pega tu exportación arriba para ver tu equipo y el mineral que te falta.</p></section>`;
+  const rows = pgOre(x, D); if (!rows.length) return "";
+  const tot = rows.reduce((s, r) => s.map((v, i) => v + r.o[i]), [0, 0, 0]), falta = tot.map((v, i) => Math.max(0, v - (+PGT.have[i] || 0)));
+  let hero = "";
+  const body = rows.map(r => { const h = r.hero !== hero ? (hero = r.hero, `<div class="pgt-h">${esc(HERO_ES[r.hero] || r.hero)}</div>`) : "";
+    const opts = []; for (let l = r.cur; l <= r.mx; l++) opts.push(`<option value="${l}"${l === r.t ? " selected" : ""}>${l}${l === r.mx ? " (máx)" : ""}</option>`);
+    return `${h}<div class="pgt-r${r.cur >= r.mx ? " done" : ""}"><span class="pgt-n"><b>${esc(r.n)}</b><span class="small muted"> nivel ${r.cur}${r.cur >= r.mx ? " · máximo" : ""}</span></span>
+      ${r.cur >= r.mx ? "<span class='small muted'>✔️</span>" : `<label class="pgt-sel"><span class="small muted">hasta</span><select data-oret="${r.id}" aria-label="Nivel objetivo de ${esc(r.n)}">${opts.join("")}</select></label><span class="pgt-o">${r.o[0] ? `${pgNum(r.o[0])} ✨` : ""} ${r.o[1] ? `${pgNum(r.o[1])} 💜` : ""} ${r.o[2] ? `${pgNum(r.o[2])} ⭐` : ""}${r.o[0] + r.o[1] + r.o[2] ? "" : "—"}</span>`}</div>`; }).join("");
+  const inp = (i, ic, n) => `<label class="pgt-have"><span>${ic} ${n}</span><input type="number" inputmode="numeric" min="0" data-orehave="${i}" value="${+PGT.have[i] || ""}" placeholder="0"></label>`;
+  return `<section class="pgt"><h3>💎 Calculadora de minerales</h3><p class="small muted" style="margin:0 0 8px">Elige hasta qué nivel quieres subir cada equipo. Por defecto, el máximo de tu Herrería.</p>
+    <div class="pgt-btns"><button class="btn" data-oreall="max">Todo al máximo</button><button class="btn" data-oreall="none">Ninguno</button></div>
+    <div class="pgt-tot"><div><span class="small">Necesitas</span><b>${pgNum(tot[0])} ✨ · ${pgNum(tot[1])} 💜 · ${pgNum(tot[2])} ⭐</b></div>
+      <div class="pgt-haves">${inp(0, "✨", "Brillante")}${inp(1, "💜", "Reluciente")}${inp(2, "⭐", "Estelar")}</div>
+      ${(PGT.have || []).some(v => +v) ? `<div><span class="small">Te falta</span><b>${pgNum(falta[0])} ✨ · ${pgNum(falta[1])} 💜 · ${pgNum(falta[2])} ⭐</b></div>` : `<span class="small muted">Escribe el mineral que tienes para ver cuánto te falta.</span>`}</div>
+    <div class="pgt-list">${body}</div></section>`;
+}
+function pgZQ(D, x) {
+  const Z = D.zq; if (!Z) return null;
+  const own = {}; if (x) for (const k of ["spells", "equipment"]) for (const e of x[k] || []) own[e.data] = e.lvl;
+  const def = Z.defensas.find(d => d.id === PGT.def) || Z.defensas.find(d => d.n === "Inferno Tower") || Z.defensas[0];
+  const dl = def.lv.find(l => l[0] === PGT.dl) || def.lv[def.lv.length - 1];
+  const pick = (S, saved, ownL) => S.lv.find(l => l[0] === saved) || S.lv.find(l => l[0] === ownL) || S.lv[S.lv.length - 1];
+  const rl = pick(Z.rayo, PGT.rl, own[Z.rayo.id]), ql = pick(Z.terremoto, PGT.ql, own[Z.terremoto.id]);
+  const eqs = Z.equipo.map(e => { const s = PGT.eq[e.id] || {}; const has = own[e.id] != null; const lvl = e.lv.find(l => l[0] === s.l) || e.lv.find(l => l[0] === own[e.id]) || e.lv[e.lv.length - 1];
+    return {...e, on: s.on ?? (x ? has : true), l: lvl, has}; });
+  const HP = dl[1], R = rl[1], P = ql[1], act = eqs.filter(e => e.on), res = [];
+  for (let m = 0; m < 1 << act.length; m++) {
+    const S = act.filter((e, i) => m & (1 << i)); if (S.length > 3) continue;
+    const flat = S.filter(e => !e.pct).reduce((s, e) => s + e.l[1], 0), bp = S.filter(e => e.pct).reduce((s, e) => s + e.l[1], 0);
+    for (let q = 0; q <= 4; q++) {
+      let pct = bp; for (let n = 1; n <= q; n++) pct += P / (2 * n - 1);
+      const rem = HP - HP * pct / 100 - flat, l = rem > 0 ? Math.ceil(rem / R) : 0;
+      if (l > 12) continue; res.push({l, q, S, sp: l + q, left: Math.max(0, rem - l * R)});
+    }
+  }
+  const keep = res.filter(a => !res.some(b => b !== a && b.l <= a.l && b.q <= a.q && b.S.every(e => a.S.includes(e)) && (b.l < a.l || b.q < a.q || b.S.length < a.S.length)));
+  const seen = new Set(), best = keep.sort((a, b) => a.sp - b.sp || a.S.length - b.S.length || a.q - b.q).filter(c => { const k = c.l + "|" + c.q + "|" + c.S.map(e => e.id).join(","); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 8);
+  const solo = res.filter(c => !c.S.length).sort((a, b) => a.sp - b.sp || a.q - b.q)[0];   // la mejor sin equipo, siempre visible
+  return {def, dl, rl, ql, eqs, HP, best: best.filter(c => c.S.length), solo, x: !!x};
+}
+function pgZQHTML(D, x) {
+  const z = pgZQ(D, x); if (!z) return "";
+  const Z = D.zq, sel = (attr, L, cur, lab, fmtL) => `<select ${attr} aria-label="${lab}">${L.map(l => `<option value="${l[0]}"${l[0] === cur[0] ? " selected" : ""}>${fmtL(l)}</option>`).join("")}</select>`;
+  const combo = c => [c.l ? `⚡ ${c.l} rayo${c.l > 1 ? "s" : ""}` : "", c.q ? `🌋 ${c.q} terremoto${c.q > 1 ? "s" : ""}` : "", ...c.S.map(e => `🛡️ ${e.es}`)].filter(Boolean).join(" + ") || "—";
+  return `<section class="pgt"><h3>⚡ Calculadora Zap Quake</h3><p class="small muted" style="margin:0 0 8px">Qué combinación de hechizos y equipo derriba una defensa${z.x ? ", con los niveles de tu exportación" : ". Pega tu exportación arriba para usar tus niveles"}.</p>
+    <div class="pgt-f"><label><span class="small muted">Defensa</span><select data-zq="def" aria-label="Defensa">${Z.defensas.map(d => `<option value="${d.id}"${d.id === z.def.id ? " selected" : ""}>${esc(d.es)}</option>`).join("")}</select></label>
+      <label><span class="small muted">Nivel</span>${sel('data-zq="dl"', z.def.lv, z.dl, "Nivel de la defensa", l => `${l[0]} · ${fmt(l[1], 0)} vida`)}</label>
+      <label><span class="small muted">⚡ Rayo</span>${sel('data-zq="rl"', Z.rayo.lv, z.rl, "Nivel del rayo", l => `Nv ${l[0]} · ${fmt(l[1], 0)}`)}</label>
+      <label><span class="small muted">🌋 Terremoto</span>${sel('data-zq="ql"', Z.terremoto.lv, z.ql, "Nivel del terremoto", l => `Nv ${l[0]} · ${l[1]}%`)}</label></div>
+    <div class="pgt-eq">${z.eqs.map(e => `<label class="pgt-chk${e.on ? " on" : ""}"><input type="checkbox" data-zqon="${e.id}"${e.on ? " checked" : ""}> <span><b>${esc(e.es)}</b><span class="small muted"> ${esc(HERO_ES[e.hero] || "")}${z.x && !e.has ? " · no lo tienes" : ""}</span></span>
+      ${sel(`data-zqeq="${e.id}"`, e.lv, e.l, "Nivel de " + e.es, l => `Nv ${l[0]} · ${e.pct ? l[1] + "%" : fmt(l[1], 0)}`)}</label>`).join("")}</div>
+    <div class="pgt-hp">${esc(z.def.es)} nivel ${z.dl[0]}: <b>${fmt(z.HP, 0)} de vida</b> · un rayo quita ${fmt(z.rl[1], 0)} · un terremoto ${z.ql[1]}% (${fmt(z.HP * z.ql[1] / 100, 0)})</div>
+    ${z.solo ? `<div class="pgt-c solo"><span class="pgt-sp">${z.solo.sp}<small>hechizo${z.solo.sp === 1 ? "" : "s"}</small></span><span><span class="small muted">Solo hechizos:</span><br>${combo(z.solo)}</span></div>` : ""}
+    ${z.best.length ? `<h4 style="margin:10px 0 6px">Con equipo</h4><div class="pgt-res">${z.best.map((c, i) => `<div class="pgt-c${i === 0 ? " top" : ""}"><span class="pgt-sp">${c.sp}<small>hechizo${c.sp === 1 ? "" : "s"}</small></span><span>${combo(c)}</span></div>`).join("")}</div>` : `<p class="small muted">Con estos niveles no hay combinación razonable (más de 12 rayos).</p>`}
+    <p class="small muted" style="margin-top:8px">Cálculo aproximado: cada terremoto quita un % de la vida máxima y los siguientes sobre el mismo edificio hacen 1/3, 1/5, 1/7 de ese daño. El equipo cuenta un solo uso con todo su daño sobre la defensa (la Bola de Fuego y la Bola de Pinchos necesitan que el héroe llegue y apunte bien). Las Botas Sísmicas se suman aparte. Niveles de TH19 aún sin estadísticas en la base de datos.</p></section>`;
+}
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.oret) { PGT.tgt[t.dataset.oret] = +t.value; pgtSave(); setTimeout(() => render({quiet: true})); }
+  else if (t.dataset.zq) { const k = t.dataset.zq; PGT[k] = +t.value; if (k === "def") PGT.dl = 0; pgtSave(); setTimeout(() => render({quiet: true})); }
+  else if (t.dataset.zqon) { const s = PGT.eq[t.dataset.zqon] || (PGT.eq[t.dataset.zqon] = {}); s.on = t.checked; pgtSave(); setTimeout(() => render({quiet: true})); }
+  else if (t.dataset.zqeq) { const s = PGT.eq[t.dataset.zqeq] || (PGT.eq[t.dataset.zqeq] = {}); s.l = +t.value; pgtSave(); setTimeout(() => render({quiet: true})); }
+  else if (t.dataset.orehave != null) { PGT.have[+t.dataset.orehave] = Math.max(0, +t.value || 0); pgtSave(); setTimeout(() => render({quiet: true})); }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-oreall]"); if (!b || !PG.raw) return;
+  let x; try { x = pgParse(PG.raw); } catch (er) { return; }
+  for (const r of pgOre(x, EXTRA.progreso)) PGT.tgt[r.id] = b.dataset.oreall === "max" ? r.mx : r.cur;
+  pgtSave(); render({quiet: true});
 });
 
 /* ---------- Estado del grupo de CWL (clasificacion + rondas de los 8 clanes) ---------- */
