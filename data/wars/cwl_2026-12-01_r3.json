@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 23,
-  "destruction": 59.93,
+  "stars": 26,
+  "destruction": 66.6,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -191,7 +191,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#YQU999U9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 179
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
@@ -205,8 +213,8 @@
  "opponent": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 25,
-  "destruction": 58.33,
+  "stars": 28,
+  "destruction": 65.0,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -353,7 +361,15 @@
     "name": "$Compton$",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#GVYPV8PJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 154
+     }
+    ]
    },
    {
     "tag": "#9QJ0LGP2P",
