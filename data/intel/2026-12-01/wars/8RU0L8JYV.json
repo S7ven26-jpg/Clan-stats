@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 4,
+  "destruction": 12.87,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -94,7 +94,15 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#QU8G9V8V",
+      "stars": 1,
+      "destruction": 93,
+      "duration": 129
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -129,8 +137,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -222,7 +230,15 @@
     "name": "JohnausLissabon",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#P2QJUGJ0C",
@@ -243,7 +259,15 @@
     "name": "Andiiii",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 174
+     }
+    ]
    }
   ]
  }
