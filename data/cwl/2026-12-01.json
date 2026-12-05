@@ -610,7 +610,7 @@
   "3": {
    "round": 3,
    "war_tag": "#8RU0L8JYV",
-   "state": "inWar",
+   "state": "warEnded",
    "start": "2026-12-04T19:47:17Z",
    "end": "2026-12-05T19:47:17Z",
    "team_size": 15,
@@ -810,7 +810,7 @@
      }
     ]
    },
-   "captured": "2026-12-04T20:04:17Z"
+   "captured": "2026-12-05T19:51:05Z"
   },
   "4": {
    "round": 4,

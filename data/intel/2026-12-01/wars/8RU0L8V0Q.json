@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RU0L8V0Q",
  "round": 3,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-04T19:47:21Z",
  "end": "2026-12-05T19:47:21Z",
  "team_size": 15,
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 28,
-  "destruction": 76.47,
+  "stars": 31,
+  "destruction": 86.53,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -46,7 +46,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#8CVQPY0L8",
+      "stars": 1,
+      "destruction": 67,
+      "duration": 93
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
@@ -83,7 +91,15 @@
     "name": "Bagdadi",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#LJ02YLY9",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#Q8L9VPU9L",
@@ -225,8 +241,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 42,
-  "destruction": 93.33,
+  "stars": 44,
+  "destruction": 99.07,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -338,7 +354,15 @@
     "name": "MAESTRO",
     "th": 16,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#8UR8GYVPQ",
+      "stars": 2,
+      "destruction": 86,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G99L2YV0U",

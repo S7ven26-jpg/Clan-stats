@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RU0L8CJ9",
  "round": 3,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-04T19:47:19Z",
  "end": "2026-12-05T19:47:19Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 30,
-  "destruction": 71.13,
+  "stars": 36,
+  "destruction": 89.07,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#Y2J9V2JQR",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
@@ -113,7 +121,15 @@
     "name": "probo123",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#9JVJ0G0JU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#R2GGCQUG",
@@ -165,7 +181,15 @@
     "name": "Bastiaan",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#P82RQJU99",
+      "stars": 1,
+      "destruction": 78,
+      "duration": 124
+     }
+    ]
    },
    {
     "tag": "#2U9VU2L2L",
