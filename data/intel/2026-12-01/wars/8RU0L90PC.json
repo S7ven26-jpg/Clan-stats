@@ -8,15 +8,23 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 23,
-  "destruction": 56.87,
+  "stars": 36,
+  "destruction": 87.47,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
     "name": "ThAnOs",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#Q2LPP9908",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#LC2Q0CG8L",
@@ -53,14 +61,30 @@
     "name": "HERO",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#YGYUJLPGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#2V9GYUJPG",
     "name": "prince..:-)",
     "th": 15,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#Y0U9CJ0UG",
+      "stars": 2,
+      "destruction": 86,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#8R8R8V8PJ",
@@ -172,7 +196,15 @@
     "name": "paul warkar",
     "th": 14,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#QRYJY0YJY",
+      "stars": 2,
+      "destruction": 73,
+      "duration": 74
+     }
+    ]
    },
    {
     "tag": "#8VJ9YL029",
@@ -194,7 +226,15 @@
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#8JGCR880U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
+     }
+    ]
    }
   ]
  },
