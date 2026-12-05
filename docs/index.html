@@ -541,29 +541,91 @@ label.esb{display:inline-flex;align-items:center;box-sizing:border-box}
 .plsec.plfull .pllib{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:1001;max-height:46vh;border-radius:16px 16px 0 0;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 .plsec.plfull .plgrid{max-height:30vh}
 html.plnoscroll,html.plnoscroll body{overflow:hidden;overscroll-behavior:none}
-.pg-hero{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;border:2px solid #d9a93a88;background:linear-gradient(135deg,#3a2610,#1a2554 60%,#101a3c);margin-bottom:12px}.pg-hero img{border-radius:14px;border:2px solid #d9a93a;flex:none}.pg-hero h2{color:#ffcf5a}
-.pg-how{margin:10px 0 14px;padding-left:22px;line-height:1.7}.pg-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.pg-form details{flex-basis:100%}.pg-form textarea{width:100%;box-sizing:border-box;margin:8px 0;font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
-.pg-err{flex-basis:100%;color:#ffb0a4;margin:4px 0}
-.pg-total{display:flex;flex-direction:column;gap:2px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#2b4fa3,#1d3570);border:1px solid #ffcf5a77;margin:0 0 12px}.pg-total b{font-size:30px;color:#ffcf5a;line-height:1.1}
-.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
-.pg-c{display:flex;flex-direction:column;gap:3px;text-align:left;font:inherit;color:var(--text);cursor:pointer;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}.pg-c[aria-expanded="true"]{border-color:#ffcf5a;box-shadow:0 0 0 1px #ffcf5a66}
-.pg-ct{font-size:13px;font-weight:700}.pg-big{font-size:24px;color:#ffcf5a;line-height:1.15}
-.pg-bar{height:8px;border-radius:99px;background:#00000055;overflow:hidden;margin-top:6px}.pg-bar i{display:block;height:100%;background:linear-gradient(90deg,#e0a526,#ffd86b);border-radius:99px}
-.pg-list{display:grid;gap:5px}.pg-li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.pg-li>span:first-child{min-width:0}.pg-t{font-weight:800;color:#ffcf5a;white-space:nowrap;font-size:13px}
-@media (max-width:560px){.pg-grid{grid-template-columns:1fr 1fr;gap:8px}.pg-c{padding:10px}.pg-big{font-size:20px}.pg-li{flex-wrap:wrap}.pg-t{margin-left:auto}}
-.pgt{margin:18px 0 0;padding:14px;border-radius:16px;background:var(--panel2);border:1px solid var(--line)}.pgt h3{margin:0 0 4px}
-.pgt-btns{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
-.pgt-tot{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:linear-gradient(135deg,#2b4fa3,#1d3570);margin:0 0 10px}.pgt-tot b{display:block;font-size:18px;color:#ffcf5a}
-.pgt-haves{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pgt-have{display:flex;flex-direction:column;gap:2px;font-size:12px}.pgt-have input,.pgt select{font:inherit;font-size:16px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 8px;min-width:0;width:100%;box-sizing:border-box}
-.pgt-h{font-weight:800;color:#ffcf5a;margin:10px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.03em}
-.pgt-r{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:0 0 5px}.pgt-r.done{opacity:.6}
-.pgt-sel{display:flex;align-items:center;gap:6px}.pgt-sel select{width:auto}.pgt-o{grid-column:1/-1;font-weight:700;font-size:13px;color:#ffcf5a}
-.pgt-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 10px}.pgt-f label{display:flex;flex-direction:column;gap:3px}
-.pgt-eq{display:grid;gap:6px;margin:0 0 10px}.pgt-chk{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.pgt-chk.on{border-color:#ffcf5a88}.pgt-chk input{width:20px;height:20px}.pgt-chk select{width:auto}
-.pgt-hp{margin:0 0 8px;font-size:14px}.pgt-res{display:grid;gap:6px}
-.pgt-c{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-weight:700}.pgt-c.top{border-color:#ffcf5a;background:#ffcf5a1a}.pgt-c.solo{border-color:#4da3ff99;background:#4da3ff14;margin-bottom:4px}
-.pgt-sp{display:flex;flex-direction:column;align-items:center;min-width:44px;font-size:22px;font-weight:800;color:#ffcf5a;line-height:1}.pgt-sp small{font-size:10px;color:var(--muted);font-weight:600}
-@media (max-width:560px){.pgt{padding:10px}.pgt-chk{grid-template-columns:auto 1fr}.pgt-chk select{grid-column:2}}
+.pgx{--g:#ffcf5a;--br:#d9a93a;display:flex;flex-direction:column;gap:14px}
+.pgx .frame{border:2px solid #d9a93a99;box-shadow:inset 0 0 0 1px #00000066,0 0 0 1px #ffcf5a22,0 10px 26px rgba(0,0,0,.45)}
+.pgx-top{position:relative;display:grid;grid-template-columns:minmax(120px,44%) 1fr;align-items:center;gap:6px;min-height:150px;border-radius:18px;overflow:hidden;background:radial-gradient(120% 120% at 20% 10%,#1d2f6e 0%,#0b1538 55%,#070d24 100%);border:2px solid #d9a93a88}
+.pgx-top.res{min-height:110px}
+.pgx-mas{width:100%;height:100%;max-height:200px;object-fit:cover;object-position:30% 40%;-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(90deg,#000 70%,transparent)}
+.pgx-ttl{padding:14px 14px 14px 0}.pgx-ttl h2{margin:0;font-size:clamp(20px,5.6vw,30px);line-height:1.1;font-style:italic;font-weight:900;color:var(--g);text-shadow:0 2px 0 #3a2400,0 3px 10px rgba(0,0,0,.6)}
+.pgx-ttl p{margin:6px 0 0;color:#eef2ff;font-size:14px}
+.pgx-card{background:linear-gradient(180deg,#17234d,#101a3c);border-radius:18px;padding:16px}
+.pgx-h3{margin:0 0 12px;text-align:center;font-size:20px;color:#eef2ff}.pgx-h3.l{text-align:left;font-size:17px;margin:0 0 10px}
+.pgx-steps{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.pgx-steps li{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;background:#0b1538;border:1px solid rgba(140,170,255,.15);border-radius:14px;padding:10px 12px;font-size:15px}
+.pgx-n{width:34px;height:34px;display:grid;place-items:center;font-weight:900;color:var(--g);background:#2a1d06;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);box-shadow:inset 0 0 0 2px var(--br)}
+.pgx-si{font-size:22px;white-space:nowrap}
+.pgx-cta{display:block;width:100%;min-height:58px;font:inherit;font-size:20px;font-weight:900;color:#2b1a00;cursor:pointer;border:2px solid #a56e0b;border-radius:16px;background:linear-gradient(180deg,#ffe38a,#ffd86b 40%,#e0a526);box-shadow:inset 0 2px 0 #fff6,0 6px 0 #8a5a08,0 10px 20px rgba(0,0,0,.45);transition:transform .08s}
+.pgx-cta:active{transform:translateY(3px);box-shadow:inset 0 2px 0 #fff6,0 3px 0 #8a5a08,0 6px 14px rgba(0,0,0,.45)}
+.pgx-cta.sm{font-size:16px;min-height:48px}
+.pgx-acc{margin-top:12px;background:#0b1538;border:1px solid rgba(140,170,255,.2);border-radius:14px}
+.pgx-acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;min-height:44px;box-sizing:border-box;cursor:pointer;font-weight:700}.pgx-acc summary::-webkit-details-marker{display:none}
+.pgx-accb{padding:0 12px 12px;display:grid;gap:8px}.pgx-accb textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:#eef2ff;background:#101a3c;border:1px solid rgba(140,170,255,.2);border-radius:12px;padding:10px}
+.pgx-chev{width:10px;height:10px;border-right:2.5px solid #9fabd3;border-bottom:2.5px solid #9fabd3;transform:rotate(45deg);flex:none;transition:transform .2s;margin:0 4px 4px}.pgx-acc[open] .pgx-chev,.pgx-chev.up{transform:rotate(225deg);margin:4px 4px 0}.pgx-chev.r{transform:rotate(-45deg)}
+.pgx-priv{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;font-size:26px}.pgx-priv div{display:flex;flex-direction:column;font-size:13px;color:#9fabd3}.pgx-priv b{font-size:16px;color:#30d158}
+.pgx-err{display:flex;gap:12px;align-items:center;margin-top:12px;padding:12px;border-radius:14px;background:#2a0c12;border:2px solid #ff453acc}.pgx-erri{font-size:28px;padding-right:12px;border-right:1px solid #ff453a77}.pgx-err div{display:flex;flex-direction:column;font-size:13px}.pgx-err b{color:#ff8a80;font-size:16px}
+.pgx-player{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;padding:12px 14px}
+.pgx-th{font-size:40px;grid-row:span 2}.pgx-pn{display:flex;flex-direction:column}.pgx-pn b{font-size:20px}.pgx-thb{display:inline-block;padding:1px 10px;border-radius:99px;border:2px solid var(--br);background:#2a1d06;color:var(--g);font-weight:900;font-size:14px}
+.pgx-pm{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#9fabd3}.pgx-pm b{color:#eef2ff}.pgx-pm b.ok{color:#30d158}
+.pgx-warn{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:linear-gradient(90deg,#5a1420,#3a0d18);border:2px solid #ff453a99;font-size:14px;font-weight:600}.pgx-warn>span:first-child{font-size:22px}
+.pgx-main{display:grid;gap:14px}
+.pgx-sum{position:relative;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 12px;padding:14px 16px;border-radius:18px;background:radial-gradient(140% 120% at 0 0,#2b2a5a,#101a3c 60%);border-color:#ffcf5acc!important}
+.pgx-si2{font-size:44px;grid-row:span 2}.pgx-sl{font-weight:800;font-size:15px;line-height:1.2}.pgx-sl span{font-weight:600;color:#9fabd3}
+.pgx-big{grid-column:1/-1;font-size:clamp(40px,12vw,58px);line-height:1;font-weight:900;color:var(--g);text-shadow:0 3px 0 #6b4400,0 6px 18px rgba(0,0,0,.6);text-align:center;margin-top:4px}
+.pgx-real{grid-column:1/-1;justify-self:center;padding:6px 14px;border-radius:99px;background:linear-gradient(180deg,#2b6a3c,#1d4d2b);border:1px solid #30d15888;font-size:14px;text-align:center}
+.pgx-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pgx-cat{position:relative;display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:start;text-align:left;font:inherit;color:#eef2ff;cursor:pointer;padding:10px 26px 10px 10px;border-radius:14px;background:linear-gradient(180deg,#1b2858,#121c42);border:1px solid rgba(140,170,255,.18);box-shadow:0 4px 12px rgba(0,0,0,.35);min-height:44px;transition:border-color .15s,box-shadow .15s}
+.pgx-cat.on{border:2px solid var(--g);box-shadow:0 0 0 1px #ffcf5a55,0 0 18px #ffcf5a40}
+.pgx-ci{font-size:28px;line-height:1;grid-row:span 2}.pgx-cb{display:flex;flex-direction:column;min-width:0}.pgx-cb>b{font-size:14px}
+.pgx-cv{font-size:20px;font-weight:900;color:var(--g);line-height:1.15}.pgx-cs{font-size:12px;color:#9fabd3}
+.pgx-brow{display:flex;align-items:center;gap:6px;margin-top:6px}.pgx-brow .pgx-bar{flex:1;margin:0}.pgx-cp{font-weight:900;font-size:13px;color:#30d158;min-width:34px;text-align:right}.pgx-cat .pgx-chev{position:absolute;right:10px;top:50%;margin-top:-5px}
+.pgx-bar{height:8px;border-radius:99px;background:#00000066;overflow:hidden;margin-top:6px;box-shadow:inset 0 1px 2px #000}.pgx-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#e0a526,#ffd86b);transition:width .6s ease}.pgx-bar.full i{background:linear-gradient(90deg,#1fa84a,#30d158)}
+.pgx-det{border-radius:18px;background:linear-gradient(180deg,#17234d,#101a3c);padding:12px;animation:pgxIn .25s ease}
+@keyframes pgxIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.pgx-dh{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"i t x" "i p x";gap:0 10px;align-items:center;margin-bottom:8px}.pgx-dh>.pgx-ci{grid-area:i}.pgx-dh>div{grid-area:t}.pgx-dh>.pgx-dp{grid-area:p}.pgx-dh>.pgx-x{grid-area:x}.pgx-dh h3{margin:0;font-size:18px}.pgx-dp{color:#30d158;font-weight:800;font-size:14px}
+.pgx-x{font:inherit;font-size:18px;color:#9fabd3;background:none;border:0;cursor:pointer;min-width:44px;min-height:44px}
+.pgx-rows{display:grid;gap:5px}.pgx-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:8px 10px;border-radius:10px;background:#0b1538;border:1px solid rgba(140,170,255,.12)}
+.pgx-rn{display:flex;align-items:center;gap:6px;flex:1 1 140px;min-width:0}.pgx-rl{font-size:13px;color:#9fabd3}.pgx-rl b{color:#30d158}.pgx-rt{margin-left:auto;font-weight:800;color:var(--g);font-size:13px;white-space:nowrap}
+.pgx-chip{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:800}.pgx-chip.blue{background:#2b4fa3;color:#dfe8ff}.pgx-chip.green{background:#1f6b3c;color:#c9ffd9;border:1px solid #30d15888}
+.pgx-more{display:block;margin:10px auto 0;font:inherit;font-weight:800;color:#fff;cursor:pointer;min-height:44px;padding:8px 18px;border-radius:12px;border:1px solid #64a8ff88;background:linear-gradient(180deg,#2f63c9,#1d3d86)}
+.pgx-ok{margin:6px 0;text-align:center;color:#30d158;font-weight:700}
+.pgx-tools{display:grid;gap:14px}
+.pgx-tool{border-radius:18px;background:linear-gradient(180deg,#17234d,#101a3c);overflow:hidden}
+.pgx-th2{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;font:inherit;color:#eef2ff;background:linear-gradient(180deg,#203069,#16224c);border:0;border-bottom:1px solid #d9a93a55;padding:12px 14px;cursor:pointer;min-height:56px}
+.pgx-tool.closed .pgx-th2{border-bottom:0}.pgx-ti{font-size:30px}.pgx-th2 b{display:block;font-size:19px}.pgx-th2 span span{font-size:12px;color:#9fabd3}
+.pgx-tb{padding:12px 14px 14px}
+.pgx-obtn{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.pgx-totals{display:grid;gap:8px;padding:12px;border-radius:14px;background:#0b1538;border:1px solid rgba(140,170,255,.15);margin-bottom:12px}
+.pgx-tr{display:grid;gap:4px}.pgx-tl{font-size:13px;font-weight:800;color:var(--g)}.pgx-tv{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.pgx-tv b{font-size:17px}
+.pgx-haves{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.pgx-have{display:flex;flex-direction:column;gap:2px;font-size:11px;color:#9fabd3}
+.pgx input[type=number],.pgx select{font:inherit;font-size:16px;color:#eef2ff;background:#101a3c;border:1px solid rgba(140,170,255,.25);border-radius:12px;padding:8px 10px;min-height:44px;min-width:0;width:100%;box-sizing:border-box}
+.pgx-falta{padding:10px 12px;border-radius:12px;background:linear-gradient(90deg,#5a1420,#3a0d18);border:1px solid #ff453a99}.pgx-falta .pgx-tl{color:#ff8a80}.pgx-falta.ok{background:#14361f;border-color:#30d15888}.pgx-falta.ok .pgx-tl{color:#30d158}
+.pgx-hero{margin:12px 0 5px;font-size:13px;font-weight:900;color:var(--g);text-transform:uppercase;letter-spacing:.04em}
+.pgx-orow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:8px 10px;margin-bottom:5px;border-radius:12px;background:#0b1538;border:1px solid rgba(140,170,255,.12)}.pgx-orow.done{opacity:.55}
+.pgx-on{display:flex;flex-direction:column;min-width:0}.pgx-osel{display:flex;align-items:center;gap:6px}.pgx-osel select{width:auto}
+.pgx-oo{grid-column:1/-1;display:flex;gap:12px;font-weight:800;font-size:13px;color:var(--g)}
+.pgx-zf{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.pgx-zf label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:800;color:var(--g)}.pgx-zf .w2{grid-column:1/-1}
+.pgx-zeh{font-weight:800;color:var(--g);font-size:13px;margin:4px 0 6px}
+.pgx-zeq{display:grid;gap:6px;margin-bottom:10px}.pgx-chk{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;padding:8px 10px;border-radius:12px;background:#0b1538;border:1px solid rgba(140,170,255,.12)}.pgx-chk.on{border-color:#ffcf5a88}
+.pgx-chk input{width:22px;height:22px;accent-color:#2f7cf6}.pgx-chk>span{display:flex;flex-direction:column}.pgx-chk select{grid-column:2}
+.pgx-info{padding:8px 12px;border-radius:12px;background:#132a5e;border:1px solid #64a8ff55;font-size:13px;margin-bottom:10px}
+.pgx-zbig{display:grid;gap:8px}.pgx-zc{display:flex;gap:12px;align-items:center;padding:12px;border-radius:16px}
+.pgx-zc.blue{background:linear-gradient(135deg,#1f4aa8,#13306e);border:2px solid #64a8ffaa}.pgx-zc.gold{background:linear-gradient(135deg,#5a3d0c,#2e2008);border:2px solid #ffcf5acc;box-shadow:0 0 16px #ffcf5a33}
+.pgx-zi{font-size:36px}.pgx-zc div{display:flex;flex-direction:column}.pgx-zt{font-size:16px;color:var(--g)}.pgx-zc.blue .pgx-zt{color:#9cc8ff}.pgx-zn{font-size:22px;font-weight:900}.pgx-zcb{font-weight:700;font-size:14px}
+.pgx-other{margin-top:10px;padding:10px;border-radius:14px;background:#0b1538;border:1px solid rgba(140,170,255,.12);display:grid;gap:6px}
+.pgx-oc{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:600}.pgx-ocn{min-width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:#2b4fa3;font-weight:900}
+.pgx-note{font-size:12px;color:#9fabd3;margin:10px 0 0}
+.pgx-foot{display:grid;gap:10px;justify-items:stretch}.pgx-foot .btn{min-height:44px}.pgx-foot .btn.danger{border-color:#ff453a;color:#ff8a80}
+.pgx-cred{margin:4px 0 0;padding:10px 0;border-top:1px solid #d9a93a44;font-size:12px;font-style:italic;color:#9fabd3;text-align:center}
+@media (min-width:900px){
+  .pgx-top{grid-template-columns:320px 1fr;min-height:180px}.pgx-ttl h2{font-size:34px}
+  .pgx-main{grid-template-columns:330px 1fr;align-items:stretch}.pgx-sum{align-content:center}
+  .pgx-cats{background:linear-gradient(180deg,#17234d,#101a3c);border:1px solid rgba(140,170,255,.18);border-radius:18px;padding:12px}
+  .pgx-grid{grid-template-columns:repeat(3,1fr)}.pgx-tools{grid-template-columns:1fr 1fr;align-items:start}
+  .pgx-zbig{grid-template-columns:1fr 1fr}
+  .pgx-foot{grid-template-columns:auto auto 1fr;align-items:start}.pgx-foot .pgx-acc,.pgx-foot .pgx-cred{grid-column:1/-1}.pgx-foot .pgx-acc{margin-top:0}
+}
+@media (max-width:380px){.pgx-grid{gap:6px}.pgx-cat{padding:8px 22px 8px 8px}.pgx-ci{font-size:22px}.pgx-cv{font-size:17px}.pgx-haves{grid-template-columns:1fr 1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.pgx-bar i,.pgx-chev,.pgx-cat{transition:none}.pgx-det{animation:none}.pgx-cta:active{transform:none}}
 .cg{background:linear-gradient(180deg,var(--panel2),var(--panel));border:2px solid #d9a93a88;border-radius:18px;padding:14px;margin:0 0 18px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
 .cg-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .cg-live{font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line)}.cg-live.on{border-color:#ff8a3d;color:#ffcf9a;background:#ff8a3d22}
@@ -869,7 +931,7 @@ function viewGuerras() {
 
 /* ---------- Progreso: tiempo que le falta a una aldea para maximizar su TH (exportacion del juego) ---------- */
 const PG_KEY = "arepa-progreso-export";
-const PG = {raw: null, err: "", open: {}};
+const PG = {raw: null, err: "", cat: null, all: false, confirm: false, sec: {}};
 try { PG.raw = localStorage.getItem(PG_KEY) || null; } catch (e) { /* sin almacenamiento */ }
 const pgDays = s => s / 86400;
 function pgDur(s) {
@@ -942,60 +1004,93 @@ function pgCalc(x, D) {
   }
   return {th, thc, tag: x.tag, ts: x.timestamp, cats, builders};
 }
+function pgHead(results) {
+  return `<section class="pgx-top${results ? " res" : ""}"><img class="pgx-mas" src="img/progreso-arepa.webp" alt="" width="446" height="268">
+    <div class="pgx-ttl">${results ? `<h2>⏳ Progreso</h2><p>Resultados y avance de tu aldea</p>` : `<h2>¿Cuánto te falta para maximizar?</h2><p>Conoce el progreso de tu aldea y descubre qué mejorar primero.</p>`}</div></section>`;
+}
+function pgFormHTML(err, open) {
+  return `<details class="pgx-acc"${open ? " open" : ""}><summary><span>✏️ ¿No funciona el botón? Pégalo a mano</span><i class="pgx-chev" aria-hidden="true"></i></summary>
+      <div class="pgx-accb"><textarea id="pgText" rows="4" placeholder='Pega aquí el texto copiado (empieza con {"tag":…)' aria-label="Exportación de la aldea"></textarea><button class="btn gold" data-pg="calc">Calcular</button></div></details>
+    ${err ? `<div class="pgx-err" role="alert"><span class="pgx-erri">⚠️</span><div><b>El contenido no es válido.</b><span>${esc(err)}</span></div></div>` : ""}`;
+}
+const PG_ICON = {b: "🏗️", h: "👑", l: "🧪", p: "🐾", w: "🧱", e: "⚔️"};
+const PG_NAME = {b: "Edificios y trampas", h: "Héroes", l: "Laboratorio", p: "Mascotas", w: "Muros", e: "Equipo de héroes"};
 function viewProgreso() {
   const D = EXTRA.progreso;
   if (D === undefined) { loadExtra("progreso"); return '<div class="empty">Cargando…</div>'; }
   if (!D || D.error) return errBox("progreso");
-  let R = null, err = PG.err;
-  if (PG.raw && !err) { try { R = pgCalc(pgParse(PG.raw), D); } catch (e) { err = e.message; } }
-  const how = `<ol class="pg-how"><li>En el juego abre <b>Ajustes → Más ajustes</b>.</li><li>Toca <b>Exportación de datos → Copiar</b>.</li><li>Vuelve aquí y toca <b>📋 Pegar y calcular</b>.</li></ol>`;
-  const form = `<div class="pg-form"><button class="btn gold" data-pg="paste">📋 Pegar y calcular</button>
-    <details${R ? "" : " open"}><summary class="small muted">¿No funciona el botón? Pégalo a mano</summary><textarea id="pgText" rows="4" placeholder='Pega aquí el texto copiado (empieza con {"tag":…)' aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>
-    ${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>`;
-  if (!R) return `<section class="pg"><div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">¿Cuánto te falta para maximizar?</h2><p class="small muted" style="margin:2px 0 0">Calcula el tiempo que te queda en edificios, laboratorio, héroes y mascotas con los datos de tu aldea.</p></div></div>${how}${form}
-    <p class="small muted">Todo se calcula en tu teléfono: la exportación no se envía a ningún servidor. Solo contiene los niveles de tu aldea.</p></section>${pgOreHTML(null, D)}${pgZQHTML(D, null)}`;
+  let R = null, err = PG.err, x = null;
+  if (PG.raw && !err) { try { x = pgParse(PG.raw); R = pgCalc(x, D); } catch (e) { err = e.message; } }
+  if (!R) return `<div class="pgx">${pgHead(false)}
+    <section class="pgx-card frame"><h3 class="pgx-h3">Calcula el progreso de tu aldea</h3>
+      <ol class="pgx-steps">
+        <li><span class="pgx-n">1</span><span>Abre tu aldea en el juego.</span><span class="pgx-si" aria-hidden="true">🏰</span></li>
+        <li><span class="pgx-n">2</span><span>Ve a <b>Ajustes › Más ajustes › Exportación de datos</b>.</span><span class="pgx-si" aria-hidden="true">⚙️ › 📤</span></li>
+        <li><span class="pgx-n">3</span><span>Toca <b>«Copiar»</b> y vuelve aquí.</span><span class="pgx-si" aria-hidden="true">📋✅</span></li>
+      </ol>
+      <button class="pgx-cta" data-pg="paste">📋 Pegar y calcular</button>
+      ${pgFormHTML(err, !!err)}
+      <div class="pgx-priv"><span aria-hidden="true">🛡️</span><div><b>Todo se calcula en tu teléfono</b><span>Tu información no se envía a ningún servidor.</span></div></div>
+    </section>${pgOreHTML(null, D)}${pgZQHTML(D, null)}${pgFoot(false)}</div>`;
   const C = R.cats, mem = (EXTRA.clan && EXTRA.clan.members || []).find(m => m.tag === R.tag);
   if (EXTRA.clan === undefined) loadExtra("clan");
   const pct = c => c.tot ? Math.max(0, Math.min(100, 100 - c.rem / c.tot * 100)) : 100;
-  const bar = p => `<div class="pg-bar" role="img" aria-label="${fmt(p, 0)}% completado"><i style="width:${p.toFixed(1)}%"></i></div>`;
+  const bar = (p, cls = "") => `<div class="pgx-bar ${cls}${p >= 99.95 ? " full" : ""}" role="img" aria-label="${fmt(p, 0)}% completado"><i style="width:${p.toFixed(1)}%"></i></div>`;
   const realB = C.b.rem + C.h.rem;
-  const card = (k, big, sub, p) => `<button class="pg-c" data-pgopen="${k}" aria-expanded="${!!PG.open[k]}"><span class="pg-ct">${C[k].t}</span><b class="pg-big">${big}</b><span class="small muted">${sub}</span>${p == null ? "" : bar(p) + `<span class="small">${fmt(p, 0)}% completado</span>`}</button>`;
-  const list = k => { const L = C[k].list; if (!PG.open[k] || !L.length) return "";
-    return `<div class="pg-list">${L.slice(0, 40).map(i => `<div class="pg-li"><span><b>${esc(i.n)}</b>${i.cnt > 1 ? ` <span class="muted">×${i.cnt}</span>` : ""}<span class="small muted"> nivel ${i.cur} → ${i.max}${i.up ? " · mejorando ahora" : ""}</span></span><span class="pg-t">${i.ore ? `${pgNum(i.ore[0])} ✨ ${i.ore[1] ? `· ${pgNum(i.ore[1])} 💜` : ""} ${i.ore[2] ? `· ${pgNum(i.ore[2])} ⭐` : ""}` : i.gold ? `${pgNum(i.left)} oro/elixir` : pgDur(i.left)}</span></div>`).join("")}${L.length > 40 ? `<p class="small muted">y ${L.length - 40} más…</p>` : ""}</div>`; };
-  const when = R.ts ? new Date(R.ts * 1000).toLocaleString("es", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"}) : "";
-  return `<section class="pg">
-    <div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">${esc(mem ? mem.name : "Tu aldea")} · TH${R.th}</h2><p class="small muted" style="margin:2px 0 0">${esc(R.tag || "")}${when ? ` · datos del ${esc(when)}` : ""} · ${R.builders} constructores</p></div></div>
-    ${R.th >= 17 && (D.sin_datos || []).length ? `<div class="banner">Aún no se cuentan los edificios nuevos que no tienen identificador en la base de datos: Torre de Púas, Torre de Petardos, Cuartel de Escuadrón y Hechizo Heroico.${R.th === 19 && D.th19_estimado ? " El costo de los muros nivel 20 es estimado." : ""}</div>` : ""}
-    ${R.th > D.max_th ? `<div class="banner">Los tiempos de TH${R.th} todavía no están en la base de datos. Se calcula hasta el máximo de TH${D.max_th}, así que lo que te falta es <b>más</b> de lo que ves.</div>` : ""}
-    <div class="pg-total"><span class="small">Trabajo de constructores (edificios + héroes)</span><b>${fmt(pgDays(realB), 0)} días</b><span class="small">≈ <b>${fmt(pgDays(realB) / R.builders, 0)} días reales</b> con tus ${R.builders} constructores trabajando sin parar</span></div>
-    <div class="pg-grid">
-      ${card("b", `${fmt(pgDays(C.b.rem), 0)} días`, `de construcción · ${C.b.list.length} pendientes`, pct(C.b))}
-      ${card("h", `${fmt(pgDays(C.h.rem), 0)} días`, "también usan constructores", pct(C.h))}
-      ${card("l", `${fmt(pgDays(C.l.rem), 0)} días`, `de investigación · ${C.l.list.length} pendientes`, pct(C.l))}
-      ${card("p", `${fmt(pgDays(C.p.rem), 0)} días`, `en la Casa de Mascotas · ${C.p.list.length} pendientes`, pct(C.p))}
-      ${card("w", pgNum(C.w.rem), "de oro o elixir para los muros", pct(C.w))}
-      ${card("e", `${C.e.left} de ${C.e.tot}`, `equipos sin maximizar · ${pgNum(C.e.ore[0])} ✨ ${pgNum(C.e.ore[1])} 💜 ${pgNum(C.e.ore[2])} ⭐`, C.e.tot ? (C.e.tot - C.e.left) / C.e.tot * 100 : null)}
+  const val = {b: `${fmt(pgDays(C.b.rem), 0)} días`, h: `${fmt(pgDays(C.h.rem), 0)} días`, l: `${fmt(pgDays(C.l.rem), 0)} días`, p: `${fmt(pgDays(C.p.rem), 0)} días`, w: pgNum(C.w.rem), e: `${C.e.left} de ${C.e.tot}`};
+  const sub = {b: `${C.b.list.length} pendientes`, h: "usan constructores", l: `${C.l.list.length} pendientes`, p: `${C.p.list.length} pendientes`, w: "oro o elixir", e: "sin maximizar"};
+  const pc = {b: pct(C.b), h: pct(C.h), l: pct(C.l), p: pct(C.p), w: pct(C.w), e: C.e.tot ? (C.e.tot - C.e.left) / C.e.tot * 100 : 100};
+  const open = PG.cat;
+  const card = k => `<button class="pgx-cat${open === k ? " on" : ""}" data-pgopen="${k}" aria-expanded="${open === k}" aria-controls="pgx-det"><span class="pgx-ci" aria-hidden="true">${PG_ICON[k]}</span>
+    <span class="pgx-cb"><b>${PG_NAME[k]}</b><span class="pgx-cv">${val[k]}</span><span class="pgx-cs">${sub[k]}</span><span class="pgx-brow">${bar(pc[k])}<span class="pgx-cp">${fmt(pc[k], 0)}%</span></span></span><i class="pgx-chev r" aria-hidden="true"></i></button>`;
+  const when = R.ts ? new Date(R.ts * 1000).toLocaleDateString("es", {day: "2-digit", month: "short", year: "numeric"}) : "";
+  const det = () => { if (!open || !C[open]) return ""; const L = C[open].list, all = PG.all;
+    const rows = (all ? L : L.slice(0, 12)).map(i => `<div class="pgx-row"><span class="pgx-rn"><b>${esc(i.n)}</b>${i.cnt > 1 ? `<span class="pgx-chip blue">×${i.cnt}</span>` : ""}</span>
+      <span class="pgx-rl">nivel ${i.cur} → <b>${i.max}</b></span>${i.up ? '<span class="pgx-chip green">🔨 Mejorando ahora</span>' : ""}
+      <span class="pgx-rt">${i.ore ? `${i.ore[0] ? `${pgNum(i.ore[0])} ✨` : ""} ${i.ore[1] ? `${pgNum(i.ore[1])} 💜` : ""} ${i.ore[2] ? `${pgNum(i.ore[2])} ⭐` : ""}` : i.gold ? `${pgNum(i.left)} 🪙` : `⏱ ${pgDur(i.left)}`}</span></div>`).join("");
+    return `<section class="pgx-det frame" id="pgx-det"><div class="pgx-dh"><span class="pgx-ci" aria-hidden="true">${PG_ICON[open]}</span><div><h3>${PG_NAME[open]}</h3><span class="pgx-cs">Detalles y tiempos de mejora</span></div>
+      <span class="pgx-dp">${fmt(pc[open], 0)}% completado</span><button class="pgx-x" data-pgopen="${open}" aria-label="Cerrar detalle">⌃</button></div>
+      ${L.length ? `<div class="pgx-rows">${rows}</div>${L.length > 12 ? `<button class="pgx-more" data-pg="all">${all ? "Ver menos" : `☰ Ver todo (${L.length})`}</button>` : ""}` : '<p class="pgx-ok">✅ ¡Todo al máximo en esta categoría!</p>'}</section>`; };
+  return `<div class="pgx">${pgHead(true)}
+    <section class="pgx-card pgx-player"><span class="pgx-th" aria-hidden="true">🏰</span><div class="pgx-pn"><b>${esc(mem ? mem.name : "Tu aldea")}</b><span><span class="pgx-thb">TH${R.th}</span> <span class="muted">${esc(R.tag || "")}</span></span></div>
+      <div class="pgx-pm"><span>📅 Exportado: <b>${esc(when)}</b></span><span>🔨 Constructores: <b class="ok">${R.builders}</b></span></div></section>
+    ${R.th >= 17 && (D.sin_datos || []).length ? `<div class="pgx-warn" role="note"><span aria-hidden="true">⚠️</span><span>Aún no se cuentan: Torre de Púas, Torre de Petardos, Cuartel de Escuadrón y Hechizo Heroico.${R.th === 19 && D.th19_estimado ? " El costo de los muros nivel 20 es estimado." : ""}</span></div>` : ""}
+    ${R.th > D.max_th ? `<div class="pgx-warn" role="note"><span aria-hidden="true">⚠️</span><span>Los tiempos de TH${R.th} aún no están en la base de datos: lo que te falta es más de lo que ves.</span></div>` : ""}
+    <div class="pgx-main">
+      <section class="pgx-sum frame"><span class="pgx-si2" aria-hidden="true">🔨</span><div class="pgx-sl">Trabajo de constructores<br><span>(edificios + héroes)</span></div>
+        <b class="pgx-big">${fmt(pgDays(realB), 0)} días</b><span class="pgx-real">≈ <b>${fmt(pgDays(realB) / R.builders, 0)} días reales</b> con tus ${R.builders} constructores</span></section>
+      <section class="pgx-cats"><h3 class="pgx-h3 l">📊 Avance por categoría</h3><div class="pgx-grid">${["b", "h", "l", "p", "w", "e"].map(card).join("")}</div></section>
     </div>
-    ${["b", "h", "l", "p", "w", "e"].map(k => PG.open[k] ? `<h3 style="margin:14px 0 6px">${C[k].t}</h3>${list(k)}` : "").join("")}
-    ${(() => { let x = null; try { x = pgParse(PG.raw); } catch (e) { /* nada */ } return pgOreHTML(x, D) + pgZQHTML(D, x); })()}
-    <p class="small muted" style="margin-top:12px">Toca una tarjeta para ver qué te falta. Tiempos sin Pase de Oro, pociones ni descuentos de eventos; el reparto entre constructores es aproximado. Equipo: ✨ mineral brillante, 💜 reluciente, ⭐ estelar.</p>
-    <div class="pg-form"><button class="btn gold" data-pg="paste">🔄 Actualizar con otra exportación</button><button class="btn" data-pg="clear">🗑️ Borrar mis datos</button>
-    <details><summary class="small muted">Pegar a mano</summary><textarea id="pgText" rows="3" aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>
-    <p class="small muted">Tiempos: guía de BDLegends (actualizada el 3/12/26) y chiefpansancolt/clash-of-clans-data (licencia MIT). Este material no es oficial y no está respaldado por Supercell.</p></section>`;
+    ${det()}
+    <div class="pgx-tools">${pgOreHTML(x, D)}${pgZQHTML(D, x)}</div>
+    ${pgFoot(true, err)}</div>`;
+}
+function pgFoot(has, err) {
+  return `<section class="pgx-foot">${has ? `<button class="pgx-cta sm" data-pg="paste">🔄 Actualizar con otra exportación</button>
+      <button class="btn${PG.confirm ? " danger" : ""}" data-pg="clear">${PG.confirm ? "⚠️ ¿Seguro? Toca otra vez para borrar" : "🗑️ Borrar mis datos"}</button>${pgFormHTML(err, false)}` : ""}
+    <p class="pgx-cred">ℹ️ Tiempos: guía de BDLegends y chiefpansancolt/clash-of-clans-data. Material no oficial, no respaldado por Supercell.</p></section>`;
 }
 function pgUse(text) {
-  try { pgParse(text); PG.raw = text.trim(); PG.err = ""; try { localStorage.setItem(PG_KEY, PG.raw); } catch (e) { /* sin espacio */ } }
+  try { pgParse(text); PG.raw = text.trim(); PG.err = ""; PG.cat = null; try { localStorage.setItem(PG_KEY, PG.raw); } catch (e) { /* sin espacio */ } }
   catch (e) { PG.err = e.message; }
   render({quiet: true});
 }
 document.addEventListener("click", async e => {
-  const o = e.target.closest("[data-pgopen]"); if (o) { PG.open[o.dataset.pgopen] = !PG.open[o.dataset.pgopen]; render({quiet: true}); return; }
+  const o = e.target.closest("[data-pgopen]");
+  if (o) { const k = o.dataset.pgopen; PG.cat = PG.cat === k ? null : k; PG.all = false; render({quiet: true}); if (PG.cat) requestAnimationFrame(() => { const d = document.getElementById("pgx-det"); if (d && d.getBoundingClientRect().top > innerHeight * .7) d.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest"}); }); return; }
+  const sec = e.target.closest("[data-pgsec]"); if (sec) { PG.sec[sec.dataset.pgsec] = !PG.sec[sec.dataset.pgsec]; render({quiet: true}); return; }
   const b = e.target.closest("[data-pg]"); if (!b) return; const a = b.dataset.pg;
+  if (a !== "clear") PG.confirm = false;
   if (a === "paste") {
     try { if (!navigator.clipboard || !navigator.clipboard.readText) throw new Error("x"); const t = await navigator.clipboard.readText(); if (!t) throw new Error("x"); pgUse(t); }
-    catch (er) { PG.err = "Tu navegador no dejó leer el portapapeles. Abre «Pégalo a mano», mantén pulsado el cuadro y elige Pegar."; render({quiet: true}); const d = document.querySelector(".pg details"); if (d) d.open = true; }
+    catch (er) { PG.err = "Tu navegador no dejó leer el portapapeles. Abre «Pégalo a mano», mantén pulsado el cuadro y elige Pegar."; render({quiet: true}); const d = document.querySelector(".pgx-acc"); if (d) d.open = true; }
   } else if (a === "calc") { const t = document.getElementById("pgText"); pgUse(t ? t.value : ""); }
-  else if (a === "clear") { PG.raw = null; PG.err = ""; PG.open = {}; try { localStorage.removeItem(PG_KEY); } catch (er) { /* nada */ } render({quiet: true}); }
+  else if (a === "all") { PG.all = !PG.all; render({quiet: true}); }
+  else if (a === "clear") {
+    if (!PG.confirm) { PG.confirm = true; render({quiet: true}); return; }
+    PG.raw = null; PG.err = ""; PG.cat = null; PG.confirm = false; try { localStorage.removeItem(PG_KEY); localStorage.removeItem(PGT_KEY); } catch (er) { /* nada */ }
+    Object.assign(PGT, {tgt: {}, have: [0, 0, 0], def: null, dl: 0, rl: 0, ql: 0, eq: {}}); render({quiet: true});
+  }
 });
 
 /* ---------- Minerales y Zap Quake (dentro de Progreso) ---------- */
@@ -1013,23 +1108,6 @@ function pgOre(x, D) {
   return rows;
 }
 const HERO_ES = {"barbarian-king": "Rey Bárbaro", "archer-queen": "Reina Arquera", "minion-prince": "Príncipe Esbirro", "grand-warden": "Gran Centinela", "royal-champion": "Campeona Real", "dragon-duke": "Duque Dragón"};
-function pgOreHTML(x, D) {
-  if (!x) return `<section class="pgt"><h3>💎 Calculadora de minerales</h3><p class="small muted">Pega tu exportación arriba para ver tu equipo y el mineral que te falta.</p></section>`;
-  const rows = pgOre(x, D); if (!rows.length) return "";
-  const tot = rows.reduce((s, r) => s.map((v, i) => v + r.o[i]), [0, 0, 0]), falta = tot.map((v, i) => Math.max(0, v - (+PGT.have[i] || 0)));
-  let hero = "";
-  const body = rows.map(r => { const h = r.hero !== hero ? (hero = r.hero, `<div class="pgt-h">${esc(HERO_ES[r.hero] || r.hero)}</div>`) : "";
-    const opts = []; for (let l = r.cur; l <= r.mx; l++) opts.push(`<option value="${l}"${l === r.t ? " selected" : ""}>${l}${l === r.mx ? " (máx)" : ""}</option>`);
-    return `${h}<div class="pgt-r${r.cur >= r.mx ? " done" : ""}"><span class="pgt-n"><b>${esc(r.n)}</b><span class="small muted"> nivel ${r.cur}${r.cur >= r.mx ? " · máximo" : ""}</span></span>
-      ${r.cur >= r.mx ? "<span class='small muted'>✔️</span>" : `<label class="pgt-sel"><span class="small muted">hasta</span><select data-oret="${r.id}" aria-label="Nivel objetivo de ${esc(r.n)}">${opts.join("")}</select></label><span class="pgt-o">${r.o[0] ? `${pgNum(r.o[0])} ✨` : ""} ${r.o[1] ? `${pgNum(r.o[1])} 💜` : ""} ${r.o[2] ? `${pgNum(r.o[2])} ⭐` : ""}${r.o[0] + r.o[1] + r.o[2] ? "" : "—"}</span>`}</div>`; }).join("");
-  const inp = (i, ic, n) => `<label class="pgt-have"><span>${ic} ${n}</span><input type="number" inputmode="numeric" min="0" data-orehave="${i}" value="${+PGT.have[i] || ""}" placeholder="0"></label>`;
-  return `<section class="pgt"><h3>💎 Calculadora de minerales</h3><p class="small muted" style="margin:0 0 8px">Elige hasta qué nivel quieres subir cada equipo. Por defecto, el máximo de tu Herrería.</p>
-    <div class="pgt-btns"><button class="btn" data-oreall="max">Todo al máximo</button><button class="btn" data-oreall="none">Ninguno</button></div>
-    <div class="pgt-tot"><div><span class="small">Necesitas</span><b>${pgNum(tot[0])} ✨ · ${pgNum(tot[1])} 💜 · ${pgNum(tot[2])} ⭐</b></div>
-      <div class="pgt-haves">${inp(0, "✨", "Brillante")}${inp(1, "💜", "Reluciente")}${inp(2, "⭐", "Estelar")}</div>
-      ${(PGT.have || []).some(v => +v) ? `<div><span class="small">Te falta</span><b>${pgNum(falta[0])} ✨ · ${pgNum(falta[1])} 💜 · ${pgNum(falta[2])} ⭐</b></div>` : `<span class="small muted">Escribe el mineral que tienes para ver cuánto te falta.</span>`}</div>
-    <div class="pgt-list">${body}</div></section>`;
-}
 function pgZQ(D, x) {
   const Z = D.zq; if (!Z) return null;
   const own = {}; if (x) for (const k of ["spells", "equipment"]) for (const e of x[k] || []) own[e.data] = e.lvl;
@@ -1054,21 +1132,50 @@ function pgZQ(D, x) {
   const solo = res.filter(c => !c.S.length).sort((a, b) => a.sp - b.sp || a.q - b.q)[0];   // la mejor sin equipo, siempre visible
   return {def, dl, rl, ql, eqs, HP, best: best.filter(c => c.S.length), solo, x: !!x};
 }
+function pgSec(key, icon, title, sub, body) {
+  const open = PG.sec[key] !== false;
+  return `<section class="pgx-tool frame${open ? "" : " closed"}"><button class="pgx-th2" data-pgsec="${key}" aria-expanded="${open}"><span class="pgx-ti" aria-hidden="true">${icon}</span><span><b>${title}</b><span>${sub}</span></span><i class="pgx-chev${open ? " up" : ""}" aria-hidden="true"></i></button>${open ? `<div class="pgx-tb">${body}</div>` : ""}</section>`;
+}
+function pgOreHTML(x, D) {
+  if (PG.sec.ore === undefined) PG.sec.ore = true;
+  if (!x) return pgSec("ore", "💎", "Calculadora de minerales", "Mineral necesario para mejorar el equipo de tus héroes.", `<p class="pgx-cs">Pega tu exportación arriba para ver tu equipo y el mineral que te falta.</p>`);
+  const rows = pgOre(x, D); if (!rows.length) return "";
+  const tot = rows.reduce((s, r) => s.map((v, i) => v + r.o[i]), [0, 0, 0]), have = (PGT.have || []).map(v => +v || 0), falta = tot.map((v, i) => Math.max(0, v - (have[i] || 0)));
+  let hero = "";
+  const body = rows.map(r => { const h = r.hero !== hero ? (hero = r.hero, `<div class="pgx-hero">👑 ${esc(HERO_ES[r.hero] || r.hero)}</div>`) : "";
+    const opts = []; for (let l = r.cur; l <= r.mx; l++) opts.push(`<option value="${l}"${l === r.t ? " selected" : ""}>${l}${l === r.mx ? " (máx)" : ""}</option>`);
+    return `${h}<div class="pgx-orow${r.cur >= r.mx ? " done" : ""}"><span class="pgx-on"><b>${esc(r.n)}</b><span class="pgx-cs">nivel ${r.cur}${r.cur >= r.mx ? " · máximo ✔️" : ""}</span></span>
+      ${r.cur >= r.mx ? "" : `<label class="pgx-osel"><span class="pgx-cs">hasta</span><select data-oret="${r.id}" aria-label="Nivel objetivo de ${esc(r.n)}">${opts.join("")}</select></label>
+      <span class="pgx-oo">${r.o[0] ? `<span>✨ ${pgNum(r.o[0])}</span>` : ""}${r.o[1] ? `<span>💜 ${pgNum(r.o[1])}</span>` : ""}${r.o[2] ? `<span>⭐ ${pgNum(r.o[2])}</span>` : ""}${r.o[0] + r.o[1] + r.o[2] ? "" : "<span>—</span>"}</span>`}</div>`; }).join("");
+  const trio = (v) => `<span>✨ <b>${pgNum(v[0])}</b></span><span>💜 <b>${pgNum(v[1])}</b></span><span>⭐ <b>${pgNum(v[2])}</b></span>`;
+  const inp = (i, ic, n) => `<label class="pgx-have"><span>${ic} ${n}</span><input type="number" inputmode="numeric" min="0" data-orehave="${i}" value="${have[i] || ""}" placeholder="0"></label>`;
+  return pgSec("ore", "💎", "Calculadora de minerales", "Mineral necesario para mejorar el equipo de tus héroes.", `
+    <div class="pgx-obtn"><button class="btn gold" data-oreall="max">✔️ Todo al máximo</button><button class="btn" data-oreall="none">⦸ Ninguno</button></div>
+    <div class="pgx-totals"><div class="pgx-tr"><span class="pgx-tl">Necesitas</span><div class="pgx-tv">${trio(tot)}</div></div>
+      <div class="pgx-tr"><span class="pgx-tl">Tienes</span><div class="pgx-haves">${inp(0, "✨", "Brillante")}${inp(1, "💜", "Reluciente")}${inp(2, "⭐", "Estelar")}</div></div>
+      <div class="pgx-falta${falta.some(Boolean) ? "" : " ok"}"><span class="pgx-tl">${falta.some(Boolean) ? "Te falta" : "✅ ¡Te alcanza!"}</span><div class="pgx-tv">${trio(falta)}</div></div></div>
+    <div class="pgx-olist">${body}</div>`);
+}
 function pgZQHTML(D, x) {
   const z = pgZQ(D, x); if (!z) return "";
+  if (PG.sec.zq === undefined) PG.sec.zq = true;
   const Z = D.zq, sel = (attr, L, cur, lab, fmtL) => `<select ${attr} aria-label="${lab}">${L.map(l => `<option value="${l[0]}"${l[0] === cur[0] ? " selected" : ""}>${fmtL(l)}</option>`).join("")}</select>`;
   const combo = c => [c.l ? `⚡ ${c.l} rayo${c.l > 1 ? "s" : ""}` : "", c.q ? `🌋 ${c.q} terremoto${c.q > 1 ? "s" : ""}` : "", ...c.S.map(e => `🛡️ ${e.es}`)].filter(Boolean).join(" + ") || "—";
-  return `<section class="pgt"><h3>⚡ Calculadora Zap Quake</h3><p class="small muted" style="margin:0 0 8px">Qué combinación de hechizos y equipo derriba una defensa${z.x ? ", con los niveles de tu exportación" : ". Pega tu exportación arriba para usar tus niveles"}.</p>
-    <div class="pgt-f"><label><span class="small muted">Defensa</span><select data-zq="def" aria-label="Defensa">${Z.defensas.map(d => `<option value="${d.id}"${d.id === z.def.id ? " selected" : ""}>${esc(d.es)}</option>`).join("")}</select></label>
-      <label><span class="small muted">Nivel</span>${sel('data-zq="dl"', z.def.lv, z.dl, "Nivel de la defensa", l => `${l[0]} · ${fmt(l[1], 0)} vida`)}</label>
-      <label><span class="small muted">⚡ Rayo</span>${sel('data-zq="rl"', Z.rayo.lv, z.rl, "Nivel del rayo", l => `Nv ${l[0]} · ${fmt(l[1], 0)}`)}</label>
-      <label><span class="small muted">🌋 Terremoto</span>${sel('data-zq="ql"', Z.terremoto.lv, z.ql, "Nivel del terremoto", l => `Nv ${l[0]} · ${l[1]}%`)}</label></div>
-    <div class="pgt-eq">${z.eqs.map(e => `<label class="pgt-chk${e.on ? " on" : ""}"><input type="checkbox" data-zqon="${e.id}"${e.on ? " checked" : ""}> <span><b>${esc(e.es)}</b><span class="small muted"> ${esc(HERO_ES[e.hero] || "")}${z.x && !e.has ? " · no lo tienes" : ""}</span></span>
+  const top = z.best[0], rest = z.best.slice(1);
+  const big = (c, cls, title, icon) => c ? `<div class="pgx-zc ${cls}"><span class="pgx-zi" aria-hidden="true">${icon}</span><div><b class="pgx-zt">${title}</b><span class="pgx-zn">${c.sp} hechizo${c.sp === 1 ? "" : "s"}</span><span class="pgx-zcb">${combo(c)}</span></div></div>` : "";
+  return pgSec("zq", "⚡", "Calculadora Zap Quake", "Cuántos hechizos necesitas para derribar una defensa.", `
+    <div class="pgx-zf"><label class="w2"><span>🎯 Defensa objetivo</span><select data-zq="def" aria-label="Defensa">${Z.defensas.map(d => `<option value="${d.id}"${d.id === z.def.id ? " selected" : ""}>${esc(d.es)}</option>`).join("")}</select></label>
+      <label><span>Nivel</span>${sel('data-zq="dl"', z.def.lv, z.dl, "Nivel de la defensa", l => `${l[0]} · ${fmt(l[1], 0)} vida`)}</label>
+      <label><span>⚡ Rayo</span>${sel('data-zq="rl"', Z.rayo.lv, z.rl, "Nivel del rayo", l => `Nv ${l[0]} · ${fmt(l[1], 0)}`)}</label>
+      <label><span>🌋 Terremoto</span>${sel('data-zq="ql"', Z.terremoto.lv, z.ql, "Nivel del terremoto", l => `Nv ${l[0]} · ${l[1]}%`)}</label></div>
+    <div class="pgx-zeh">⚙️ Equipamiento${z.x ? "" : ' <span class="pgx-cs">(pega tu exportación para usar tus niveles)</span>'}</div>
+    <div class="pgx-zeq">${z.eqs.map(e => `<label class="pgx-chk${e.on ? " on" : ""}"><input type="checkbox" data-zqon="${e.id}"${e.on ? " checked" : ""}><span><b>${esc(e.es)}</b><span class="pgx-cs">${esc(HERO_ES[e.hero] || "")}${z.x && !e.has ? " · no lo tienes" : ""}</span></span>
       ${sel(`data-zqeq="${e.id}"`, e.lv, e.l, "Nivel de " + e.es, l => `Nv ${l[0]} · ${e.pct ? l[1] + "%" : fmt(l[1], 0)}`)}</label>`).join("")}</div>
-    <div class="pgt-hp">${esc(z.def.es)} nivel ${z.dl[0]}: <b>${fmt(z.HP, 0)} de vida</b> · un rayo quita ${fmt(z.rl[1], 0)} · un terremoto ${z.ql[1]}% (${fmt(z.HP * z.ql[1] / 100, 0)})</div>
-    ${z.solo ? `<div class="pgt-c solo"><span class="pgt-sp">${z.solo.sp}<small>hechizo${z.solo.sp === 1 ? "" : "s"}</small></span><span><span class="small muted">Solo hechizos:</span><br>${combo(z.solo)}</span></div>` : ""}
-    ${z.best.length ? `<h4 style="margin:10px 0 6px">Con equipo</h4><div class="pgt-res">${z.best.map((c, i) => `<div class="pgt-c${i === 0 ? " top" : ""}"><span class="pgt-sp">${c.sp}<small>hechizo${c.sp === 1 ? "" : "s"}</small></span><span>${combo(c)}</span></div>`).join("")}</div>` : `<p class="small muted">Con estos niveles no hay combinación razonable (más de 12 rayos).</p>`}
-    <p class="small muted" style="margin-top:8px">Cálculo aproximado: cada terremoto quita un % de la vida máxima y los siguientes sobre el mismo edificio hacen 1/3, 1/5, 1/7 de ese daño. El equipo cuenta un solo uso con todo su daño sobre la defensa (la Bola de Fuego y la Bola de Pinchos necesitan que el héroe llegue y apunte bien). Las Botas Sísmicas se suman aparte. Niveles de TH19 aún sin estadísticas en la base de datos.</p></section>`;
+    <div class="pgx-info">ℹ️ ${esc(z.def.es)} nivel ${z.dl[0]}: <b>${fmt(z.HP, 0)} de vida</b> · un rayo quita ${fmt(z.rl[1], 0)} · un terremoto ${z.ql[1]}% (${fmt(z.HP * z.ql[1] / 100, 0)})</div>
+    <div class="pgx-zbig">${big(z.solo, "blue", "Solo hechizos", "⚡")}${big(top, "gold", "Con equipo", "🛡️")}</div>
+    ${!z.solo && !top ? `<p class="pgx-cs">Con estos niveles no hay combinación razonable (más de 12 rayos).</p>` : ""}
+    ${rest.length ? `<div class="pgx-other"><b>Otras combinaciones</b>${rest.map(c => `<div class="pgx-oc"><span class="pgx-ocn">${c.sp}</span><span>${combo(c)}</span></div>`).join("")}</div>` : ""}
+    <p class="pgx-note">Cálculo aproximado: cada terremoto quita un % de la vida máxima y los siguientes sobre el mismo edificio hacen 1/3, 1/5, 1/7 de ese daño. El equipo cuenta un solo uso con todo su daño (la Bola de Fuego y la Bola de Pinchos necesitan que el héroe apunte bien). Las Botas Sísmicas se suman aparte. Niveles de TH19 aún sin estadísticas.</p>`);
 }
 document.addEventListener("change", e => {
   const t = e.target;
