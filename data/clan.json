@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89000,
- "bb_points": 29103,
+ "bb_points": 29096,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -74,7 +74,7 @@
    "trophies": 873,
    "bb_trophies": 3935,
    "rank": 1,
-   "donations": 138,
+   "donations": 140,
    "received": 516,
    "league": "Unranked"
   },
@@ -113,7 +113,7 @@
    "trophies": 477,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1421,
+   "donations": 1502,
    "received": 208,
    "league": "Unranked"
   },
@@ -123,7 +123,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 801,
+   "trophies": 810,
    "bb_trophies": 3411,
    "rank": 5,
    "donations": 332,
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 136,
-   "trophies": 506,
+   "trophies": 517,
    "bb_trophies": 1970,
    "rank": 9,
    "donations": 7,
@@ -252,7 +252,7 @@
    "name": "×{•KAISER•}×",
    "role": "admin",
    "th": 17,
-   "exp": 153,
+   "exp": 154,
    "trophies": 540,
    "bb_trophies": 1883,
    "rank": 15,
@@ -306,10 +306,10 @@
    "th": 18,
    "exp": 184,
    "trophies": 198,
-   "bb_trophies": 3459,
+   "bb_trophies": 3445,
    "rank": 19,
    "donations": 754,
-   "received": 1162,
+   "received": 1245,
    "league": "Unranked"
   },
   {
@@ -357,7 +357,7 @@
    "role": "member",
    "th": 16,
    "exp": 118,
-   "trophies": 42,
+   "trophies": 312,
    "bb_trophies": 2146,
    "rank": 23,
    "donations": 2,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-05T12:34:34Z"
+ "fetched": "2026-12-05T15:41:46Z"
 }

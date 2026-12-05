@@ -209,8 +209,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 21,
-  "destruction": 51.0,
+  "stars": 25,
+  "destruction": 60.4,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -313,7 +313,15 @@
     "name": "Tukang Suntik",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#8CYRR0JG0",
@@ -350,7 +358,15 @@
     "name": "Nicky Shinten",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#29PUU9LVP",
+      "stars": 2,
+      "destruction": 54,
+      "duration": 66
+     }
+    ]
    },
    {
     "tag": "#VL9PLJGC",

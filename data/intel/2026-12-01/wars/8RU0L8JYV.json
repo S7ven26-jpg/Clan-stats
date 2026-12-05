@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 16,
-  "destruction": 44.07,
+  "stars": 23,
+  "destruction": 59.93,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -46,7 +46,15 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#L2CPLVYVC",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Y8UQPVYQ",
@@ -119,7 +127,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#89U9982JV",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -141,7 +157,15 @@
     "name": "8A",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#8UYYGRUC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -177,8 +201,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 22,
-  "destruction": 51.67,
+  "stars": 25,
+  "destruction": 58.33,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -243,7 +267,15 @@
     "name": "FloWack23",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8CQQG8J88",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 174
+     }
+    ]
    },
    {
     "tag": "#89U9982JV",
