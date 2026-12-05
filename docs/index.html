@@ -908,10 +908,10 @@ function pgCalc(x, D) {
     add(it.k === "p" ? "p" : "l", it, e ? e.lvl : 0, mx, e && e.timer);
   }
   // heroes: tope por el Salon de Heroes maximo de este TH
-  const hhl = (D.hero_hall || []).filter(l => l[1] <= thc).pop(), caps = hhl ? hhl[2] : {};
+  const hhl = (D.hero_hall || []).filter(l => l[1] <= thc).pop(), hhMax = hhl ? hhl[0] : 0;   // nivel maximo del Salon de Heroes en este TH
   const hx = {}; for (const e of x.heroes || []) hx[e.data] = e;
   for (const [id, it] of Object.entries(I)) {
-    if (it.k !== "h") continue; const key = it.n.toLowerCase().replace(/ (\w)/g, (m, c) => c.toUpperCase()), cap = caps[key] || 0;
+    if (it.k !== "h") continue; const cap = maxFor(it, hhMax);
     const e = hx[id]; if (!cap && !e) continue; add("h", it, e ? e.lvl : 0, cap || (e ? e.lvl : 0), e && e.timer);
   }
   // equipo: mineral que falta (solo lo que ya tiene)
@@ -952,6 +952,7 @@ function viewProgreso() {
   const when = R.ts ? new Date(R.ts * 1000).toLocaleString("es", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"}) : "";
   return `<section class="pg">
     <div class="pg-hero"><img src="img/arepa-guerrera-cuadrado.webp" alt="" width="64" height="64"><div><h2 style="margin:0">${esc(mem ? mem.name : "Tu aldea")} · TH${R.th}</h2><p class="small muted" style="margin:2px 0 0">${esc(R.tag || "")}${when ? ` · datos del ${esc(when)}` : ""} · ${R.builders} constructores</p></div></div>
+    ${R.th >= 17 && (D.sin_datos || []).length ? `<div class="banner">Aún no se cuentan los edificios nuevos que no tienen identificador en la base de datos: Torre de Púas, Torre de Petardos, Cuartel de Escuadrón y Hechizo Heroico.${R.th === 19 && D.th19_estimado ? " El costo de los muros nivel 20 es estimado." : ""}</div>` : ""}
     ${R.th > D.max_th ? `<div class="banner">Los tiempos de TH${R.th} todavía no están en la base de datos. Se calcula hasta el máximo de TH${D.max_th}, así que lo que te falta es <b>más</b> de lo que ves.</div>` : ""}
     <div class="pg-total"><span class="small">Trabajo de constructores (edificios + héroes)</span><b>${fmt(pgDays(realB), 0)} días</b><span class="small">≈ <b>${fmt(pgDays(realB) / R.builders, 0)} días reales</b> con tus ${R.builders} constructores trabajando sin parar</span></div>
     <div class="pg-grid">
@@ -966,7 +967,7 @@ function viewProgreso() {
     <p class="small muted" style="margin-top:12px">Toca una tarjeta para ver qué te falta. Tiempos sin Pase de Oro, pociones ni descuentos de eventos; el reparto entre constructores es aproximado. Equipo: ✨ mineral brillante, 💜 reluciente, ⭐ estelar.</p>
     <div class="pg-form"><button class="btn gold" data-pg="paste">🔄 Actualizar con otra exportación</button><button class="btn" data-pg="clear">🗑️ Borrar mis datos</button>
     <details><summary class="small muted">Pegar a mano</summary><textarea id="pgText" rows="3" aria-label="Exportación de la aldea"></textarea><button class="btn" data-pg="calc">Calcular</button></details>${err ? `<p class="pg-err" role="alert">⚠️ ${esc(err)}</p>` : ""}</div>
-    <p class="small muted">Datos de tiempos: chiefpansancolt/clash-of-clans-data (licencia MIT). Este material no es oficial y no está respaldado por Supercell.</p></section>`;
+    <p class="small muted">Tiempos: guía de BDLegends (actualizada el 3/12/26) y chiefpansancolt/clash-of-clans-data (licencia MIT). Este material no es oficial y no está respaldado por Supercell.</p></section>`;
 }
 function pgUse(text) {
   try { pgParse(text); PG.raw = text.trim(); PG.err = ""; try { localStorage.setItem(PG_KEY, PG.raw); } catch (e) { /* sin espacio */ } }
