@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 6,
+  "destruction": 13.33,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -115,7 +115,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#8JGCR880U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 145
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
@@ -129,15 +137,23 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 15,
+  "destruction": 33.33,
   "members": [
    {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 173
+     }
+    ]
    },
    {
     "tag": "#LUYPGV98G",
@@ -151,7 +167,15 @@
     "name": "ХИЩНИК 2",
     "th": 18,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#Q9LGCJRPY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#9RRL9GP8J",
@@ -165,7 +189,15 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#GLVJLU020",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",
@@ -193,7 +225,15 @@
     "name": "Хищник",
     "th": 18,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 148
+     }
+    ]
    },
    {
     "tag": "#8JGCR880U",
@@ -207,7 +247,15 @@
     "name": "Рамазан 2025",
     "th": 18,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#GVYPV8PJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 124
+     }
+    ]
    },
    {
     "tag": "#Q2LPP9908",

@@ -193,15 +193,23 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#QU8G9V8V",
     "name": "Portgas D Ace",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#LY88VY8QQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#8GVLQUGL2",
