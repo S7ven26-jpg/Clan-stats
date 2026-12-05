@@ -960,7 +960,7 @@ function pgCalc(x, D) {
     if (max <= 0) return;
     const full = secsFor(it, 0, max) * cnt, left = cur >= max ? 0 : (timer ? Math.min(timer, (it.lv.find(l => l[0] === cur + 1) || [0, 0, 0])[2]) + secsFor(it, cur + 1, max) : secsFor(it, cur, max)) * cnt;
     cats[c].tot += full; cats[c].rem += left;
-    if (left > 0) cats[c].list.push({n: it.es, cur, max, left, cnt, up: !!timer});
+    if (left > 0) cats[c].list.push({n: it.es, cur, max, left, cnt, up: !!timer, tm: timer ? Math.min(timer, (it.lv.find(l => l[0] === cur + 1) || [0, 0, timer])[2]) : 0});
   };
   // edificios, trampas y guardianes (cuentan las unidades que faltan por construir)
   const seen = {};
@@ -994,7 +994,7 @@ function pgCalc(x, D) {
   for (const e of x.equipment || []) {
     const it = get(e.data); if (!it || it.k !== "e") continue; const mx = em[String(it.r || "").toLowerCase()] || 0; if (!mx) continue;
     cats.e.tot++; let o = [0, 0, 0]; for (const l of it.lv) if (l[0] > e.lvl && l[0] <= mx) { o[0] += l[2]; o[1] += l[3]; o[2] += l[4]; }
-    if (o[0] + o[1] + o[2]) { cats.e.left++; cats.e.ore = cats.e.ore.map((v, i) => v + o[i]); cats.e.list.push({n: it.n, cur: e.lvl, max: mx, ore: o}); }
+    if (o[0] + o[1] + o[2]) { cats.e.left++; cats.e.ore = cats.e.ore.map((v, i) => v + o[i]); cats.e.list.push({n: it.es || it.n, cur: e.lvl, max: mx, ore: o}); }
   }
   let builders = 0; for (const e of x.buildings || []) { const it = get(e.data); if (it && (it.id === "builders-hut")) builders += e.cnt || 1; if (it && it.id === "bobs-hut") builders += 1; }
   builders = Math.max(builders, 1);
@@ -1038,7 +1038,8 @@ function viewProgreso() {
   const bar = (p, cls = "") => `<div class="pgx-bar ${cls}${p >= 99.95 ? " full" : ""}" role="img" aria-label="${fmt(p, 0)}% completado"><i style="width:${p.toFixed(1)}%"></i></div>`;
   const realB = C.b.rem + C.h.rem;
   const val = {b: `${fmt(pgDays(C.b.rem), 0)} días`, h: `${fmt(pgDays(C.h.rem), 0)} días`, l: `${fmt(pgDays(C.l.rem), 0)} días`, p: `${fmt(pgDays(C.p.rem), 0)} días`, w: pgNum(C.w.rem), e: `${C.e.left} de ${C.e.tot}`};
-  const sub = {b: `${C.b.list.length} pendientes`, h: "usan constructores", l: `${C.l.list.length} pendientes`, p: `${C.p.list.length} pendientes`, w: "oro o elixir", e: "sin maximizar"};
+  const real = r => fmt(pgDays(r) / R.builders, 0);   // dias de trabajo repartidos entre los constructores
+  const sub = {b: `≈ ${real(C.b.rem)} reales · ${C.b.list.length} pend.`, h: `≈ ${real(C.h.rem)} reales (constructores)`, l: `1 laboratorio · ${C.l.list.length} pend.`, p: `1 casa · ${C.p.list.length} pend.`, w: "oro o elixir", e: "sin maximizar"};
   const pc = {b: pct(C.b), h: pct(C.h), l: pct(C.l), p: pct(C.p), w: pct(C.w), e: C.e.tot ? (C.e.tot - C.e.left) / C.e.tot * 100 : 100};
   const open = PG.cat;
   const card = k => `<button class="pgx-cat${open === k ? " on" : ""}" data-pgopen="${k}" aria-expanded="${open === k}" aria-controls="pgx-det"><span class="pgx-ci" aria-hidden="true">${PG_ICON[k]}</span>
@@ -1046,7 +1047,7 @@ function viewProgreso() {
   const when = R.ts ? new Date(R.ts * 1000).toLocaleDateString("es", {day: "2-digit", month: "short", year: "numeric"}) : "";
   const det = () => { if (!open || !C[open]) return ""; const L = C[open].list, all = PG.all;
     const rows = (all ? L : L.slice(0, 12)).map(i => `<div class="pgx-row"><span class="pgx-rn"><b>${esc(i.n)}</b>${i.cnt > 1 ? `<span class="pgx-chip blue">×${i.cnt}</span>` : ""}</span>
-      <span class="pgx-rl">nivel ${i.cur} → <b>${i.max}</b></span>${i.up ? '<span class="pgx-chip green">🔨 Mejorando ahora</span>' : ""}
+      <span class="pgx-rl">nivel ${i.cur} → <b>${i.max}</b>${i.up ? " (máx)" : ""}</span>${i.up ? `<span class="pgx-chip green">🔨 Mejorando a ${i.cur + 1} · quedan ${pgDur(i.tm)}</span>` : ""}
       <span class="pgx-rt">${i.ore ? `${i.ore[0] ? `${pgNum(i.ore[0])} ✨` : ""} ${i.ore[1] ? `${pgNum(i.ore[1])} 💜` : ""} ${i.ore[2] ? `${pgNum(i.ore[2])} ⭐` : ""}` : i.gold ? `${pgNum(i.left)} 🪙` : `⏱ ${pgDur(i.left)}`}</span></div>`).join("");
     return `<section class="pgx-det frame" id="pgx-det"><div class="pgx-dh"><span class="pgx-ci" aria-hidden="true">${PG_ICON[open]}</span><div><h3>${PG_NAME[open]}</h3><span class="pgx-cs">Detalles y tiempos de mejora</span></div>
       <span class="pgx-dp">${fmt(pc[open], 0)}% completado</span><button class="pgx-x" data-pgopen="${open}" aria-label="Cerrar detalle">⌃</button></div>
@@ -1054,10 +1055,10 @@ function viewProgreso() {
   return `<div class="pgx">${pgHead(true)}
     <section class="pgx-card pgx-player"><span class="pgx-th" aria-hidden="true">🏰</span><div class="pgx-pn"><b>${esc(mem ? mem.name : "Tu aldea")}</b><span><span class="pgx-thb">TH${R.th}</span> <span class="muted">${esc(R.tag || "")}</span></span></div>
       <div class="pgx-pm"><span>📅 Exportado: <b>${esc(when)}</b></span><span>🔨 Constructores: <b class="ok">${R.builders}</b></span></div></section>
-    ${R.th >= 17 && (D.sin_datos || []).length ? `<div class="pgx-warn" role="note"><span aria-hidden="true">⚠️</span><span>Aún no se cuentan: Torre de Púas, Torre de Petardos, Cuartel de Escuadrón y Hechizo Heroico.${R.th === 19 && D.th19_estimado ? " El costo de los muros nivel 20 es estimado." : ""}</span></div>` : ""}
+    ${R.th >= 17 && (D.sin_datos || []).length ? `<div class="pgx-warn" role="note"><span aria-hidden="true">⚠️</span><span>Aún no se cuentan los escuadrones del Cuartel de Escuadrón: no hay datos de qué escuadrón es cada uno.${R.th === 19 && D.th19_estimado ? " El costo de los muros nivel 20 es estimado." : ""}</span></div>` : ""}
     ${R.th > D.max_th ? `<div class="pgx-warn" role="note"><span aria-hidden="true">⚠️</span><span>Los tiempos de TH${R.th} aún no están en la base de datos: lo que te falta es más de lo que ves.</span></div>` : ""}
     <div class="pgx-main">
-      <section class="pgx-sum frame"><span class="pgx-si2" aria-hidden="true">🔨</span><div class="pgx-sl">Trabajo de constructores<br><span>(edificios + héroes)</span></div>
+      <section class="pgx-sum frame"><span class="pgx-si2" aria-hidden="true">🔨</span><div class="pgx-sl">Trabajo de constructores<br><span>(edificios + héroes, sumando cada mejora)</span></div>
         <b class="pgx-big">${fmt(pgDays(realB), 0)} días</b><span class="pgx-real">≈ <b>${fmt(pgDays(realB) / R.builders, 0)} días reales</b> con tus ${R.builders} constructores</span></section>
       <section class="pgx-cats"><h3 class="pgx-h3 l">📊 Avance por categoría</h3><div class="pgx-grid">${["b", "h", "l", "p", "w", "e"].map(card).join("")}</div></section>
     </div>
@@ -1102,12 +1103,12 @@ function pgOre(x, D) {
   const bsl = (D.blacksmith || []).filter(l => l[1] <= thc).pop(), em = bsl ? bsl[2] : {};
   const rows = (x.equipment || []).map(e => { const it = D.items[String(e.data)]; if (!it || it.k !== "e") return null; const mx = em[String(it.r || "").toLowerCase()] || e.lvl;
     const t = Math.min(mx, Math.max(e.lvl, PGT.tgt[e.data] ?? mx)); const o = [0, 0, 0]; for (const l of it.lv) if (l[0] > e.lvl && l[0] <= t) { o[0] += l[2]; o[1] += l[3]; o[2] += l[4]; }
-    return {id: e.data, n: it.n, hero: it.hero || "", cur: e.lvl, mx, t, o}; }).filter(Boolean);
+    return {id: e.data, n: it.es || it.n, hero: it.hero || "", cur: e.lvl, mx, t, o}; }).filter(Boolean);
   const HO = ["barbarian-king", "archer-queen", "minion-prince", "grand-warden", "royal-champion", "dragon-duke"];
   rows.sort((a, b) => HO.indexOf(a.hero) - HO.indexOf(b.hero) || (b.mx - b.cur) - (a.mx - a.cur));
   return rows;
 }
-const HERO_ES = {"barbarian-king": "Rey Bárbaro", "archer-queen": "Reina Arquera", "minion-prince": "Príncipe Esbirro", "grand-warden": "Gran Centinela", "royal-champion": "Campeona Real", "dragon-duke": "Duque Dragón"};
+const HERO_ES = {"barbarian-king": "Rey bárbaro", "archer-queen": "Reina arquera", "minion-prince": "Príncipe esbirro", "grand-warden": "Gran centinela", "royal-champion": "Luchadora real", "dragon-duke": "Duque dragón"};   // nombres oficiales del juego en espanol
 function pgZQ(D, x) {
   const Z = D.zq; if (!Z) return null;
   const own = {}; if (x) for (const k of ["spells", "equipment"]) for (const e of x[k] || []) own[e.data] = e.lvl;

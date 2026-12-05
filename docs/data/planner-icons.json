@@ -66,7 +66,7 @@
   {
    "id": "balloon",
    "name": "Balloon",
-   "nombre": "Globo",
+   "nombre": "Globo bombástico",
    "cat": "troop",
    "img": "img/planner/troop/balloon.webp",
    "estado": "verificado",
@@ -90,7 +90,7 @@
   {
    "id": "healer",
    "name": "Healer",
-   "nombre": "Sanadora",
+   "nombre": "Curandera",
    "cat": "troop",
    "img": "img/planner/troop/healer.webp",
    "estado": "verificado",
@@ -114,7 +114,7 @@
   {
    "id": "pekka",
    "name": "P.E.K.K.A",
-   "nombre": "P.E.K.K.A",
+   "nombre": "P.E.K.K.A.",
    "cat": "troop",
    "img": "img/planner/troop/pekka.webp",
    "estado": "verificado",
@@ -126,7 +126,7 @@
   {
    "id": "baby_dragon",
    "name": "Baby Dragon",
-   "nombre": "Bebé Dragón",
+   "nombre": "Bebé dragón",
    "cat": "troop",
    "img": "img/planner/troop/baby_dragon.webp",
    "estado": "verificado",
@@ -150,7 +150,7 @@
   {
    "id": "electro_dragon",
    "name": "Electro Dragon",
-   "nombre": "Dragón Eléctrico",
+   "nombre": "Dragón eléctrico",
    "cat": "troop",
    "img": "img/planner/troop/electro_dragon.webp",
    "estado": "verificado",
@@ -174,7 +174,7 @@
   {
    "id": "dragon_rider",
    "name": "Dragon Rider",
-   "nombre": "Jinete de Dragón",
+   "nombre": "Montadragones",
    "cat": "troop",
    "img": "img/planner/troop/dragon_rider.webp",
    "estado": "verificado",
@@ -186,7 +186,7 @@
   {
    "id": "electro_titan",
    "name": "Electro Titan",
-   "nombre": "Titán Eléctrico",
+   "nombre": "Titánide eléctrica",
    "cat": "troop",
    "img": "img/planner/troop/electro_titan.webp",
    "estado": "verificado",
@@ -198,7 +198,7 @@
   {
    "id": "root_rider",
    "name": "Root Rider",
-   "nombre": "Jinete de Raíz",
+   "nombre": "Druida salvaje",
    "cat": "troop",
    "img": "img/planner/troop/root_rider.webp",
    "estado": "verificado",
@@ -210,7 +210,7 @@
   {
    "id": "thrower",
    "name": "Thrower",
-   "nombre": "Lanzador",
+   "nombre": "Thrower",
    "cat": "troop",
    "img": "img/planner/troop/thrower.webp",
    "estado": "verificado",
@@ -282,7 +282,7 @@
   {
    "id": "lava_hound",
    "name": "Lava Hound",
-   "nombre": "Sabueso de Lava",
+   "nombre": "Sabueso de lava",
    "cat": "troop",
    "img": "img/planner/troop/lava_hound.webp",
    "estado": "verificado",
@@ -306,7 +306,7 @@
   {
    "id": "ice_golem",
    "name": "Ice Golem",
-   "nombre": "Gólem de Hielo",
+   "nombre": "Gólem de hielo",
    "cat": "troop",
    "img": "img/planner/troop/ice_golem.webp",
    "estado": "verificado",
@@ -318,7 +318,7 @@
   {
    "id": "headhunter",
    "name": "Headhunter",
-   "nombre": "Cazadora de Héroes",
+   "nombre": "Cazadora de héroes",
    "cat": "troop",
    "img": "img/planner/troop/headhunter.webp",
    "estado": "verificado",
@@ -330,7 +330,7 @@
   {
    "id": "druid",
    "name": "Druid",
-   "nombre": "Druida",
+   "nombre": "Druid",
    "cat": "troop",
    "img": "img/planner/troop/druid.webp",
    "estado": "revisar",
@@ -343,7 +343,7 @@
   {
    "id": "super_barbarian",
    "name": "Super Barbarian",
-   "nombre": "Súper Bárbaro",
+   "nombre": "Superbárbaro",
    "cat": "super",
    "img": "img/planner/super/super_barbarian.webp",
    "estado": "verificado",
@@ -355,7 +355,7 @@
   {
    "id": "super_archer",
    "name": "Super Archer",
-   "nombre": "Súper Arquera",
+   "nombre": "Superarquera",
    "cat": "super",
    "img": "img/planner/super/super_archer.webp",
    "estado": "verificado",
@@ -367,7 +367,7 @@
   {
    "id": "super_giant",
    "name": "Super Giant",
-   "nombre": "Súper Gigante",
+   "nombre": "Supergigante",
    "cat": "super",
    "img": "img/planner/super/super_giant.webp",
    "estado": "verificado",
@@ -379,7 +379,7 @@
   {
    "id": "sneaky_goblin",
    "name": "Sneaky Goblin",
-   "nombre": "Duende Sigiloso",
+   "nombre": "Duende furtivo",
    "cat": "super",
    "img": "img/planner/super/sneaky_goblin.webp",
    "estado": "verificado",
@@ -391,7 +391,7 @@
   {
    "id": "super_wall_breaker",
    "name": "Super Wall Breaker",
-   "nombre": "Súper Rompemuros",
+   "nombre": "Superrompemuros",
    "cat": "super",
    "img": "img/planner/super/super_wall_breaker.webp",
    "estado": "verificado",
@@ -403,7 +403,7 @@
   {
    "id": "rocket_balloon",
    "name": "Rocket Balloon",
-   "nombre": "Globo Cohete",
+   "nombre": "Globo cohete",
    "cat": "super",
    "img": "img/planner/super/rocket_balloon.webp",
    "estado": "verificado",
@@ -415,7 +415,7 @@
   {
    "id": "super_wizard",
    "name": "Super Wizard",
-   "nombre": "Súper Mago",
+   "nombre": "Supermago",
    "cat": "super",
    "img": "img/planner/super/super_wizard.webp",
    "estado": "verificado",
@@ -427,7 +427,7 @@
   {
    "id": "inferno_dragon",
    "name": "Inferno Dragon",
-   "nombre": "Dragón Infernal",
+   "nombre": "Dragón infernal",
    "cat": "super",
    "img": "img/planner/super/inferno_dragon.webp",
    "estado": "verificado",
@@ -439,7 +439,7 @@
   {
    "id": "super_minion",
    "name": "Super Minion",
-   "nombre": "Súper Esbirro",
+   "nombre": "Superesbirro",
    "cat": "super",
    "img": "img/planner/super/super_minion.webp",
    "estado": "verificado",
@@ -451,7 +451,7 @@
   {
    "id": "super_valkyrie",
    "name": "Super Valkyrie",
-   "nombre": "Súper Valquiria",
+   "nombre": "Supervalquiria",
    "cat": "super",
    "img": "img/planner/super/super_valkyrie.webp",
    "estado": "verificado",
@@ -463,7 +463,7 @@
   {
    "id": "super_witch",
    "name": "Super Witch",
-   "nombre": "Súper Bruja",
+   "nombre": "Superbruja",
    "cat": "super",
    "img": "img/planner/super/super_witch.webp",
    "estado": "verificado",
@@ -475,7 +475,7 @@
   {
    "id": "ice_hound",
    "name": "Ice Hound",
-   "nombre": "Sabueso de Hielo",
+   "nombre": "Sabueso de hielo",
    "cat": "super",
    "img": "img/planner/super/ice_hound.webp",
    "estado": "verificado",
@@ -487,7 +487,7 @@
   {
    "id": "super_bowler",
    "name": "Super Bowler",
-   "nombre": "Súper Lanzarrocas",
+   "nombre": "Superlanzarrocas",
    "cat": "super",
    "img": "img/planner/super/super_bowler.webp",
    "estado": "verificado",
@@ -499,7 +499,7 @@
   {
    "id": "super_dragon",
    "name": "Super Dragon",
-   "nombre": "Súper Dragón",
+   "nombre": "Superdragón",
    "cat": "super",
    "img": "img/planner/super/super_dragon.webp",
    "estado": "verificado",
@@ -511,7 +511,7 @@
   {
    "id": "super_miner",
    "name": "Super Miner",
-   "nombre": "Súper Minero",
+   "nombre": "Superminero",
    "cat": "super",
    "img": "img/planner/super/super_miner.webp",
    "estado": "verificado",
@@ -523,7 +523,7 @@
   {
    "id": "super_hog_rider",
    "name": "Super Hog Rider",
-   "nombre": "Súper Montapuercos",
+   "nombre": "Supermontapuercos",
    "cat": "super",
    "img": "img/planner/super/super_hog_rider.webp",
    "estado": "verificado",
@@ -535,7 +535,7 @@
   {
    "id": "super_yeti",
    "name": "Super Yeti",
-   "nombre": "Súper Yeti",
+   "nombre": "Super Yeti",
    "cat": "super",
    "img": "img/planner/super/super_yeti.webp",
    "estado": "verificado",
@@ -547,7 +547,7 @@
   {
    "id": "ruin_witch",
    "name": "Ruin Witch",
-   "nombre": "Bruja de la Ruina",
+   "nombre": "Ruin Witch",
    "cat": "troop",
    "img": "img/planner/troop/ruin_witch.webp",
    "estado": "verificado",
@@ -559,7 +559,7 @@
   {
    "id": "lightning",
    "name": "Lightning",
-   "nombre": "Hechizo de Rayo",
+   "nombre": "Hechizo de rayo",
    "cat": "spell",
    "img": "img/planner/spell/lightning.webp",
    "estado": "verificado",
@@ -571,7 +571,7 @@
   {
    "id": "healing",
    "name": "Healing",
-   "nombre": "Hechizo de Curación",
+   "nombre": "Hechizo curativo",
    "cat": "spell",
    "img": "img/planner/spell/healing.webp",
    "estado": "verificado",
@@ -583,7 +583,7 @@
   {
    "id": "rage",
    "name": "Rage",
-   "nombre": "Hechizo de Furia",
+   "nombre": "Furia",
    "cat": "spell",
    "img": "img/planner/spell/rage.webp",
    "estado": "verificado",
@@ -595,7 +595,7 @@
   {
    "id": "jump",
    "name": "Jump",
-   "nombre": "Hechizo de Salto",
+   "nombre": "Hechizo de salto",
    "cat": "spell",
    "img": "img/planner/spell/jump.webp",
    "estado": "verificado",
@@ -607,7 +607,7 @@
   {
    "id": "freeze",
    "name": "Freeze",
-   "nombre": "Hechizo de Hielo",
+   "nombre": "Hechizo de hielo",
    "cat": "spell",
    "img": "img/planner/spell/freeze.webp",
    "estado": "verificado",
@@ -619,7 +619,7 @@
   {
    "id": "clone",
    "name": "Clone",
-   "nombre": "Hechizo de Clonación",
+   "nombre": "Hechizo clonador",
    "cat": "spell",
    "img": "img/planner/spell/clone.webp",
    "estado": "verificado",
@@ -631,7 +631,7 @@
   {
    "id": "invisibility",
    "name": "Invisibility",
-   "nombre": "Hechizo de Invisibilidad",
+   "nombre": "Invisibilidad",
    "cat": "spell",
    "img": "img/planner/spell/invisibility.webp",
    "estado": "verificado",
@@ -643,7 +643,7 @@
   {
    "id": "recall",
    "name": "Recall",
-   "nombre": "Hechizo de Retirada",
+   "nombre": "Hechizo de invocación",
    "cat": "spell",
    "img": "img/planner/spell/recall.webp",
    "estado": "verificado",
@@ -655,7 +655,7 @@
   {
    "id": "poison",
    "name": "Poison",
-   "nombre": "Hechizo de Veneno",
+   "nombre": "Veneno",
    "cat": "spell",
    "img": "img/planner/spell/poison.webp",
    "estado": "verificado",
@@ -667,7 +667,7 @@
   {
    "id": "earthquake",
    "name": "Earthquake",
-   "nombre": "Hechizo de Terremoto",
+   "nombre": "Hechizo de terremoto",
    "cat": "spell",
    "img": "img/planner/spell/earthquake.webp",
    "estado": "verificado",
@@ -679,7 +679,7 @@
   {
    "id": "haste",
    "name": "Haste",
-   "nombre": "Hechizo de Celeridad",
+   "nombre": "Hechizo de aceleración",
    "cat": "spell",
    "img": "img/planner/spell/haste.webp",
    "estado": "verificado",
@@ -691,7 +691,7 @@
   {
    "id": "skeleton",
    "name": "Skeleton",
-   "nombre": "Hechizo de Esqueletos",
+   "nombre": "Esqueleto",
    "cat": "spell",
    "img": "img/planner/spell/skeleton.webp",
    "estado": "verificado",
@@ -703,7 +703,7 @@
   {
    "id": "bat",
    "name": "Bat",
-   "nombre": "Hechizo de Murciélagos",
+   "nombre": "Murciélago",
    "cat": "spell",
    "img": "img/planner/spell/bat.webp",
    "estado": "verificado",
@@ -715,7 +715,7 @@
   {
    "id": "overgrowth",
    "name": "Overgrowth",
-   "nombre": "Hechizo de Maleza",
+   "nombre": "Hechizo de crecimiento salvaje",
    "cat": "spell",
    "img": "img/planner/spell/overgrowth.webp",
    "estado": "verificado",
@@ -727,7 +727,7 @@
   {
    "id": "revive",
    "name": "Revive",
-   "nombre": "Hechizo de Revivir",
+   "nombre": "Hechizo de reanimación",
    "cat": "spell",
    "img": "img/planner/spell/revive.webp",
    "estado": "verificado",
@@ -739,7 +739,7 @@
   {
    "id": "totem",
    "name": "Totem",
-   "nombre": "Hechizo de Tótem",
+   "nombre": "Hechizo de tótem",
    "cat": "spell",
    "img": "img/planner/spell/totem.webp",
    "estado": "verificado",
@@ -751,7 +751,7 @@
   {
    "id": "ice_block",
    "name": "Ice Block",
-   "nombre": "Hechizo de Bloque de Hielo",
+   "nombre": "Ice Block",
    "cat": "spell",
    "img": "img/planner/spell/ice_block.webp",
    "estado": "verificado",
@@ -763,7 +763,7 @@
   {
    "id": "barbarian_king",
    "name": "Barbarian King",
-   "nombre": "Rey Bárbaro",
+   "nombre": "Rey bárbaro",
    "cat": "hero",
    "img": "img/planner/hero/barbarian_king.webp",
    "estado": "verificado",
@@ -775,7 +775,7 @@
   {
    "id": "archer_queen",
    "name": "Archer Queen",
-   "nombre": "Reina Arquera",
+   "nombre": "Reina arquera",
    "cat": "hero",
    "img": "img/planner/hero/archer_queen.webp",
    "estado": "verificado",
@@ -787,7 +787,7 @@
   {
    "id": "grand_warden",
    "name": "Grand Warden",
-   "nombre": "Gran Centinela",
+   "nombre": "Gran centinela",
    "cat": "hero",
    "img": "img/planner/hero/grand_warden.webp",
    "estado": "verificado",
@@ -799,7 +799,7 @@
   {
    "id": "royal_champion",
    "name": "Royal Champion",
-   "nombre": "Campeona Real",
+   "nombre": "Luchadora real",
    "cat": "hero",
    "img": "img/planner/hero/royal_champion.webp",
    "estado": "verificado",
@@ -811,7 +811,7 @@
   {
    "id": "minion_prince",
    "name": "Minion Prince",
-   "nombre": "Príncipe Esbirro",
+   "nombre": "Príncipe esbirro",
    "cat": "hero",
    "img": "img/planner/hero/minion_prince.webp",
    "estado": "verificado",
@@ -823,7 +823,7 @@
   {
    "id": "dragon_duke",
    "name": "Dragon Duke",
-   "nombre": "Duque Dragón",
+   "nombre": "Duque dragón",
    "cat": "hero",
    "img": "img/planner/hero/dragon_duke.webp",
    "estado": "verificado",
@@ -835,7 +835,7 @@
   {
    "id": "lassi",
    "name": "L.A.S.S.I",
-   "nombre": "L.A.S.S.I",
+   "nombre": "L.A.S.S.I.",
    "cat": "pet",
    "img": "img/planner/pet/lassi.webp",
    "estado": "verificado",
@@ -847,7 +847,7 @@
   {
    "id": "mighty_yak",
    "name": "Mighty Yak",
-   "nombre": "Yak Poderoso",
+   "nombre": "Yak",
    "cat": "pet",
    "img": "img/planner/pet/mighty_yak.webp",
    "estado": "verificado",
@@ -859,7 +859,7 @@
   {
    "id": "electro_owl",
    "name": "Electro Owl",
-   "nombre": "Búho Eléctrico",
+   "nombre": "Búho eléctrico",
    "cat": "pet",
    "img": "img/planner/pet/electro_owl.webp",
    "estado": "verificado",
@@ -883,7 +883,7 @@
   {
    "id": "frosty",
    "name": "Frosty",
-   "nombre": "Frosty",
+   "nombre": "Morsa glacial",
    "cat": "pet",
    "img": "img/planner/pet/frosty.webp",
    "estado": "verificado",
@@ -895,7 +895,7 @@
   {
    "id": "diggy",
    "name": "Diggy",
-   "nombre": "Diggy",
+   "nombre": "Pangolín excavador",
    "cat": "pet",
    "img": "img/planner/pet/diggy.webp",
    "estado": "verificado",
@@ -907,7 +907,7 @@
   {
    "id": "poison_lizard",
    "name": "Poison Lizard",
-   "nombre": "Lagarto Venenoso",
+   "nombre": "Lagarto venenoso",
    "cat": "pet",
    "img": "img/planner/pet/poison_lizard.webp",
    "estado": "verificado",
@@ -931,7 +931,7 @@
   {
    "id": "spirit_fox",
    "name": "Spirit Fox",
-   "nombre": "Zorro Espiritual",
+   "nombre": "Zorro espiritual",
    "cat": "pet",
    "img": "img/planner/pet/spirit_fox.webp",
    "estado": "verificado",
@@ -943,7 +943,7 @@
   {
    "id": "angry_jelly",
    "name": "Angry Jelly",
-   "nombre": "Medusa Furiosa",
+   "nombre": "Angry Jelly",
    "cat": "pet",
    "img": "img/planner/pet/angry_jelly.webp",
    "estado": "verificado",
@@ -955,7 +955,7 @@
   {
    "id": "wall_wrecker",
    "name": "Wall Wrecker",
-   "nombre": "Destructor de Muros",
+   "nombre": "Destrozamuros",
    "cat": "siege",
    "img": "img/planner/siege/wall_wrecker.webp",
    "estado": "verificado",
@@ -967,7 +967,7 @@
   {
    "id": "battle_blimp",
    "name": "Battle Blimp",
-   "nombre": "Dirigible de Batalla",
+   "nombre": "Dirigible bélico",
    "cat": "siege",
    "img": "img/planner/siege/battle_blimp.webp",
    "estado": "verificado",
@@ -979,7 +979,7 @@
   {
    "id": "stone_slammer",
    "name": "Stone Slammer",
-   "nombre": "Lanzapiedras",
+   "nombre": "Arrojapiedras",
    "cat": "siege",
    "img": "img/planner/siege/stone_slammer.webp",
    "estado": "verificado",
@@ -991,7 +991,7 @@
   {
    "id": "siege_barracks",
    "name": "Siege Barracks",
-   "nombre": "Cuartel de Asedio",
+   "nombre": "Cuartel de asedio",
    "cat": "siege",
    "img": "img/planner/siege/siege_barracks.webp",
    "estado": "verificado",
@@ -1027,7 +1027,7 @@
   {
    "id": "battle_drill",
    "name": "Battle Drill",
-   "nombre": "Taladro de Batalla",
+   "nombre": "Excavadora de batalla",
    "cat": "siege",
    "img": "img/planner/siege/battle_drill.webp",
    "estado": "verificado",
@@ -1039,7 +1039,7 @@
   {
    "id": "sky_wagon",
    "name": "Sky Wagon",
-   "nombre": "Carro Celeste",
+   "nombre": "Sky Wagon",
    "cat": "siege",
    "img": "img/planner/siege/sky_wagon.webp",
    "estado": "verificado",
@@ -1051,7 +1051,7 @@
   {
    "id": "apprentice_warden",
    "name": "Apprentice Warden",
-   "nombre": "Centinela Aprendiz",
+   "nombre": "Centinela aprendiz",
    "cat": "troop",
    "img": "img/planner/troop/apprentice_warden.webp",
    "estado": "verificado",
@@ -1063,7 +1063,7 @@
   {
    "id": "furnace",
    "name": "Furnace",
-   "nombre": "Horno",
+   "nombre": "Furnace",
    "cat": "troop",
    "img": "img/planner/troop/furnace.webp",
    "estado": "verificado",
