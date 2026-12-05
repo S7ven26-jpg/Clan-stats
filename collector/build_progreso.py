@@ -10,7 +10,10 @@ for f in sorted(glob.glob(os.path.join(SRC, "data/home/*/*.json"))):
     if folder not in KIND or not isinstance(d.get("dataId"), int):
         continue
     k = KIND[folder]; it = {"id": d["id"], "n": d["name"], "k": k}
-    L = d.get("levels") or []
+    L = []   # solo la serie principal de niveles: fuera las supercargas (vienen al final, reiniciando en 1)
+    for l in d.get("levels") or []:
+        if "supercharge" in l or (L and l.get("level", 0) <= L[-1].get("level", 0)): break
+        L.append(l)
     if k in "bwtg":
         it["lv"] = [[l["level"], l.get("townHallRequired") or 0, secs(l.get("buildTime"))] for l in L]
         it["c"] = {str(a["townHallLevel"]): a.get("count", 0) for a in d.get("availablePerTownHall") or []}
@@ -53,3 +56,62 @@ for it in out["items"].values():
 missing = sorted({it["n"] for it in out["items"].values() if it["es"] == it["n"] and it["k"] != "e"})
 print("sin traducir:", missing)
 json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+
+# ---- TH19: niveles maximos de las notas oficiales (Clash of Titans). Supercell no publico los tiempos:
+#      cada nivel nuevo se estima con el tiempo del ultimo nivel conocido y se marca "est". ----
+TH19 = {"Barbarian":14,"Archer":15,"Giant":15,"Goblin":11,"Wall Breaker":15,"Balloon":14,"Wizard":15,"Healer":12,"Dragon":14,"P.E.K.K.A":14,"Baby Dragon":13,"Miner":13,"Electro Dragon":10,"Yeti":9,"Dragon Rider":7,"Electro Titan":6,"Root Rider":5,"Thrower":5,"Meteor Golem":4,
+ "Minion":15,"Hog Rider":16,"Valkyrie":13,"Golem":16,"Witch":9,"Lava Hound":9,"Bowler":11,"Headhunter":5,"Druid":7,"Ruin Witch":5,"Flame Flinger":6,
+ "Healing Spell":13,"Lightning Spell":14,"Totem Spell":5,"Poison Spell":13,"Haste Spell":8,"Bat Spell":9,"Angry Jelly":15,"Smasher":10,
+ "Clan Castle":15,"Laboratory":17,"Hero Hall":13,"Gold Storage":20,"Elixir Storage":20,"Dark Elixir Storage":14,"Gold Mine":18,"Elixir Collector":18,"Dark Elixir Drill":12,
+ "Air Defense":17,"Hidden Tesla":18,"X-Bow":14,"Multi-Archer Tower":5,"Multi-Gear Tower":4,"Ricochet Cannon":5,"Builder's Hut":9,"Air Bomb":14,"Skeleton Trap":6,"Spring Trap":14,"Wall":20}
+HEROCAP19 = {"barbarianKing":115,"archerQueen":115,"minionPrince":100,"grandWarden":90,"royalChampion":60,"dragonDuke":30}
+byname = {it["n"]: it for it in out["items"].values()}
+faltan = [n for n in TH19 if n not in byname]
+for n, mx in TH19.items():
+    it = byname.get(n)
+    if not it: continue
+    last = it["lv"][-1]
+    req = 19
+    for L in range(last[0] + 1, mx + 1):
+        it["lv"].append([L, req, last[2]] + last[3:]); it["est"] = 1
+    if "c" in it and it["c"]:
+        c18 = it["c"].get("18", 0); it["c"]["19"] = c18 + (25 if n == "Wall" else 0)
+        if "cm" in it and "18" in it["cm"]: it["cm"]["19"] = it["cm"]["18"]
+for it in out["items"].values():   # conteos TH19 para el resto de edificios
+    if it.get("c") and "19" not in it["c"] and "18" in it["c"]: it["c"]["19"] = it["c"]["18"]
+    if it.get("cm") and "19" not in it["cm"] and "18" in it["cm"]: it["cm"]["19"] = it["cm"]["18"]
+    if it["k"] == "h":
+        key = it["n"].lower().replace(" k", "K").replace(" q", "Q").replace(" p", "P").replace(" w", "W").replace(" c", "C").replace(" d", "D")
+        last = it["lv"][-1]
+        for L in range(last[0] + 1, HEROCAP19.get(key, 0) + 1):
+            it["lv"].append([L, 13, last[2]]); it["est"] = 1
+out["hero_hall"].append([13, 19, HEROCAP19])
+out["blacksmith"].append([out["blacksmith"][-1][0], 19, out["blacksmith"][-1][2]])
+out["max_th"] = 19; out["th19_estimado"] = True
+out["th19_sin_datos"] = ["Spiky Tower", "Firecracker Tower", "Guardian Shrine", "Squad Barracks", "Heroic Spell"]
+print("TH19 no encontrados:", faltan)
+json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
+
+# ---- Tiempos actuales de la guia de BDLegends (TH11-TH19, actualizada tras la llegada de TH19):
+#      reemplazan los de la base de datos, que es anterior a la rebaja de tiempos de TH18 y no trae TH19 ----
+if len(sys.argv) > 4:
+    T = json.load(open(sys.argv[4], encoding="utf-8"))["tiempos"]
+    byname = {it["n"]: it for it in out["items"].values()}
+    hit = nohit = 0; sin = set()
+    for key, v in T.items():
+        n, L = key.rsplit("|", 1); L = int(L)
+        it = byname.get(n) or byname.get(n + " Spell")
+        if not it: sin.add(n); continue
+        row = next((l for l in it["lv"] if l[0] == L), None)
+        if not row or it["k"] in "we": nohit += 1; continue
+        row[2] = v; hit += 1
+        if L == max(l[0] for l in it["lv"]) and it.get("est"): pass
+    # niveles de TH19 que la guia confirma dejan de ser estimados
+    for it in out["items"].values():
+        if it.get("est") and all(f"{it['n'].replace(' Spell','')}|{l[0]}" in T or f"{it['n']}|{l[0]}" in T for l in it["lv"] if l[1] >= (13 if it["k"] == "h" else 19)):
+            it.pop("est")
+    out["fuente_tiempos"] = "BDLegends Upgrade Guides (12/3/26) + chiefpansancolt/clash-of-clans-data"
+    out["th19_estimado"] = any(it.get("est") for it in out["items"].values())
+    out["sin_datos"] = sorted(sin)
+    print("tiempos de la guia aplicados:", hit, "· sin nivel:", nohit, "· no estan en la base:", sorted(sin), "· quedan estimados:", [it["n"] for it in out["items"].values() if it.get("est")])
+    json.dump(out, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
