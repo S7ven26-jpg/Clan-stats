@@ -133,8 +133,8 @@
  "opponent": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -148,7 +148,15 @@
     "name": "Portgas D Ace",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#8GVLQUGL2",
