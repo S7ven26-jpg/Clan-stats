@@ -8,15 +8,23 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 4,
+  "destruction": 12.0,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#Y8R29YLCC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
@@ -100,7 +108,15 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#2L222P2GU",
+      "stars": 1,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
@@ -121,8 +137,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -192,7 +208,15 @@
     "name": "putra",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#9YLLQPGL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#2L222P2GU",

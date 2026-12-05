@@ -74,7 +74,7 @@
    "trophies": 873,
    "bb_trophies": 3935,
    "rank": 1,
-   "donations": 140,
+   "donations": 142,
    "received": 516,
    "league": "Unranked"
   },
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 233,
-   "trophies": 806,
+   "trophies": 814,
    "bb_trophies": 4791,
    "rank": 2,
    "donations": 284,
@@ -100,8 +100,8 @@
    "trophies": 608,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 875,
-   "received": 1183,
+   "donations": 1227,
+   "received": 1272,
    "league": "Titan League I"
   },
   {
@@ -113,8 +113,8 @@
    "trophies": 477,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1590,
-   "received": 208,
+   "donations": 1734,
+   "received": 295,
    "league": "Unranked"
   },
   {
@@ -127,7 +127,7 @@
    "bb_trophies": 3411,
    "rank": 5,
    "donations": 332,
-   "received": 0,
+   "received": 55,
    "league": "Unranked"
   },
   {
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 173,
+   "trophies": 213,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 85,
@@ -213,7 +213,7 @@
    "name": "martin",
    "role": "admin",
    "th": 16,
-   "exp": 152,
+   "exp": 153,
    "trophies": 401,
    "bb_trophies": 2470,
    "rank": 12,
@@ -295,8 +295,8 @@
    "trophies": 334,
    "bb_trophies": 3407,
    "rank": 18,
-   "donations": 1015,
-   "received": 798,
+   "donations": 1065,
+   "received": 901,
    "league": "Unranked"
   },
   {
@@ -308,8 +308,8 @@
    "trophies": 198,
    "bb_trophies": 3445,
    "rank": 19,
-   "donations": 754,
-   "received": 1245,
+   "donations": 854,
+   "received": 1328,
    "league": "Unranked"
   },
   {
@@ -391,6 +391,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GG2GGQ80V",
+   "name": "8A3",
+   "role": "member",
+   "th": 13,
+   "exp": 101,
+   "trophies": 334,
+   "bb_trophies": 2107,
+   "rank": 26,
+   "donations": 0,
+   "received": 231,
+   "league": "Unranked"
+  },
+  {
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
    "role": "admin",
@@ -398,19 +411,6 @@
    "exp": 136,
    "trophies": 262,
    "bb_trophies": 2470,
-   "rank": 26,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GG2GGQ80V",
-   "name": "8A3",
-   "role": "member",
-   "th": 13,
-   "exp": 101,
-   "trophies": 26,
-   "bb_trophies": 2107,
    "rank": 27,
    "donations": 0,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-05T18:45:32Z"
+ "fetched": "2026-12-05T22:42:00Z"
 }

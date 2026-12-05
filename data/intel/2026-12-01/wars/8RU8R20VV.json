@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 6,
-  "destruction": 13.33,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -79,7 +79,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#GRL8UPLPV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
