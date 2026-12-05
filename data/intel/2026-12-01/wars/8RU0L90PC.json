@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 6,
-  "destruction": 13.33,
+  "stars": 16,
+  "destruction": 39.0,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -59,14 +59,30 @@
     "name": "Pushpit",
     "th": 15,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#PG920QVQG",
+      "stars": 2,
+      "destruction": 76,
+      "duration": 70
+     }
+    ]
    },
    {
     "tag": "#9Q2J2080U",
     "name": "shashank singh",
     "th": 14,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#GJCR98R0R",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#8YJ892RC0",
@@ -95,14 +111,30 @@
     "name": "Shashank singh2",
     "th": 14,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#YVLV9YJLP",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 76
+     }
+    ]
    },
    {
     "tag": "#GCGLJ2RYP",
     "name": "Warrior",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#QJGGQVPPG",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 61
+     }
+    ]
    },
    {
     "tag": "#8QQVYVLQY",
@@ -123,7 +155,15 @@
     "name": "Deepak",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#GRL8UPLPV",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 63
+     }
+    ]
    },
    {
     "tag": "#2PY0Q8P92",
@@ -137,8 +177,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 23,
-  "destruction": 51.87,
+  "stars": 37,
+  "destruction": 83.53,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -182,7 +222,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#LRVLU9P89",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -219,14 +267,30 @@
     "name": "Анжи сила",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#8R8R8V8PJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
     "name": "Ганц",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#Y0U9CJ0UG",
@@ -285,7 +349,15 @@
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#JP2ULGP2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
@@ -307,7 +379,15 @@
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#PPPUY8CR2",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 119
+     }
+    ]
    }
   ]
  }

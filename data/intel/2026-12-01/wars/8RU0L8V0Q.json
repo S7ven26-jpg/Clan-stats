@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 26,
-  "destruction": 71.93,
+  "stars": 28,
+  "destruction": 76.47,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -105,7 +105,15 @@
     "name": "Rahul",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#QP0U0PCRV",
+      "stars": 2,
+      "destruction": 68,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#2QPVYVL8P",

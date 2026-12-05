@@ -177,8 +177,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 16,
-  "destruction": 38.33,
+  "stars": 22,
+  "destruction": 51.67,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -214,7 +214,15 @@
     "name": "Blut Phil",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#PCR0GL28",
@@ -279,7 +287,15 @@
     "name": "RainerWingla",
     "th": 19,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#Q9LGCJRPY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 94
+     }
+    ]
    },
    {
     "tag": "#QYQ9LVYVR",
