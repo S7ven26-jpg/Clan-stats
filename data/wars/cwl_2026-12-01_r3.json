@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 4,
-  "destruction": 12.87,
+  "stars": 7,
+  "destruction": 19.53,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -120,7 +120,15 @@
     "name": "pipemono",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#QYQ9LVYVR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 155
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -141,8 +149,8 @@
  "opponent": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 9,
-  "destruction": 20.0,
+  "stars": 11,
+  "destruction": 25.27,
   "members": [
    {
     "tag": "#QLUPYJ02",
@@ -213,7 +221,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",

@@ -125,13 +125,6 @@
   "destruction": 0,
   "members": [
    {
-    "tag": "#QLUPYJ02",
-    "name": "andreas",
-    "th": 19,
-    "pos": 7,
-    "attacks": []
-   },
-   {
     "tag": "#QU8G9V8V",
     "name": "Portgas D Ace",
     "th": 19,
@@ -195,10 +188,10 @@
     "attacks": []
    },
    {
-    "tag": "#QVYCQ89CP",
-    "name": "RainerWingla",
-    "th": 19,
-    "pos": 14,
+    "tag": "#YVV9VRGQ2",
+    "name": "Dein Vater 2.0",
+    "th": 18,
+    "pos": 20,
     "attacks": []
    },
    {
@@ -220,6 +213,13 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#UGRC8JUY",
+    "name": "LUCAS",
+    "th": 19,
+    "pos": 18,
     "attacks": []
    },
    {

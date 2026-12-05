@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 4,
-  "destruction": 11.13,
+  "stars": 7,
+  "destruction": 17.8,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -116,7 +116,15 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#R9CG2P8R8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
