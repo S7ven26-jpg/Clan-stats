@@ -185,8 +185,8 @@
  "b": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 33,
-  "destruction": 73.33,
+  "stars": 36,
+  "destruction": 80.0,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -253,7 +253,15 @@
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#P098VU2CG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#Y0QCR9LQY",
