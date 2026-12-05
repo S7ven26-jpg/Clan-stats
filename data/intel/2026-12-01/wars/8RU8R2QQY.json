@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RU8R2QQY",
  "round": 4,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-05T19:56:43Z",
  "end": "2026-12-06T19:56:43Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 30,
+  "destruction": 66.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#8R8R8V8PJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
@@ -30,7 +38,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#PPPUY8CR2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -44,21 +60,45 @@
     "name": "boboss",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#LV0VR88U2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",
     "name": "JTMinimax",
     "th": 19,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#JP2ULGP2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 72
+     }
+    ]
    },
    {
     "tag": "#229QV2YQR",
     "name": "Robin",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 74
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -86,35 +126,75 @@
     "name": "Thierry 4",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#LRVLU9P89",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 100
+     }
+    ]
    },
    {
     "tag": "#29PUU9LVP",
     "name": "Bastiaan",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 85
+     }
+    ]
    },
    {
     "tag": "#2U9VU2L2L",
     "name": "CL0WN",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#LC2Q0CG8L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#Y9L2Y8CJ",
     "name": "joeri",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#2V9GYUJPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
     "name": "DeBrugH",
     "th": 19,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 75
+     }
+    ]
    }
   ]
  },

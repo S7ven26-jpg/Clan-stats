@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 220731,
+ "total_loot": 235363,
  "raids_completed": 3,
- "total_attacks": 60,
- "districts_destroyed": 23,
+ "total_attacks": 66,
+ "districts_destroyed": 26,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -105,6 +105,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 20976
+  },
+  {
+   "tag": "#GG2GGQ80V",
+   "name": "8A3",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 14632
   }
  ]
 }

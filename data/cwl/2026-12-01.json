@@ -194,7 +194,11 @@
   "#8RU8R20VV": "ours",
   "#8RU8R2PUC": "other",
   "#8RU8R2L92": "other",
-  "#8RU8R2QQY": "other"
+  "#8RU8R2QQY": "other",
+  "#8RUPUV09R": "ours",
+  "#8RUPUV8U9": "other",
+  "#8RUPUV2QV": "other",
+  "#8RUPUVP8Q": "other"
  },
  "lineups": {
   "1": {
@@ -815,7 +819,7 @@
   "4": {
    "round": 4,
    "war_tag": "#8RU8R20VV",
-   "state": "preparation",
+   "state": "inWar",
    "start": "2026-12-05T19:56:39Z",
    "end": "2026-12-06T19:56:39Z",
    "team_size": 15,
@@ -962,7 +966,7 @@
      {
       "tag": "#PCP9882V0",
       "name": "Анжи сила",
-      "th": 18,
+      "th": 19,
       "pos": 9
      },
      {
@@ -1015,9 +1019,214 @@
      }
     ]
    },
-   "captured": "2026-12-04T20:04:18Z"
+   "captured": "2026-12-05T20:45:05Z"
+  },
+  "5": {
+   "round": 5,
+   "war_tag": "#8RUPUV09R",
+   "state": "preparation",
+   "start": "2026-12-06T20:10:38Z",
+   "end": "2026-12-07T20:10:38Z",
+   "team_size": 15,
+   "ours": {
+    "tag": "#2RP29GPCG",
+    "name": "Arepa con queso",
+    "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
+    "level": 14,
+    "members": [
+     {
+      "tag": "#P0YRJCV",
+      "name": "S7ven26",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#2U8JYG9V8",
+      "name": "kevin daniel",
+      "th": 19,
+      "pos": 2
+     },
+     {
+      "tag": "#PVJJGC8GY",
+      "name": "D1ZZZoe",
+      "th": 19,
+      "pos": 3
+     },
+     {
+      "tag": "#8CQQG8J88",
+      "name": "ZOM3R",
+      "th": 18,
+      "pos": 4
+     },
+     {
+      "tag": "#8LR9GY8V9",
+      "name": "Andrewx0202",
+      "th": 18,
+      "pos": 5
+     },
+     {
+      "tag": "#GCG2PYY2R",
+      "name": "Greeyhawk",
+      "th": 18,
+      "pos": 6
+     },
+     {
+      "tag": "#R2C8PUVQJ",
+      "name": "8A",
+      "th": 18,
+      "pos": 7
+     },
+     {
+      "tag": "#QUC2L8QRP",
+      "name": "pipemono",
+      "th": 17,
+      "pos": 8
+     },
+     {
+      "tag": "#QRUR00J0P",
+      "name": "lucas",
+      "th": 17,
+      "pos": 9
+     },
+     {
+      "tag": "#QCPVC0GU0",
+      "name": "Abusamadres",
+      "th": 17,
+      "pos": 10
+     },
+     {
+      "tag": "#Y8UQPVYQ",
+      "name": "Mucio_Avepa",
+      "th": 17,
+      "pos": 11
+     },
+     {
+      "tag": "#GLVJLU020",
+      "name": "×{•KAISER•}×",
+      "th": 17,
+      "pos": 12
+     },
+     {
+      "tag": "#GVYPV8PJG",
+      "name": "lamb",
+      "th": 17,
+      "pos": 13
+     },
+     {
+      "tag": "#Q9LGCJRPY",
+      "name": "lucas 2",
+      "th": 19,
+      "pos": 18
+     },
+     {
+      "tag": "#LCUVG0202",
+      "name": "JTRC",
+      "th": 18,
+      "pos": 20
+     }
+    ]
+   },
+   "opp": {
+    "tag": "#QR280929",
+    "name": "THE SECOND FORT",
+    "badge": "https://api-assets.clashofclans.com/badges/512/75v1HLGKU1Bx2TKBurUBaOTr3ZRomP49Pzf0ZQ6w3do.png",
+    "level": 17,
+    "members": [
+     {
+      "tag": "#2V00CPY8C",
+      "name": "NitYam",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#8QV9LVP0R",
+      "name": "Rahul",
+      "th": 19,
+      "pos": 4
+     },
+     {
+      "tag": "#2VJ09YRR9",
+      "name": "Bagdadi",
+      "th": 18,
+      "pos": 5
+     },
+     {
+      "tag": "#2QPVYVL8P",
+      "name": "Slim Nashedi",
+      "th": 18,
+      "pos": 7
+     },
+     {
+      "tag": "#2VL0YQCRR",
+      "name": "baba ji",
+      "th": 17,
+      "pos": 8
+     },
+     {
+      "tag": "#9YLLQPGL2",
+      "name": "DANGEROUS ATIF",
+      "th": 17,
+      "pos": 9
+     },
+     {
+      "tag": "#9UP8JCCLV",
+      "name": "APJ INDIA 1947",
+      "th": 17,
+      "pos": 10
+     },
+     {
+      "tag": "#YL90PPGY8",
+      "name": "$idhu",
+      "th": 17,
+      "pos": 11
+     },
+     {
+      "tag": "#GG8YP8QQ8",
+      "name": "sopho",
+      "th": 18,
+      "pos": 14
+     },
+     {
+      "tag": "#P098VU2CG",
+      "name": "SWASTIK",
+      "th": 17,
+      "pos": 16
+     },
+     {
+      "tag": "#Q8L9VPU9L",
+      "name": "King Zurich",
+      "th": 17,
+      "pos": 17
+     },
+     {
+      "tag": "#8CY92PLPG",
+      "name": "Abhoy",
+      "th": 16,
+      "pos": 19
+     },
+     {
+      "tag": "#9LVV282LG",
+      "name": "प्रणव",
+      "th": 16,
+      "pos": 20
+     },
+     {
+      "tag": "#L0VG88LC0",
+      "name": "SATAN",
+      "th": 16,
+      "pos": 21
+     },
+     {
+      "tag": "#8UR8GYVPQ",
+      "name": "ghost",
+      "th": 15,
+      "pos": 23
+     }
+    ]
+   },
+   "captured": "2026-12-05T20:45:05Z"
   }
  },
- "rounds_published": 4,
+ "rounds_published": 5,
  "rounds_total": 7
 }

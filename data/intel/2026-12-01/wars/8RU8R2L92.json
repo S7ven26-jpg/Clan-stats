@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RU8R2L92",
  "round": 4,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-05T19:56:42Z",
  "end": "2026-12-06T19:56:42Z",
  "team_size": 15,
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 18,
+  "destruction": 47.73,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#YQU999U9",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
@@ -37,14 +45,30 @@
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#UGRC8JUY",
+      "stars": 2,
+      "destruction": 64,
+      "duration": 56
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#QYQ9LVYVR",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 166
+     }
+    ]
    },
    {
     "tag": "#Y0QCR9LQY",
@@ -58,35 +82,75 @@
     "name": "Eyyuup",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#GJUPLGPGR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     }
+    ]
    },
    {
     "tag": "#GQLQL8LJY",
     "name": "MAESTRO",
     "th": 16,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#P2QJUGJ0C",
+      "stars": 1,
+      "destruction": 56,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#G99L2YV0U",
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#P2LJJRVYU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#89U9982JV",
+      "stars": 2,
+      "destruction": 94,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#YY2YJ9LVP",
     "name": "ridvan67",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8GVLQUGL2",
+      "stars": 2,
+      "destruction": 52,
+      "duration": 70
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
@@ -100,7 +164,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#PCR0GL28",
+      "stars": 1,
+      "destruction": 81,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",

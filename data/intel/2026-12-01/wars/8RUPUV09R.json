@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RUPUV09R",
+ "round": 5,
+ "state": "preparation",
+ "start": "2026-12-06T20:10:38Z",
+ "end": "2026-12-07T20:10:38Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#Q9LGCJRPY",
+    "name": "lucas 2",
+    "th": 19,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#Y8UQPVYQ",
+    "name": "Mucio_Avepa",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8CQQG8J88",
+    "name": "ZOM3R",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GVYPV8PJG",
+    "name": "lamb",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#PVJJGC8GY",
+    "name": "D1ZZZoe",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#QR280929",
+  "name": "THE SECOND FORT",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#L0VG88LC0",
+    "name": "SATAN",
+    "th": 16,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#9YLLQPGL2",
+    "name": "DANGEROUS ATIF",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#2V00CPY8C",
+    "name": "NitYam",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#9UP8JCCLV",
+    "name": "APJ INDIA 1947",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#8CY92PLPG",
+    "name": "Abhoy",
+    "th": 16,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#2VJ09YRR9",
+    "name": "Bagdadi",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8L9VPU9L",
+    "name": "King Zurich",
+    "th": 17,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#8QV9LVP0R",
+    "name": "Rahul",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#2QPVYVL8P",
+    "name": "Slim Nashedi",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#9LVV282LG",
+    "name": "प्रणव",
+    "th": 16,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#YL90PPGY8",
+    "name": "$idhu",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#2VL0YQCRR",
+    "name": "baba ji",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#8UR8GYVPQ",
+    "name": "ghost",
+    "th": 15,
+    "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#GG8YP8QQ8",
+    "name": "sopho",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#P098VU2CG",
+    "name": "SWASTIK",
+    "th": 17,
+    "pos": 16,
+    "attacks": []
+   }
+  ]
+ }
+}

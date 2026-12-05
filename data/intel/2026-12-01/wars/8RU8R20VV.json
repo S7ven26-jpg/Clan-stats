@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RU8R20VV",
  "round": 4,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-05T19:56:39Z",
  "end": "2026-12-06T19:56:39Z",
  "team_size": 15,
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -93,7 +93,15 @@
     "name": "8A",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#PCP9882V0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -169,7 +177,7 @@
    {
     "tag": "#PCP9882V0",
     "name": "Анжи сила",
-    "th": 18,
+    "th": 19,
     "pos": 9,
     "attacks": []
    },
