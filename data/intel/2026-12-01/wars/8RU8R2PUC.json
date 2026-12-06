@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 8,
-  "destruction": 23.07,
+  "stars": 10,
+  "destruction": 28.07,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -146,7 +146,15 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#P82RQJU99",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 174
+     }
+    ]
    }
   ]
  },
