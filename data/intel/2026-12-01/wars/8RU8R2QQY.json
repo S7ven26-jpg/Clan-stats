@@ -241,15 +241,23 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 8,
-  "destruction": 22.4,
+  "stars": 23,
+  "destruction": 56.2,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
     "name": "ThAnOs",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#2889PC89C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#LC2Q0CG8L",
@@ -270,21 +278,45 @@
     "name": "HERO",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9JUCCVULC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    },
    {
     "tag": "#2V9GYUJPG",
     "name": "prince..:-)",
     "th": 15,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 1,
+      "destruction": 46,
+      "duration": 86
+     }
+    ]
    },
    {
     "tag": "#8R8R8V8PJ",
     "name": "Pushpit",
     "th": 15,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#2CVRRP8QJ",
+      "stars": 2,
+      "destruction": 73,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#9Q2J2080U",
@@ -328,14 +360,30 @@
     "name": "Shashank singh2",
     "th": 14,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#29PUU9LVP",
+      "stars": 2,
+      "destruction": 61,
+      "duration": 68
+     }
+    ]
    },
    {
     "tag": "#GCGLJ2RYP",
     "name": "Warrior",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#YPUULCPP0",
+      "stars": 2,
+      "destruction": 58,
+      "duration": 60
+     }
+    ]
    },
    {
     "tag": "#8QQVYVLQY",
@@ -349,7 +397,15 @@
     "name": "paul warkar",
     "th": 14,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#229QV2YQR",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 61
+     }
+    ]
    },
    {
     "tag": "#8VJ9YL029",
