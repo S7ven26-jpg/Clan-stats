@@ -129,8 +129,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -151,7 +151,15 @@
     "name": "IPMAN 7",
     "th": 19,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#20RYR8Q9Y",
@@ -186,7 +194,15 @@
     "name": "Princess⚪Kanaya",
     "th": 19,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#Y2J9V2JQR",
@@ -221,7 +237,15 @@
     "name": "Batosai",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#L2PYJQQG2",

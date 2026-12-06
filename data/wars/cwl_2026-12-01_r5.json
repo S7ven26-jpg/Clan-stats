@@ -149,8 +149,8 @@
  "opponent": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 2,
+  "destruction": 5.6,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -164,7 +164,15 @@
     "name": "DANGEROUS ATIF",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#QUC2L8QRP",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#2V00CPY8C",
