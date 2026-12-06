@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 18,
-  "destruction": 47.27,
+  "stars": 23,
+  "destruction": 62.2,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -31,7 +31,15 @@
     "name": "DANGEROUS ATIF",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8CYRR0JG0",
+      "stars": 2,
+      "destruction": 67,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#2V00CPY8C",
@@ -126,14 +134,30 @@
     "name": "$idhu",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#VL8CV98Y",
+      "stars": 1,
+      "destruction": 67,
+      "duration": 109
+     }
+    ]
    },
    {
     "tag": "#2VL0YQCRR",
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9JVJ0G0JU",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 162
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",
@@ -185,15 +209,23 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 22,
-  "destruction": 53.0,
+  "stars": 43,
+  "destruction": 99.67,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#2QPVYVL8P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -260,14 +292,30 @@
     "name": "Kwei Cheng",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#8QV9LVP0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 72
+     }
+    ]
    },
    {
     "tag": "#VL8CV98Y",
     "name": "FIRMAN FLN",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#YL90PPGY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
+     }
+    ]
    },
    {
     "tag": "#RV9PQQ9V",
@@ -289,7 +337,15 @@
     "name": "Tukang Suntik",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#GG8YP8QQ8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 111
+     }
+    ]
    },
    {
     "tag": "#8CYRR0JG0",
@@ -326,7 +382,15 @@
     "name": "Nicky Shinten",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#8CY92PLPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#VL9PLJGC",
@@ -348,14 +412,30 @@
     "name": "Najma",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#9UP8JCCLV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 86
+     }
+    ]
    },
    {
     "tag": "#9JVJ0G0JU",
     "name": "WEWE GOMBEL",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 80
+     }
+    ]
    }
   ]
  }

@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 33,
-  "destruction": 77.4,
+  "stars": 36,
+  "destruction": 84.07,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -102,7 +102,15 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#9RRL9GP8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",

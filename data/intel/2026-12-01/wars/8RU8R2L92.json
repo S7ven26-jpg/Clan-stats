@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 29,
-  "destruction": 71.8,
+  "stars": 32,
+  "destruction": 78.47,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -31,7 +31,15 @@
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#YVV9VRGQ2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#8CVQPY0L8",
