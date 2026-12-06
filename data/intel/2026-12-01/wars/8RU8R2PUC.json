@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 10,
-  "destruction": 28.07,
+  "stars": 15,
+  "destruction": 40.6,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -45,7 +45,15 @@
     "name": "APJ INDIA 1947",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#L2PYJQQG2",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 167
+     }
+    ]
    },
    {
     "tag": "#8CY92PLPG",
@@ -74,7 +82,15 @@
     "name": "King Zurich",
     "th": 17,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#RV9PQQ9V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#8QV9LVP0R",

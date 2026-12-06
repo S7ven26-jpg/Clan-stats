@@ -209,8 +209,8 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 8,
+  "destruction": 22.4,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -259,7 +259,15 @@
     "name": "shashank singh",
     "th": 14,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#PYYR2V90",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 85
+     }
+    ]
    },
    {
     "tag": "#8YJ892RC0",
@@ -316,14 +324,30 @@
     "name": "Deepak",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#LJR0JR9UG",
+      "stars": 2,
+      "destruction": 63,
+      "duration": 39
+     }
+    ]
    },
    {
     "tag": "#2PY0Q8P92",
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#2Y2LYLVJG",
+      "stars": 1,
+      "destruction": 95,
+      "duration": 149
+     }
+    ]
    }
   ]
  }
