@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 25,
-  "destruction": 58.2,
+  "stars": 31,
+  "destruction": 71.53,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -79,7 +79,15 @@
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#8PJCUJJC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 145
+     }
+    ]
    },
    {
     "tag": "#GCG2PYY2R",
@@ -130,7 +138,15 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#L00CGUVGY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -197,8 +213,8 @@
  "opponent": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 18,
-  "destruction": 40.0,
+  "stars": 20,
+  "destruction": 46.6,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -264,7 +280,15 @@
     "name": "R_o_m_a`",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8LR9GY8V9",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#PCP9882V0",

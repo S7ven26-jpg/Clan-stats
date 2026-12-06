@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89000,
- "bb_points": 29096,
+ "bb_points": 29110,
  "capital_points": 2844,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -74,7 +74,7 @@
    "trophies": 901,
    "bb_trophies": 3935,
    "rank": 1,
-   "donations": 231,
+   "donations": 234,
    "received": 516,
    "league": "Unranked"
   },
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 177,
-   "trophies": 477,
+   "trophies": 485,
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 1853,
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 213,
+   "trophies": 222,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 85,
@@ -161,7 +161,7 @@
    "name": "Greeyhawk",
    "role": "coLeader",
    "th": 18,
-   "exp": 176,
+   "exp": 177,
    "trophies": 0,
    "bb_trophies": 3016,
    "rank": 8,
@@ -188,7 +188,7 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 491,
+   "trophies": 505,
    "bb_trophies": 3859,
    "rank": 10,
    "donations": 0,
@@ -231,7 +231,7 @@
    "bb_trophies": 2884,
    "rank": 13,
    "donations": 15,
-   "received": 0,
+   "received": 59,
    "league": "Unranked"
   },
   {
@@ -292,10 +292,10 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 334,
-   "bb_trophies": 3407,
+   "trophies": 342,
+   "bb_trophies": 3438,
    "rank": 18,
-   "donations": 1065,
+   "donations": 1155,
    "received": 901,
    "league": "Unranked"
   },
@@ -304,12 +304,12 @@
    "name": "JTRC",
    "role": "member",
    "th": 18,
-   "exp": 184,
+   "exp": 185,
    "trophies": 198,
-   "bb_trophies": 3445,
+   "bb_trophies": 3440,
    "rank": 19,
-   "donations": 854,
-   "received": 1328,
+   "donations": 873,
+   "received": 1381,
    "league": "Unranked"
   },
   {
@@ -357,7 +357,7 @@
    "role": "member",
    "th": 16,
    "exp": 118,
-   "trophies": 312,
+   "trophies": 432,
    "bb_trophies": 2146,
    "rank": 23,
    "donations": 2,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-06T09:30:59Z"
+ "fetched": "2026-12-06T13:44:43Z"
 }
