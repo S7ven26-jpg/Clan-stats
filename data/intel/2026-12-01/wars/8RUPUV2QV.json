@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUPUV2QV",
  "round": 5,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-06T20:10:41Z",
  "end": "2026-12-07T20:10:41Z",
  "team_size": 15,
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -72,7 +72,15 @@
     "name": "SAHIL GEN3",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#20RYR8Q9Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#P08Y2JQV8",

@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RUQ8YUVV",
+ "round": 6,
+ "state": "preparation",
+ "start": "2026-12-07T20:48:48Z",
+ "end": "2026-12-08T20:48:48Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#2CUC0GU29",
+  "name": "LİDERLER",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#LJ02YLY9",
+    "name": "AmIMad",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#G2GLLLC9P",
+    "name": "sorrybro",
+    "th": 17,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#R2JYYUUJ9",
+    "name": "TÜĞBAA",
+    "th": 16,
+    "pos": 26,
+    "attacks": []
+   },
+   {
+    "tag": "#22UV8GVLR",
+    "name": "Bilge Kağan",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#LL8L09RY2",
+    "name": "ßavikk",
+    "th": 15,
+    "pos": 30,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0QCR9LQY",
+    "name": "☠️JØ₭ɆⱤ☠️",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#LY88VY8QQ",
+    "name": "Eyyuup",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#G99L2YV0U",
+    "name": "donor",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8VJPLYCYQ",
+    "name": "aslan__",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#R9CG2P8R8",
+    "name": "karizmatik",
+    "th": 16,
+    "pos": 27,
+    "attacks": []
+   },
+   {
+    "tag": "#YY2YJ9LVP",
+    "name": "ridvan67",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#PQRCYQYV9",
+    "name": "Tolgahan",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9JYGUJ99",
+    "name": "♟C҉A҉V҉R҉E҉S҉҉",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QP0U0PCRV",
+    "name": "SoYuTcA",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#YGV8URV9P",
+    "name": "YUSUF EMİR",
+    "th": 18,
+    "pos": 8,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#29LCLGYU9",
+  "name": "LINGKAR TIMUR",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#8QUGL2Q2P",
+    "name": "Dukun Cabul",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#P82RQJU99",
+    "name": "♥ Dilla_96 ♥",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Y8R29YLCC",
+    "name": "IPMAN 7",
+    "th": 19,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#20RYR8Q9Y",
+    "name": "Miqo",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#R0VLY0L0",
+    "name": "Ferdy™",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#CVVUJCUU",
+    "name": "Kwei Cheng",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#VL8CV98Y",
+    "name": "FIRMAN FLN",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#RV9PQQ9V",
+    "name": "Princess⚪Kanaya",
+    "th": 19,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#Y2J9V2JQR",
+    "name": "Tukang Suntik",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#8CYRR0JG0",
+    "name": "putra",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2L222P2GU",
+    "name": "doeloer dewe",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#QQPUYJQGY",
+    "name": "Nicky Shinten",
+    "th": 18,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#VL9PLJGC",
+    "name": "Batosai",
+    "th": 19,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#L2PYJQQG2",
+    "name": "Najma",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#9JVJ0G0JU",
+    "name": "WEWE GOMBEL",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   }
+  ]
+ }
+}
