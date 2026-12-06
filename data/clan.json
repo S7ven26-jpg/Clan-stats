@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 901,
+   "trophies": 923,
    "bb_trophies": 3935,
    "rank": 1,
    "donations": 234,
@@ -113,7 +113,7 @@
    "trophies": 485,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1853,
+   "donations": 1941,
    "received": 295,
    "league": "Unranked"
   },
@@ -123,7 +123,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 826,
+   "trophies": 839,
    "bb_trophies": 3411,
    "rank": 5,
    "donations": 332,
@@ -152,7 +152,7 @@
    "trophies": 10,
    "bb_trophies": 3123,
    "rank": 7,
-   "donations": 140,
+   "donations": 195,
    "received": 115,
    "league": "Unranked"
   },
@@ -166,7 +166,7 @@
    "bb_trophies": 3016,
    "rank": 8,
    "donations": 93,
-   "received": 460,
+   "received": 603,
    "league": "Gold League II"
   },
   {
@@ -265,7 +265,7 @@
    "name": "ANGELTRE#",
    "role": "admin",
    "th": 16,
-   "exp": 166,
+   "exp": 167,
    "trophies": 0,
    "bb_trophies": 2793,
    "rank": 16,
@@ -357,7 +357,7 @@
    "role": "member",
    "th": 16,
    "exp": 118,
-   "trophies": 432,
+   "trophies": 512,
    "bb_trophies": 2146,
    "rank": 23,
    "donations": 2,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-06T13:44:43Z"
+ "fetched": "2026-12-06T17:41:07Z"
 }

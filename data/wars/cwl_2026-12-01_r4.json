@@ -245,8 +245,8 @@
  "opponent": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 23,
-  "destruction": 53.27,
+  "stars": 26,
+  "destruction": 59.93,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -268,7 +268,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",

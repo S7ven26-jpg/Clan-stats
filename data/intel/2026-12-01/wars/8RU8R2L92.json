@@ -233,8 +233,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 23,
-  "destruction": 57.27,
+  "stars": 25,
+  "destruction": 63.07,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -307,7 +307,15 @@
     "name": "timoldi",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#YY2YJ9LVP",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#P2LJJRVYU",
