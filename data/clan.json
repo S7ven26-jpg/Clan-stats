@@ -71,10 +71,10 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 889,
+   "trophies": 901,
    "bb_trophies": 3935,
    "rank": 1,
-   "donations": 142,
+   "donations": 231,
    "received": 516,
    "league": "Unranked"
   },
@@ -87,8 +87,8 @@
    "trophies": 814,
    "bb_trophies": 4791,
    "rank": 2,
-   "donations": 284,
-   "received": 345,
+   "donations": 285,
+   "received": 434,
    "league": "Titan League I"
   },
   {
@@ -113,7 +113,7 @@
    "trophies": 477,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 1836,
+   "donations": 1853,
    "received": 295,
    "league": "Unranked"
   },
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 85,
-   "received": 288,
+   "received": 306,
    "league": "Unranked"
   },
   {
@@ -240,7 +240,7 @@
    "role": "admin",
    "th": 17,
    "exp": 181,
-   "trophies": 44,
+   "trophies": 61,
    "bb_trophies": 2996,
    "rank": 14,
    "donations": 0,
@@ -343,7 +343,7 @@
    "name": "J.ENP21",
    "role": "admin",
    "th": 15,
-   "exp": 142,
+   "exp": 143,
    "trophies": 0,
    "bb_trophies": 2557,
    "rank": 22,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-06T02:50:22Z"
+ "fetched": "2026-12-06T05:57:56Z"
 }
