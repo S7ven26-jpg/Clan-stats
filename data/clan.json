@@ -100,7 +100,7 @@
    "trophies": 608,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 1267,
+   "donations": 1352,
    "received": 1357,
    "league": "Titan League I"
   },
@@ -114,7 +114,7 @@
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 1941,
-   "received": 295,
+   "received": 380,
    "league": "Unranked"
   },
   {
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 85,
-   "received": 347,
+   "received": 364,
    "league": "Unranked"
   },
   {
@@ -175,10 +175,10 @@
    "role": "admin",
    "th": 17,
    "exp": 136,
-   "trophies": 517,
+   "trophies": 532,
    "bb_trophies": 1970,
    "rank": 9,
-   "donations": 7,
+   "donations": 24,
    "received": 517,
    "league": "Unranked"
   },
@@ -357,7 +357,7 @@
    "role": "member",
    "th": 16,
    "exp": 118,
-   "trophies": 512,
+   "trophies": 541,
    "bb_trophies": 2146,
    "rank": 23,
    "donations": 2,
@@ -394,9 +394,9 @@
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
    "role": "admin",
-   "th": 14,
+   "th": 15,
    "exp": 136,
-   "trophies": 350,
+   "trophies": 379,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-06T17:41:07Z"
+ "fetched": "2026-12-06T20:43:42Z"
 }

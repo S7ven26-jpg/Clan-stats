@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RUPUV8U9",
  "round": 5,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-06T20:10:40Z",
  "end": "2026-12-07T20:10:40Z",
  "team_size": 15,
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 13,
+  "destruction": 30.07,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#8JGCR880U",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
@@ -30,7 +38,15 @@
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#QRYJY0YJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
@@ -65,7 +81,15 @@
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8PJCUJJC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#8VJPLYCYQ",
@@ -79,7 +103,15 @@
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#QJGGQVPPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 124
+     }
+    ]
    },
    {
     "tag": "#YY2YJ9LVP",
@@ -100,7 +132,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#Q2LPP9908",
+      "stars": 2,
+      "destruction": 64,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",
@@ -183,7 +223,7 @@
    {
     "tag": "#Y0U9CJ0UG",
     "name": "Хищник",
-    "th": 18,
+    "th": 19,
     "pos": 11,
     "attacks": []
    },

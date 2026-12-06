@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUPUVP8Q",
  "round": 5,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-06T20:10:42Z",
  "end": "2026-12-07T20:10:42Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 11,
+  "destruction": 25.27,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -23,14 +23,30 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#QYQ9LVYVR",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
     "name": "jelle",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#YQU999U9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -51,14 +67,30 @@
     "name": "JTMinimax",
     "th": 19,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#PCR0GL28",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#9U0P9GJ0C",
     "name": "joeri 3.0",
     "th": 19,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#P2LJJRVYU",
+      "stars": 2,
+      "destruction": 62,
+      "duration": 90
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -114,7 +146,15 @@
     "name": "DeBrugH",
     "th": 19,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#QU8G9V8V",
+      "stars": 2,
+      "destruction": 68,
+      "duration": 150
+     }
+    ]
    }
   ]
  },

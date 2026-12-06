@@ -1,0 +1,262 @@
+{
+ "id": "cwl_2026-12-01_r5",
+ "type": "cwl",
+ "season": "2026-12-01",
+ "round": 5,
+ "war_tag": "#8RUPUV09R",
+ "state": "inWar",
+ "start": "2026-12-06T20:10:38Z",
+ "end": "2026-12-07T20:10:38Z",
+ "team_size": 15,
+ "attacks_per_member": 1,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 9,
+  "destruction": 20.0,
+  "members": [
+   {
+    "tag": "#QV82CU9RV",
+    "name": "ANGELTRE#",
+    "th": 16,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#8CQQG8J88",
+    "name": "ZOM3R",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2R0PGVQL",
+    "name": "DESTROYERS",
+    "th": 15,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#GVYPV8PJG",
+    "name": "lamb",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 7,
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
+     }
+    ]
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 14,
+    "pos": 27,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 8,
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#YL90PPGY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 85
+     }
+    ]
+   },
+   {
+    "tag": "#GCQRV9U0R",
+    "name": "martin",
+    "th": 16,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#YP0R2UL8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#QR280929",
+  "name": "THE SECOND FORT",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#L0VG88LC0",
+    "name": "SATAN",
+    "th": 16,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#9YLLQPGL2",
+    "name": "DANGEROUS ATIF",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#2V00CPY8C",
+    "name": "NitYam",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#9UP8JCCLV",
+    "name": "APJ INDIA 1947",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#8CY92PLPG",
+    "name": "Abhoy",
+    "th": 16,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8L9VPU9L",
+    "name": "King Zurich",
+    "th": 17,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8L0G9QUV",
+    "name": "KALU DON",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#2QPVYVL8P",
+    "name": "Slim Nashedi",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#9LVV282LG",
+    "name": "प्रणव",
+    "th": 16,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#YL90PPGY8",
+    "name": "$idhu",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#2VL0YQCRR",
+    "name": "baba ji",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#8UR8GYVPQ",
+    "name": "ghost",
+    "th": 15,
+    "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#YP0R2UL8J",
+    "name": "Kalia",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#GG8YP8QQ8",
+    "name": "sopho",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#P098VU2CG",
+    "name": "SWASTIK",
+    "th": 17,
+    "pos": 16,
+    "attacks": []
+   }
+  ]
+ }
+}

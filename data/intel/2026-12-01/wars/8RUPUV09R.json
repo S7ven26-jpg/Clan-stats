@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUPUV09R",
  "round": 5,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-06T20:10:38Z",
  "end": "2026-12-07T20:10:38Z",
  "team_size": 15,
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -79,7 +79,15 @@
     "name": "8A",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
+     }
+    ]
    },
    {
     "tag": "#R20CGVRQQ",
@@ -93,7 +101,15 @@
     "name": "pipemono",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#YL90PPGY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 85
+     }
+    ]
    },
    {
     "tag": "#GCQRV9U0R",
@@ -107,7 +123,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#YP0R2UL8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
