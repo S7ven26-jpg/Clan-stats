@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 286627,
+ "total_loot": 303540,
  "raids_completed": 4,
- "total_attacks": 81,
- "districts_destroyed": 32,
+ "total_attacks": 85,
+ "districts_destroyed": 33,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -45,10 +45,10 @@
   {
    "tag": "#P0YRJCV",
    "name": "S7ven26",
-   "attacks": 2,
+   "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 7378
+   "looted": 24291
   },
   {
    "tag": "#2R0PGVQL",
