@@ -173,8 +173,8 @@
  "opponent": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 18,
+  "destruction": 40.0,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -312,7 +312,15 @@
     "name": "волк",
     "th": 18,
     "pos": 25,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#8PJCUJJC0",

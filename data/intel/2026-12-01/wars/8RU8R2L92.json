@@ -201,8 +201,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 12,
-  "destruction": 32.07,
+  "stars": 14,
+  "destruction": 37.27,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -325,7 +325,15 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#G99L2YV0U",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#UGRC8JUY",

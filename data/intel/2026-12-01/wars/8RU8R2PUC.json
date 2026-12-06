@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 15,
-  "destruction": 40.6,
+  "stars": 18,
+  "destruction": 47.27,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -111,7 +111,15 @@
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#VL9PLJGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
