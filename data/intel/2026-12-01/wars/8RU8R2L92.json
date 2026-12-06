@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 21,
-  "destruction": 54.4,
+  "stars": 23,
+  "destruction": 58.47,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -165,7 +165,15 @@
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8UYYGRUC",
+      "stars": 2,
+      "destruction": 61,
+      "duration": 155
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",

@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 17,
-  "destruction": 39.6,
+  "stars": 22,
+  "destruction": 51.53,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -60,7 +60,15 @@
     "name": "ZOM3R",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#LUYPGV98G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 129
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",
@@ -88,7 +96,15 @@
     "name": "D1ZZZoe",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#Q2LPP9908",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#LCUVG0202",
