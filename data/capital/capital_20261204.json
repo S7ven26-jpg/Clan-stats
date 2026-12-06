@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 280314,
+ "total_loot": 286627,
  "raids_completed": 4,
- "total_attacks": 79,
- "districts_destroyed": 31,
+ "total_attacks": 81,
+ "districts_destroyed": 32,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -113,6 +113,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 21708
+  },
+  {
+   "tag": "#R20CGVRQQ",
+   "name": "shinra xz11",
+   "attacks": 2,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 6313
   },
   {
    "tag": "#QUC2L8QRP",

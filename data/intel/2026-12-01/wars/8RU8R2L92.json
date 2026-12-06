@@ -193,8 +193,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 7,
-  "destruction": 19.4,
+  "stars": 12,
+  "destruction": 32.07,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -258,7 +258,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#8CVQPY0L8",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",
@@ -294,7 +302,15 @@
     "name": "$Compton$",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#GQLQL8LJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#9QJ0LGP2P",
