@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 26,
-  "destruction": 68.87,
+  "stars": 31,
+  "destruction": 81.73,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -46,7 +46,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#20RYR8Q9Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 99
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
@@ -83,7 +91,15 @@
     "name": "Bagdadi",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#R0VLY0L0",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Q8L9VPU9L",

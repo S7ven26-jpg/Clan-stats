@@ -26,13 +26,6 @@
     "attacks": []
    },
    {
-    "tag": "#8CVQPY0L8",
-    "name": "BEŞİKTAŞ",
-    "th": 19,
-    "pos": 1,
-    "attacks": []
-   },
-   {
     "tag": "#R2JYYUUJ9",
     "name": "TÜĞBAA",
     "th": 16,
@@ -44,6 +37,13 @@
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#LL8L09RY2",
+    "name": "ßavikk",
+    "th": 15,
+    "pos": 29,
     "attacks": []
    },
    {

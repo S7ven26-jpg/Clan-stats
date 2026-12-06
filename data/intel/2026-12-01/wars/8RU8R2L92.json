@@ -233,8 +233,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 25,
-  "destruction": 63.07,
+  "stars": 32,
+  "destruction": 77.27,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -256,7 +256,15 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#YY2YJ9LVP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 79
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",
@@ -278,7 +286,15 @@
     "name": "Julian",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 79
+     }
+    ]
    },
    {
     "tag": "#L2CPLVYVC",
@@ -300,7 +316,15 @@
     "name": "FloWack23",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#G2GLLLC9P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 116
+     }
+    ]
    },
    {
     "tag": "#89U9982JV",
