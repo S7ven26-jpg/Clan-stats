@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 4,
-  "destruction": 12.0,
+  "stars": 6,
+  "destruction": 17.87,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -123,7 +123,15 @@
     "name": "sopho",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#Y2J9V2JQR",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",

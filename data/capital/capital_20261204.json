@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 254726,
+ "total_loot": 280314,
  "raids_completed": 4,
- "total_attacks": 72,
- "districts_destroyed": 29,
+ "total_attacks": 79,
+ "districts_destroyed": 31,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -21,10 +21,10 @@
   {
    "tag": "#QRUR00J0P",
    "name": "lucas",
-   "attacks": 2,
+   "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 8897
+   "looted": 23805
   },
   {
    "tag": "#GLVJLU020",
@@ -117,10 +117,10 @@
   {
    "tag": "#QUC2L8QRP",
    "name": "pipemono",
-   "attacks": 3,
+   "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 8965
+   "looted": 19645
   },
   {
    "tag": "#2U8JYG9V8",
