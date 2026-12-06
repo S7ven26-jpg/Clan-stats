@@ -209,8 +209,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 17,
-  "destruction": 43.93,
+  "stars": 23,
+  "destruction": 57.27,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -239,7 +239,15 @@
     "name": "Blut Phil",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#PQRCYQYV9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#PCR0GL28",
@@ -253,7 +261,15 @@
     "name": "Rudi A4",
     "th": 19,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#Y0QCR9LQY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#YQU999U9",
