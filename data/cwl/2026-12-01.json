@@ -1047,12 +1047,6 @@
       "pos": 2
      },
      {
-      "tag": "#PVJJGC8GY",
-      "name": "D1ZZZoe",
-      "th": 19,
-      "pos": 3
-     },
-     {
       "tag": "#8CQQG8J88",
       "name": "ZOM3R",
       "th": 18,
@@ -1063,12 +1057,6 @@
       "name": "Andrewx0202",
       "th": 18,
       "pos": 5
-     },
-     {
-      "tag": "#GCG2PYY2R",
-      "name": "Greeyhawk",
-      "th": 18,
-      "pos": 6
      },
      {
       "tag": "#R2C8PUVQJ",
@@ -1095,12 +1083,6 @@
       "pos": 10
      },
      {
-      "tag": "#Y8UQPVYQ",
-      "name": "Mucio_Avepa",
-      "th": 17,
-      "pos": 11
-     },
-     {
       "tag": "#GLVJLU020",
       "name": "×{•KAISER•}×",
       "th": 17,
@@ -1113,16 +1095,34 @@
       "pos": 13
      },
      {
-      "tag": "#Q9LGCJRPY",
-      "name": "lucas 2",
-      "th": 19,
-      "pos": 18
+      "tag": "#GCQRV9U0R",
+      "name": "martin",
+      "th": 16,
+      "pos": 16
+     },
+     {
+      "tag": "#QV82CU9RV",
+      "name": "ANGELTRE#",
+      "th": 16,
+      "pos": 17
      },
      {
       "tag": "#LCUVG0202",
       "name": "JTRC",
       "th": 18,
       "pos": 20
+     },
+     {
+      "tag": "#2R0PGVQL",
+      "name": "DESTROYERS",
+      "th": 15,
+      "pos": 24
+     },
+     {
+      "tag": "#R20CGVRQQ",
+      "name": "shinra xz11",
+      "th": 14,
+      "pos": 27
      }
     ]
    },
@@ -1224,7 +1224,7 @@
      }
     ]
    },
-   "captured": "2026-12-06T04:58:23Z"
+   "captured": "2026-12-06T16:42:14Z"
   }
  },
  "rounds_published": 5,

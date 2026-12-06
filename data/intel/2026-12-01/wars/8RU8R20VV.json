@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 36,
-  "destruction": 84.07,
+  "stars": 41,
+  "destruction": 96.0,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -61,7 +61,15 @@
     "name": "Mucio_Avepa",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#GJCR98R0R",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 167
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",
@@ -113,7 +121,15 @@
     "name": "lamb",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#QRYJY0YJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 80
+     }
+    ]
    },
    {
     "tag": "#PVJJGC8GY",
@@ -225,8 +241,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 20,
-  "destruction": 46.6,
+  "stars": 23,
+  "destruction": 53.27,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -336,7 +352,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 158
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",

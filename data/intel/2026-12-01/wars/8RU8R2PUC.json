@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 23,
-  "destruction": 62.2,
+  "stars": 26,
+  "destruction": 68.87,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -112,7 +112,15 @@
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#8QUGL2Q2P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",

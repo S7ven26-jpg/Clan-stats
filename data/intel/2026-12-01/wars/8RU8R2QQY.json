@@ -241,8 +241,8 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 23,
-  "destruction": 56.2,
+  "stars": 30,
+  "destruction": 71.87,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -264,14 +264,30 @@
     "name": "GHØST XDM",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#2U9VU2L2L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 157
+     }
+    ]
    },
    {
     "tag": "#LV0VR88U2",
     "name": "Vinit_007 (4)",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#RPLU0PGY",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#LRVLU9P89",
@@ -338,7 +354,15 @@
     "name": "Vinit_007 (2)",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 64,
+      "duration": 106
+     }
+    ]
    },
    {
     "tag": "#PPPUY8CR2",
@@ -390,7 +414,15 @@
     "name": "Vinit_007 (3)",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 94
+     }
+    ]
    },
    {
     "tag": "#JP2ULGP2",
