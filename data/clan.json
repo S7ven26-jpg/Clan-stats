@@ -87,7 +87,7 @@
    "trophies": 814,
    "bb_trophies": 4791,
    "rank": 2,
-   "donations": 285,
+   "donations": 326,
    "received": 434,
    "league": "Titan League I"
   },
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 85,
-   "received": 306,
+   "received": 347,
    "league": "Unranked"
   },
   {
@@ -188,7 +188,7 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 477,
+   "trophies": 491,
    "bb_trophies": 3859,
    "rank": 10,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-06T05:57:56Z"
+ "fetched": "2026-12-06T09:30:59Z"
 }

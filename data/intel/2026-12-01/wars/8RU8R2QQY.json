@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 33,
-  "destruction": 73.33,
+  "stars": 38,
+  "destruction": 85.0,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -31,7 +31,15 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8QQVYVLQY",
+      "stars": 2,
+      "destruction": 75,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
@@ -105,7 +113,15 @@
     "name": "♾️DRIVER♾️",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#9UP8UYQJ8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 118
+     }
+    ]
    },
    {
     "tag": "#2Y2LYLVJG",

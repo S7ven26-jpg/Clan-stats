@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 303540,
- "raids_completed": 4,
- "total_attacks": 85,
- "districts_destroyed": 33,
+ "total_loot": 317170,
+ "raids_completed": 5,
+ "total_attacks": 91,
+ "districts_destroyed": 36,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -41,6 +41,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 7510
+  },
+  {
+   "tag": "#8CQQG8J88",
+   "name": "ZOM3R",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 13630
   },
   {
    "tag": "#P0YRJCV",
