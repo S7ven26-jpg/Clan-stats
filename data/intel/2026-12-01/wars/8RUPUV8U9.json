@@ -177,15 +177,23 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#Y0QCR9LQY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#LUYPGV98G",
@@ -199,7 +207,15 @@
     "name": "ХИЩНИК 2",
     "th": 18,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#YY2YJ9LVP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#9RRL9GP8J",
