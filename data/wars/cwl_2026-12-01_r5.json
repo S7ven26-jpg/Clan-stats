@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 21,
-  "destruction": 51.47,
+  "stars": 27,
+  "destruction": 64.8,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -71,7 +71,15 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#L0VG88LC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",
@@ -85,7 +93,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#9LVV282LG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -189,8 +205,8 @@
  "opponent": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 19,
-  "destruction": 49.93,
+  "stars": 22,
+  "destruction": 56.6,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -270,7 +286,15 @@
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",

@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 32,
-  "destruction": 75.07,
+  "stars": 38,
+  "destruction": 88.4,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -31,7 +31,15 @@
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#GJCR98R0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",
@@ -83,7 +91,15 @@
     "name": "☠️JØ₭ɆⱤ☠️",
     "th": 18,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#Y0U9CJ0UG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 99
+     }
+    ]
    },
    {
     "tag": "#LY88VY8QQ",

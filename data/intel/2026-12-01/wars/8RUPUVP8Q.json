@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 23,
-  "destruction": 55.0,
+  "stars": 26,
+  "destruction": 61.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -68,7 +68,15 @@
     "name": "boboss",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#9QJ0LGP2P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",
@@ -201,8 +209,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 16,
-  "destruction": 40.87,
+  "stars": 18,
+  "destruction": 48.73,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -239,7 +247,15 @@
     "name": "Blut Phil",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#2U9VU2L2L",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 174
+     }
+    ]
    },
    {
     "tag": "#PCR0GL28",
@@ -341,7 +357,15 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#2CVRRP8QJ",
+      "stars": 0,
+      "destruction": 21,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#P8UCJ09VR",

@@ -6,7 +6,7 @@
  "level": 14,
  "points": 89650,
  "bb_points": 29105,
- "capital_points": 2844,
+ "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
  "war_wins": 69,
@@ -267,10 +267,10 @@
    "th": 18,
    "exp": 185,
    "trophies": 0,
-   "bb_trophies": 3440,
+   "bb_trophies": 3461,
    "rank": 16,
-   "donations": 873,
-   "received": 1381,
+   "donations": 924,
+   "received": 1431,
    "league": "Unranked"
   },
   {
@@ -306,10 +306,10 @@
    "th": 15,
    "exp": 211,
    "trophies": 0,
-   "bb_trophies": 3438,
+   "bb_trophies": 3418,
    "rank": 19,
-   "donations": 1155,
-   "received": 901,
+   "donations": 1205,
+   "received": 952,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T06:57:58Z"
+ "fetched": "2026-12-07T10:11:54Z"
 }
