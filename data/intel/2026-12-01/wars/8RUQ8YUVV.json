@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 17,
-  "destruction": 38.13,
+  "stars": 26,
+  "destruction": 58.13,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -31,7 +31,15 @@
     "name": "sorrybro",
     "th": 17,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#9JVJ0G0JU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 118
+     }
+    ]
    },
    {
     "tag": "#8CVQPY0L8",
@@ -90,7 +98,15 @@
     "name": "☠️JØ₭ɆⱤ☠️",
     "th": 18,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8CYRR0JG0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#LY88VY8QQ",
@@ -112,7 +128,15 @@
     "name": "donor",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8QUGL2Q2P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#8VJPLYCYQ",
