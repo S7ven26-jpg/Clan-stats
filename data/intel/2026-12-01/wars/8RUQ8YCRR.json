@@ -61,13 +61,6 @@
     "attacks": []
    },
    {
-    "tag": "#8QV9LVP0R",
-    "name": "Rahul",
-    "th": 19,
-    "pos": 4,
-    "attacks": []
-   },
-   {
     "tag": "#2QPVYVL8P",
     "name": "Slim Nashedi",
     "th": 18,
@@ -100,6 +93,13 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#YP0R2UL8J",
+    "name": "Kalia",
+    "th": 19,
+    "pos": 2,
     "attacks": []
    },
    {

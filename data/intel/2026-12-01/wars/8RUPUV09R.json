@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 30,
-  "destruction": 71.47,
+  "stars": 39,
+  "destruction": 91.47,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -46,14 +46,30 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#GG8YP8QQ8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 172
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",
     "name": "ZOM3R",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#Q8L0G9QUV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",
@@ -202,15 +218,23 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#9YLLQPGL2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 129
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 31,
-  "destruction": 76.6,
+  "stars": 34,
+  "destruction": 83.27,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -254,7 +278,15 @@
     "name": "APJ INDIA 1947",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#8CY92PLPG",

@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 25,
-  "destruction": 55.87,
+  "stars": 27,
+  "destruction": 61.2,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -31,7 +31,15 @@
     "name": "GHØST XDM",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#9JVJ0G0JU",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#LV0VR88U2",
@@ -209,15 +217,23 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 25,
-  "destruction": 58.8,
+  "stars": 42,
+  "destruction": 97.33,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#8YJ892RC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 81
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -254,7 +270,15 @@
     "name": "Miqo",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#PPPUY8CR2",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#R0VLY0L0",
@@ -276,14 +300,30 @@
     "name": "Kwei Cheng",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2PY0Q8P92",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 106
+     }
+    ]
    },
    {
     "tag": "#VL8CV98Y",
     "name": "FIRMAN FLN",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#2V9GYUJPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 59
+     }
+    ]
    },
    {
     "tag": "#RV9PQQ9V",
@@ -305,7 +345,15 @@
     "name": "Tukang Suntik",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 66
+     }
+    ]
    },
    {
     "tag": "#8CYRR0JG0",
@@ -387,7 +435,15 @@
     "name": "WEWE GOMBEL",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#LC2Q0CG8L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
+     }
+    ]
    }
   ]
  }
