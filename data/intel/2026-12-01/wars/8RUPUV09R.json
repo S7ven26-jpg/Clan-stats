@@ -201,8 +201,8 @@
  "b": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 22,
-  "destruction": 56.6,
+  "stars": 25,
+  "destruction": 63.27,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -260,7 +260,15 @@
     "name": "King Zurich",
     "th": 17,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#GCQRV9U0R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#Q8L0G9QUV",

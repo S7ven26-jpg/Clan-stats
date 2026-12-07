@@ -8,15 +8,23 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 18,
-  "destruction": 41.07,
+  "stars": 25,
+  "destruction": 55.87,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
     "name": "ThAnOs",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#L2PYJQQG2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#LC2Q0CG8L",
@@ -156,14 +164,30 @@
     "name": "paul warkar",
     "th": 14,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#QQPUYJQGY",
+      "stars": 2,
+      "destruction": 67,
+      "duration": 67
+     }
+    ]
    },
    {
     "tag": "#8VJ9YL029",
     "name": "Deepak",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#Y8R29YLCC",
+      "stars": 2,
+      "destruction": 55,
+      "duration": 51
+     }
+    ]
    },
    {
     "tag": "#2PY0Q8P92",

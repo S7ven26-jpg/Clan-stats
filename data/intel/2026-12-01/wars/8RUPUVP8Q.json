@@ -209,8 +209,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 18,
-  "destruction": 48.73,
+  "stars": 20,
+  "destruction": 53.4,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -313,7 +313,15 @@
     "name": "dikdik",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 155
+     }
+    ]
    },
    {
     "tag": "#QVYCQ89CP",
