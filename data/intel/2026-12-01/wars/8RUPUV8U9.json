@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 25,
-  "destruction": 56.73,
+  "stars": 29,
+  "destruction": 68.4,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -112,7 +112,15 @@
     "name": "aslan__",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#PG920QVQG",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
@@ -141,7 +149,15 @@
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#YGYUJLPGC",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",

@@ -8,15 +8,23 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 19,
-  "destruction": 44.87,
+  "stars": 21,
+  "destruction": 51.47,
   "members": [
    {
     "tag": "#QV82CU9RV",
     "name": "ANGELTRE#",
     "th": 16,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#8CY92PLPG",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QRUR00J0P",
@@ -177,8 +185,8 @@
  "b": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 13,
-  "destruction": 36.6,
+  "stars": 19,
+  "destruction": 49.93,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -265,7 +273,15 @@
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
@@ -279,7 +295,15 @@
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",

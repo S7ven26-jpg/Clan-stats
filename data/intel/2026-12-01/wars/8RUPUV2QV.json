@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 18,
+  "destruction": 41.07,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -37,28 +37,60 @@
     "name": "HERO",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#P82RQJU99",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#2V9GYUJPG",
     "name": "prince..:-)",
     "th": 15,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#VL8CV98Y",
+      "stars": 2,
+      "destruction": 76,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#8R8R8V8PJ",
     "name": "Pushpit",
     "th": 15,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#2L222P2GU",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 66
+     }
+    ]
    },
    {
     "tag": "#9Q2J2080U",
     "name": "shashank singh",
     "th": 14,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#Y2J9V2JQR",
+      "stars": 1,
+      "destruction": 48,
+      "duration": 61
+     }
+    ]
    },
    {
     "tag": "#8YJ892RC0",
@@ -87,14 +119,30 @@
     "name": "Shashank singh2",
     "th": 14,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#RV9PQQ9V",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 71
+     }
+    ]
    },
    {
     "tag": "#GCGLJ2RYP",
     "name": "Warrior",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#VL9PLJGC",
+      "stars": 2,
+      "destruction": 56,
+      "duration": 66
+     }
+    ]
    },
    {
     "tag": "#8QQVYVLQY",
@@ -122,7 +170,15 @@
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#CVVUJCUU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    }
   ]
  },
