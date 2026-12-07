@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 16,
+  "destruction": 38.2,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -102,7 +102,15 @@
     "name": "shinra xz11",
     "th": 14,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#8UR8GYVPQ",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 157
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -124,7 +132,15 @@
     "name": "martin",
     "th": 16,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#Q8L9VPU9L",
+      "stars": 2,
+      "destruction": 89,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -153,8 +169,8 @@
  "b": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 5,
-  "destruction": 12.27,
+  "stars": 9,
+  "destruction": 25.07,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -219,7 +235,15 @@
     "name": "KALU DON",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#8CQQG8J88",
+      "stars": 1,
+      "destruction": 92,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#2QPVYVL8P",
@@ -261,7 +285,15 @@
     "name": "Kalia",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
