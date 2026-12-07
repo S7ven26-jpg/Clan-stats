@@ -157,8 +157,8 @@
  "opponent": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 2,
-  "destruction": 5.6,
+  "stars": 5,
+  "destruction": 12.27,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -201,7 +201,15 @@
     "name": "Abhoy",
     "th": 16,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QV82CU9RV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 171
+     }
+    ]
    },
    {
     "tag": "#Q8L9VPU9L",
