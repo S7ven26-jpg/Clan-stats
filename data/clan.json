@@ -66,30 +66,43 @@
  "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
  "members": [
   {
-   "tag": "#P0YRJCV",
-   "name": "S7ven26",
-   "role": "coLeader",
-   "th": 19,
-   "exp": 223,
-   "trophies": 938,
-   "bb_trophies": 3935,
-   "rank": 1,
-   "donations": 234,
-   "received": 516,
-   "league": "Unranked"
-  },
-  {
    "tag": "#8CQQG8J88",
    "name": "ZOM3R",
    "role": "member",
    "th": 18,
    "exp": 233,
-   "trophies": 841,
+   "trophies": 0,
    "bb_trophies": 4791,
-   "rank": 2,
+   "rank": 1,
    "donations": 366,
    "received": 519,
    "league": "Titan League I"
+  },
+  {
+   "tag": "#P0YRJCV",
+   "name": "S7ven26",
+   "role": "coLeader",
+   "th": 19,
+   "exp": 223,
+   "trophies": 0,
+   "bb_trophies": 3935,
+   "rank": 2,
+   "donations": 234,
+   "received": 516,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#8LR9GY8V9",
+   "name": "Andrewx0202",
+   "role": "member",
+   "th": 18,
+   "exp": 230,
+   "trophies": 0,
+   "bb_trophies": 3411,
+   "rank": 3,
+   "donations": 332,
+   "received": 55,
+   "league": "Unranked"
   },
   {
    "tag": "#2U8JYG9V8",
@@ -97,9 +110,9 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 621,
+   "trophies": 0,
    "bb_trophies": 3800,
-   "rank": 3,
+   "rank": 4,
    "donations": 1352,
    "received": 1357,
    "league": "Titan League I"
@@ -110,50 +123,11 @@
    "role": "coLeader",
    "th": 18,
    "exp": 177,
-   "trophies": 485,
+   "trophies": 0,
    "bb_trophies": 2486,
-   "rank": 4,
+   "rank": 5,
    "donations": 1941,
    "received": 380,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#8LR9GY8V9",
-   "name": "Andrewx0202",
-   "role": "member",
-   "th": 18,
-   "exp": 230,
-   "trophies": 849,
-   "bb_trophies": 3411,
-   "rank": 5,
-   "donations": 332,
-   "received": 55,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 182,
-   "trophies": 222,
-   "bb_trophies": 3645,
-   "rank": 6,
-   "donations": 85,
-   "received": 404,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QCPVC0GU0",
-   "name": "Abusamadres",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 177,
-   "trophies": 10,
-   "bb_trophies": 3123,
-   "rank": 7,
-   "donations": 195,
-   "received": 115,
    "league": "Unranked"
   },
   {
@@ -164,22 +138,35 @@
    "exp": 177,
    "trophies": 0,
    "bb_trophies": 3016,
-   "rank": 8,
+   "rank": 6,
    "donations": 93,
    "received": 603,
    "league": "Gold League II"
   },
   {
-   "tag": "#R0GVRJ00C",
-   "name": "8A2",
-   "role": "admin",
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
    "th": 17,
-   "exp": 136,
-   "trophies": 532,
-   "bb_trophies": 1970,
-   "rank": 9,
-   "donations": 109,
-   "received": 517,
+   "exp": 182,
+   "trophies": 0,
+   "bb_trophies": 3645,
+   "rank": 7,
+   "donations": 85,
+   "received": 404,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QCPVC0GU0",
+   "name": "Abusamadres",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 177,
+   "trophies": 0,
+   "bb_trophies": 3123,
+   "rank": 8,
+   "donations": 195,
+   "received": 115,
    "league": "Unranked"
   },
   {
@@ -188,11 +175,24 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 505,
+   "trophies": 0,
    "bb_trophies": 3859,
-   "rank": 10,
+   "rank": 9,
    "donations": 0,
    "received": 0,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#R0GVRJ00C",
+   "name": "8A2",
+   "role": "admin",
+   "th": 17,
+   "exp": 136,
+   "trophies": 0,
+   "bb_trophies": 1970,
+   "rank": 10,
+   "donations": 109,
+   "received": 517,
    "league": "Unranked"
   },
   {
@@ -209,19 +209,6 @@
    "league": "Unranked"
   },
   {
-   "tag": "#GCQRV9U0R",
-   "name": "martin",
-   "role": "admin",
-   "th": 16,
-   "exp": 153,
-   "trophies": 432,
-   "bb_trophies": 2470,
-   "rank": 12,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
    "tag": "#PVJJGC8GY",
    "name": "D1ZZZoe",
    "role": "admin",
@@ -229,9 +216,22 @@
    "exp": 188,
    "trophies": 0,
    "bb_trophies": 2884,
-   "rank": 13,
+   "rank": 12,
    "donations": 15,
    "received": 59,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#GCQRV9U0R",
+   "name": "martin",
+   "role": "admin",
+   "th": 16,
+   "exp": 153,
+   "trophies": 0,
+   "bb_trophies": 2470,
+   "rank": 13,
+   "donations": 0,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 101,
-   "trophies": 334,
+   "trophies": 0,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T04:12:54Z"
+ "fetched": "2026-12-07T05:39:38Z"
 }

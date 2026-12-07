@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 16,
-  "destruction": 38.2,
+  "stars": 19,
+  "destruction": 44.87,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -27,7 +27,15 @@
     "name": "lucas",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#9UP8JCCLV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#GLVJLU020",
@@ -173,8 +181,8 @@
  "opponent": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 9,
-  "destruction": 25.07,
+  "stars": 13,
+  "destruction": 36.6,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -304,14 +312,30 @@
     "name": "sopho",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#GLVJLU020",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#GVYPV8PJG",
+      "stars": 1,
+      "destruction": 73,
+      "duration": 151
+     }
+    ]
    }
   ]
  }

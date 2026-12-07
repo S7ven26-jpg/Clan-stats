@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 19,
-  "destruction": 43.4,
+  "stars": 25,
+  "destruction": 56.73,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -163,22 +163,38 @@
     "name": "SoYuTcA",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#LUYPGV98G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#YGV8URV9P",
     "name": "YUSUF EMİR",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#PCP9882V0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 16,
-  "destruction": 39.33,
+  "stars": 18,
+  "destruction": 45.73,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -280,7 +296,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#QP0U0PCRV",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",
