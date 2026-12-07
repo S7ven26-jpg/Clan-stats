@@ -129,8 +129,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 9,
-  "destruction": 20.0,
+  "stars": 12,
+  "destruction": 26.67,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -144,7 +144,15 @@
     "name": "♥ Dilla_96 ♥",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#LRVLU9P89",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#Y8R29YLCC",

@@ -177,8 +177,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 9,
-  "destruction": 20.0,
+  "stars": 16,
+  "destruction": 39.33,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -229,7 +229,15 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#22UV8GVLR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",
@@ -257,7 +265,15 @@
     "name": "Хищник",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#YGV8URV9P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#8JGCR880U",
@@ -271,7 +287,15 @@
     "name": "Рамазан 2025",
     "th": 18,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#G99L2YV0U",
+      "stars": 1,
+      "destruction": 90,
+      "duration": 152
+     }
+    ]
    },
    {
     "tag": "#Q2LPP9908",

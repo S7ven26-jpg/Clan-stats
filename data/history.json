@@ -22,5 +22,13 @@
   "members": 35,
   "th_avg": 16.0,
   "th_known": 35
+ },
+ {
+  "week": "2026-W50",
+  "taken": "2026-12-07T00:28:41Z",
+  "points": 89000,
+  "members": 36,
+  "th_avg": 16.11,
+  "th_known": 36
  }
 ]
