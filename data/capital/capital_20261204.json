@@ -3,9 +3,9 @@
  "state": "ongoing",
  "start": "2026-12-04T07:00:00Z",
  "end": "2026-12-07T07:00:00Z",
- "total_loot": 386484,
+ "total_loot": 393174,
  "raids_completed": 5,
- "total_attacks": 111,
+ "total_attacks": 113,
  "districts_destroyed": 44,
  "offensive_reward": 0,
  "defensive_reward": 0,
@@ -77,10 +77,10 @@
   {
    "tag": "#GRG9V2YCG",
    "name": "Siegfried",
-   "attacks": 4,
+   "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 16871
+   "looted": 23561
   },
   {
    "tag": "#GCG2PYY2R",

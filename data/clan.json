@@ -214,7 +214,7 @@
    "role": "admin",
    "th": 16,
    "exp": 153,
-   "trophies": 401,
+   "trophies": 432,
    "bb_trophies": 2470,
    "rank": 12,
    "donations": 0,
@@ -396,7 +396,7 @@
    "role": "admin",
    "th": 15,
    "exp": 136,
-   "trophies": 379,
+   "trophies": 419,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T00:28:41Z"
+ "fetched": "2026-12-07T04:12:54Z"
 }
