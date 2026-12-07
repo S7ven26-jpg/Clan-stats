@@ -201,8 +201,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 9,
-  "destruction": 23.33,
+  "stars": 16,
+  "destruction": 40.87,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -224,7 +224,15 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#PYYR2V90",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 80
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",
@@ -245,7 +253,15 @@
     "name": "Rudi A4",
     "th": 19,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#29PUU9LVP",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#YQU999U9",
@@ -266,7 +282,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#RQRUC0LU",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",

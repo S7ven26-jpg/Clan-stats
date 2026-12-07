@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 29,
-  "destruction": 68.4,
+  "stars": 32,
+  "destruction": 75.07,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -53,7 +53,15 @@
     "name": "Bilge Kağan",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#9RRL9GP8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#LL8L09RY2",
@@ -209,8 +217,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 18,
-  "destruction": 45.73,
+  "stars": 21,
+  "destruction": 52.4,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -276,7 +284,15 @@
     "name": "R_o_m_a`",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#PQRCYQYV9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    },
    {
     "tag": "#PCP9882V0",
