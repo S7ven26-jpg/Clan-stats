@@ -241,8 +241,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 21,
-  "destruction": 52.4,
+  "stars": 24,
+  "destruction": 59.07,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -330,7 +330,15 @@
     "name": "Ганц",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#8VJPLYCYQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#Y0U9CJ0UG",

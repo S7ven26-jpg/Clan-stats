@@ -87,7 +87,7 @@
    "trophies": 0,
    "bb_trophies": 3939,
    "rank": 2,
-   "donations": 295,
+   "donations": 350,
    "received": 516,
    "league": "Unranked"
   },
@@ -140,7 +140,7 @@
    "bb_trophies": 3016,
    "rank": 6,
    "donations": 93,
-   "received": 603,
+   "received": 658,
    "league": "Gold League II"
   },
   {
@@ -339,6 +339,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#Q228U9LY2",
+   "name": "J.ENP21",
+   "role": "admin",
+   "th": 15,
+   "exp": 143,
+   "trophies": 29,
+   "bb_trophies": 2557,
+   "rank": 22,
+   "donations": 0,
+   "received": 5,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GRG9V2YCG",
    "name": "Siegfried",
    "role": "member",
@@ -346,22 +359,9 @@
    "exp": 119,
    "trophies": 0,
    "bb_trophies": 2146,
-   "rank": 22,
+   "rank": 23,
    "donations": 2,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#Q228U9LY2",
-   "name": "J.ENP21",
-   "role": "admin",
-   "th": 15,
-   "exp": 143,
-   "trophies": 0,
-   "bb_trophies": 2557,
-   "rank": 23,
-   "donations": 0,
-   "received": 5,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T17:43:03Z"
+ "fetched": "2026-12-07T19:00:39Z"
 }

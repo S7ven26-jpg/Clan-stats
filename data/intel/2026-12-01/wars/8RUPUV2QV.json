@@ -8,8 +8,8 @@
  "a": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 27,
-  "destruction": 61.2,
+  "stars": 33,
+  "destruction": 76.6,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -46,7 +46,15 @@
     "name": "Vinit_007 (4)",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#8CYRR0JG0",
+      "stars": 2,
+      "destruction": 54,
+      "duration": 68
+     }
+    ]
    },
    {
     "tag": "#LRVLU9P89",
@@ -113,7 +121,15 @@
     "name": "Vinit_007 (2)",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#8QUGL2Q2P",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#PPPUY8CR2",
@@ -165,7 +181,15 @@
     "name": "Vinit_007 (3)",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#R0VLY0L0",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 111
+     }
+    ]
    },
    {
     "tag": "#JP2ULGP2",

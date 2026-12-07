@@ -237,8 +237,8 @@
  "opponent": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 34,
-  "destruction": 83.27,
+  "stars": 40,
+  "destruction": 96.6,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -275,7 +275,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
@@ -372,7 +380,15 @@
     "name": "$idhu",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#2VL0YQCRR",

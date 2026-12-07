@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 26,
-  "destruction": 61.67,
+  "stars": 33,
+  "destruction": 79.33,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -143,21 +143,45 @@
     "name": "Thierry. M.",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#QVYCQ89CP",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
     "name": "Thierry 4",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#89U9982JV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#29PUU9LVP",
     "name": "Bastiaan",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#8GVLQUGL2",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#2U9VU2L2L",
