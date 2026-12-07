@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89650,
- "bb_points": 29113,
+ "bb_points": 29128,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -87,8 +87,8 @@
    "trophies": 0,
    "bb_trophies": 3939,
    "rank": 2,
-   "donations": 350,
-   "received": 516,
+   "donations": 390,
+   "received": 610,
    "league": "Unranked"
   },
   {
@@ -152,8 +152,8 @@
    "trophies": 0,
    "bb_trophies": 3645,
    "rank": 7,
-   "donations": 85,
-   "received": 462,
+   "donations": 177,
+   "received": 519,
    "league": "Unranked"
   },
   {
@@ -248,6 +248,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#LCUVG0202",
+   "name": "JTRC",
+   "role": "member",
+   "th": 18,
+   "exp": 185,
+   "trophies": 29,
+   "bb_trophies": 3467,
+   "rank": 15,
+   "donations": 928,
+   "received": 1464,
+   "league": "Unranked"
+  },
+  {
    "tag": "#Y8UQPVYQ",
    "name": "Mucio_Avepa",
    "role": "admin",
@@ -255,22 +268,9 @@
    "exp": 181,
    "trophies": 0,
    "bb_trophies": 2996,
-   "rank": 15,
+   "rank": 16,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#LCUVG0202",
-   "name": "JTRC",
-   "role": "member",
-   "th": 18,
-   "exp": 185,
-   "trophies": 0,
-   "bb_trophies": 3461,
-   "rank": 16,
-   "donations": 924,
-   "received": 1464,
    "league": "Unranked"
   },
   {
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 0,
+   "trophies": 15,
    "bb_trophies": 2773,
    "rank": 17,
    "donations": 29,
@@ -306,9 +306,9 @@
    "th": 15,
    "exp": 211,
    "trophies": 0,
-   "bb_trophies": 3416,
+   "bb_trophies": 3440,
    "rank": 19,
-   "donations": 1205,
+   "donations": 1220,
    "received": 984,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T19:00:39Z"
+ "fetched": "2026-12-07T21:40:41Z"
 }

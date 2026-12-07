@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUQ8YCRR",
  "round": 6,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-07T20:48:47Z",
  "end": "2026-12-08T20:48:47Z",
  "team_size": 15,
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -58,7 +58,15 @@
     "name": "King Zurich",
     "th": 17,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#2QPVYVL8P",

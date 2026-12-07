@@ -202,7 +202,11 @@
   "#8RUQ8YJYY": "ours",
   "#8RUQ8YCRR": "other",
   "#8RUQ8YUVV": "other",
-  "#8RUQ8L0P9": "other"
+  "#8RUQ8L0P9": "other",
+  "#8RURL9YJ9": "ours",
+  "#8RURLP88Q": "other",
+  "#8RURL9Q0Q": "other",
+  "#8RURL9GPC": "other"
  },
  "lineups": {
   "1": {
@@ -1233,7 +1237,7 @@
   "6": {
    "round": 6,
    "war_tag": "#8RUQ8YJYY",
-   "state": "preparation",
+   "state": "inWar",
    "start": "2026-12-07T20:48:45Z",
    "end": "2026-12-08T20:48:45Z",
    "team_size": 15,
@@ -1433,9 +1437,214 @@
      }
     ]
    },
-   "captured": "2026-12-07T19:00:18Z"
+   "captured": "2026-12-07T21:40:31Z"
+  },
+  "7": {
+   "round": 7,
+   "war_tag": "#8RURL9YJ9",
+   "state": "preparation",
+   "start": "2026-12-08T21:03:34Z",
+   "end": "2026-12-09T21:03:34Z",
+   "team_size": 15,
+   "ours": {
+    "tag": "#2RP29GPCG",
+    "name": "Arepa con queso",
+    "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
+    "level": 14,
+    "members": [
+     {
+      "tag": "#P0YRJCV",
+      "name": "S7ven26",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#2U8JYG9V8",
+      "name": "kevin daniel",
+      "th": 19,
+      "pos": 2
+     },
+     {
+      "tag": "#PVJJGC8GY",
+      "name": "D1ZZZoe",
+      "th": 19,
+      "pos": 3
+     },
+     {
+      "tag": "#8CQQG8J88",
+      "name": "ZOM3R",
+      "th": 18,
+      "pos": 4
+     },
+     {
+      "tag": "#8LR9GY8V9",
+      "name": "Andrewx0202",
+      "th": 18,
+      "pos": 5
+     },
+     {
+      "tag": "#GCG2PYY2R",
+      "name": "Greeyhawk",
+      "th": 18,
+      "pos": 6
+     },
+     {
+      "tag": "#R2C8PUVQJ",
+      "name": "8A",
+      "th": 18,
+      "pos": 7
+     },
+     {
+      "tag": "#QRUR00J0P",
+      "name": "lucas",
+      "th": 17,
+      "pos": 8
+     },
+     {
+      "tag": "#QUC2L8QRP",
+      "name": "pipemono",
+      "th": 17,
+      "pos": 9
+     },
+     {
+      "tag": "#QCPVC0GU0",
+      "name": "Abusamadres",
+      "th": 17,
+      "pos": 10
+     },
+     {
+      "tag": "#GLVJLU020",
+      "name": "×{•KAISER•}×",
+      "th": 17,
+      "pos": 12
+     },
+     {
+      "tag": "#GVYPV8PJG",
+      "name": "lamb",
+      "th": 17,
+      "pos": 13
+     },
+     {
+      "tag": "#R2RV2RRV0",
+      "name": "Greeyhawk_Jr",
+      "th": 18,
+      "pos": 14
+     },
+     {
+      "tag": "#Q9LGCJRPY",
+      "name": "lucas 2",
+      "th": 19,
+      "pos": 18
+     },
+     {
+      "tag": "#LCUVG0202",
+      "name": "JTRC",
+      "th": 18,
+      "pos": 20
+     }
+    ]
+   },
+   "opp": {
+    "tag": "#29LCLGYU9",
+    "name": "LINGKAR TIMUR",
+    "badge": "https://api-assets.clashofclans.com/badges/512/xjD8b-OPG6oMxy6Bo5UeJVr7tdYUoAWJJA0D3Epd6z4.png",
+    "level": 19,
+    "members": [
+     {
+      "tag": "#20RYR8Q9Y",
+      "name": "Miqo",
+      "th": 19,
+      "pos": 1
+     },
+     {
+      "tag": "#CVVUJCUU",
+      "name": "Kwei Cheng",
+      "th": 19,
+      "pos": 2
+     },
+     {
+      "tag": "#L2PYJQQG2",
+      "name": "Najma",
+      "th": 19,
+      "pos": 3
+     },
+     {
+      "tag": "#R0VLY0L0",
+      "name": "Ferdy™",
+      "th": 19,
+      "pos": 4
+     },
+     {
+      "tag": "#8QUGL2Q2P",
+      "name": "Dukun Cabul",
+      "th": 19,
+      "pos": 5
+     },
+     {
+      "tag": "#9JVJ0G0JU",
+      "name": "WEWE GOMBEL",
+      "th": 19,
+      "pos": 6
+     },
+     {
+      "tag": "#8CYRR0JG0",
+      "name": "putra",
+      "th": 19,
+      "pos": 8
+     },
+     {
+      "tag": "#P82RQJU99",
+      "name": "♥ Dilla_96 ♥",
+      "th": 19,
+      "pos": 9
+     },
+     {
+      "tag": "#VL8CV98Y",
+      "name": "FIRMAN FLN",
+      "th": 19,
+      "pos": 10
+     },
+     {
+      "tag": "#2L222P2GU",
+      "name": "doeloer dewe",
+      "th": 19,
+      "pos": 11
+     },
+     {
+      "tag": "#Y2J9V2JQR",
+      "name": "Tukang Suntik",
+      "th": 19,
+      "pos": 12
+     },
+     {
+      "tag": "#RV9PQQ9V",
+      "name": "Princess⚪Kanaya",
+      "th": 19,
+      "pos": 13
+     },
+     {
+      "tag": "#VL9PLJGC",
+      "name": "Batosai",
+      "th": 19,
+      "pos": 15
+     },
+     {
+      "tag": "#QQPUYJQGY",
+      "name": "Nicky Shinten",
+      "th": 18,
+      "pos": 16
+     },
+     {
+      "tag": "#Y8R29YLCC",
+      "name": "IPMAN 7",
+      "th": 19,
+      "pos": 18
+     }
+    ]
+   },
+   "captured": "2026-12-07T21:40:31Z"
   }
  },
- "rounds_published": 6,
+ "rounds_published": 7,
  "rounds_total": 7
 }

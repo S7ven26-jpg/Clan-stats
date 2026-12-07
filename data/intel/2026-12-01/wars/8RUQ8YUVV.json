@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RUQ8YUVV",
  "round": 6,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-07T20:48:48Z",
  "end": "2026-12-08T20:48:48Z",
  "team_size": 15,
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 17,
+  "destruction": 38.13,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#20RYR8Q9Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
@@ -30,14 +38,30 @@
     "name": "BEŞİKTAŞ",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#CVVUJCUU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#QQPUYJQGY",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 75
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
@@ -51,7 +75,15 @@
     "name": "ßavikk",
     "th": 15,
     "pos": 30,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#Y8R29YLCC",
+      "stars": 2,
+      "destruction": 71,
+      "duration": 112
+     }
+    ]
    },
    {
     "tag": "#Y0QCR9LQY",
@@ -65,7 +97,15 @@
     "name": "Eyyuup",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#L2PYJQQG2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#G99L2YV0U",
@@ -86,7 +126,15 @@
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#VL9PLJGC",
+      "stars": 2,
+      "destruction": 51,
+      "duration": 71
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
@@ -100,7 +148,15 @@
     "name": "♟C҉A҉V҉R҉E҉S҉҉",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#R0VLY0L0",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#QP0U0PCRV",

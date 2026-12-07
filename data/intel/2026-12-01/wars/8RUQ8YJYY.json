@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUQ8YJYY",
  "round": 6,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-07T20:48:45Z",
  "end": "2026-12-08T20:48:45Z",
  "team_size": 15,
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -100,7 +100,15 @@
     "name": "pipemono",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -121,8 +129,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 17,
+  "destruction": 38.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -143,7 +151,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -164,21 +180,45 @@
     "name": "JTMinimax",
     "th": 19,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     }
+    ]
    },
    {
     "tag": "#9U0P9GJ0C",
     "name": "joeri 3.0",
     "th": 19,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
     "name": "♾️DRIVER♾️",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 158
+     }
+    ]
    },
    {
     "tag": "#2Y2LYLVJG",
@@ -220,14 +260,30 @@
     "name": "joeri",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#Q9LGCJRPY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
     "name": "DeBrugH",
     "th": 19,
     "pos": 22,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#GCG2PYY2R",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
    }
   ]
  }

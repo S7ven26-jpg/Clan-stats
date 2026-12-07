@@ -1,0 +1,234 @@
+{
+ "war_tag": "#8RURL9GPC",
+ "round": 7,
+ "state": "preparation",
+ "start": "2026-12-08T21:03:38Z",
+ "end": "2026-12-09T21:03:38Z",
+ "team_size": 15,
+ "a": {
+  "tag": "#9RCU8VC0",
+  "name": "Dragon boys",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#2CVRRP8QJ",
+    "name": "Mariska",
+    "th": 19,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#RPLU0PGY",
+    "name": "$--djayro--$",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2889PC89C",
+    "name": "jelle",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#PYYR2V90",
+    "name": "Poppetje1",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#20QY2UYQ2",
+    "name": "boboss",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#YPUULCPP0",
+    "name": "JTMinimax",
+    "th": 19,
+    "pos": 21,
+    "attacks": []
+   },
+   {
+    "tag": "#RQRUC0LU",
+    "name": "♾️DRIVER♾️",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2Y2LYLVJG",
+    "name": "probo123",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#R2GGCQUG",
+    "name": "Thierry. M.",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#22UY0CRRV",
+    "name": "Robin M",
+    "th": 19,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#9JUCCVULC",
+    "name": "Thierry 4",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#29PUU9LVP",
+    "name": "Bastiaan",
+    "th": 19,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#2U9VU2L2L",
+    "name": "CL0WN",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9L2Y8CJ",
+    "name": "joeri",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#LJR0JR9UG",
+    "name": "DeBrugH",
+    "th": 19,
+    "pos": 23,
+    "attacks": []
+   }
+  ]
+ },
+ "b": {
+  "tag": "#VQC82VCY",
+  "name": "Реал 05",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#PG920QVQG",
+    "name": "Samira 05",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#LUYPGV98G",
+    "name": "Билал Вацал",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QJGGQVPPG",
+    "name": "ХИЩНИК 2",
+    "th": 18,
+    "pos": 23,
+    "attacks": []
+   },
+   {
+    "tag": "#9RRL9GP8J",
+    "name": "анжи",
+    "th": 19,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#YVLV9YJLP",
+    "name": "ХАЛК 2018",
+    "th": 18,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#L00CGUVGY",
+    "name": "R_o_m_a`",
+    "th": 19,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#PCP9882V0",
+    "name": "Анжи сила",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GJCR98R0R",
+    "name": "Ганц",
+    "th": 19,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0U9CJ0UG",
+    "name": "Хищник",
+    "th": 19,
+    "pos": 24,
+    "attacks": []
+   },
+   {
+    "tag": "#8JGCR880U",
+    "name": "RIZA>05",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QRYJY0YJY",
+    "name": "Рамазан 2025",
+    "th": 18,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#Q2LPP9908",
+    "name": "самурай",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#YGYUJLPGC",
+    "name": "nizam",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#GRL8UPLPV",
+    "name": "волк",
+    "th": 18,
+    "pos": 25,
+    "attacks": []
+   },
+   {
+    "tag": "#8PJCUJJC0",
+    "name": "АББАСС",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   }
+  ]
+ }
+}

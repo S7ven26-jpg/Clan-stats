@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RUQ8L0P9",
  "round": 6,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-07T20:48:49Z",
  "end": "2026-12-08T20:48:49Z",
  "team_size": 15,
@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 11.93,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -178,7 +178,15 @@
     "name": "Markus",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8PJCUJJC0",
+      "stars": 1,
+      "destruction": 85,
+      "duration": 175
+     }
+    ]
    },
    {
     "tag": "#GJUPLGPGR",
@@ -220,7 +228,15 @@
     "name": "PaiiinZz",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#PG920QVQG",
+      "stars": 2,
+      "destruction": 94,
+      "duration": 169
+     }
+    ]
    },
    {
     "tag": "#82Q0PGV8G",

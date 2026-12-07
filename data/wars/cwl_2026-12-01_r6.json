@@ -1,0 +1,294 @@
+{
+ "id": "cwl_2026-12-01_r6",
+ "type": "cwl",
+ "season": "2026-12-01",
+ "round": 6,
+ "war_tag": "#8RUQ8YJYY",
+ "state": "inWar",
+ "start": "2026-12-07T20:48:45Z",
+ "end": "2026-12-08T20:48:45Z",
+ "team_size": 15,
+ "attacks_per_member": 1,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 3,
+  "destruction": 6.67,
+  "members": [
+   {
+    "tag": "#Q9LGCJRPY",
+    "name": "lucas 2",
+    "th": 19,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#8CQQG8J88",
+    "name": "ZOM3R",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GVYPV8PJG",
+    "name": "lamb",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#PVJJGC8GY",
+    "name": "D1ZZZoe",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#R2RV2RRV0",
+    "name": "Greeyhawk_Jr",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 9,
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     }
+    ]
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#9RCU8VC0",
+  "name": "Dragon boys",
+  "stars": 17,
+  "destruction": 38.67,
+  "members": [
+   {
+    "tag": "#2CVRRP8QJ",
+    "name": "Mariska",
+    "th": 19,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#RPLU0PGY",
+    "name": "$--djayro--$",
+    "th": 19,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#2889PC89C",
+    "name": "jelle",
+    "th": 19,
+    "pos": 5,
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
+   },
+   {
+    "tag": "#PYYR2V90",
+    "name": "Poppetje1",
+    "th": 18,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#20QY2UYQ2",
+    "name": "boboss",
+    "th": 19,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#YPUULCPP0",
+    "name": "JTMinimax",
+    "th": 19,
+    "pos": 20,
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     }
+    ]
+   },
+   {
+    "tag": "#9U0P9GJ0C",
+    "name": "joeri 3.0",
+    "th": 19,
+    "pos": 17,
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
+   },
+   {
+    "tag": "#RQRUC0LU",
+    "name": "♾️DRIVER♾️",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 158
+     }
+    ]
+   },
+   {
+    "tag": "#2Y2LYLVJG",
+    "name": "probo123",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#R2GGCQUG",
+    "name": "Thierry. M.",
+    "th": 19,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#9JUCCVULC",
+    "name": "Thierry 4",
+    "th": 19,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#29PUU9LVP",
+    "name": "Bastiaan",
+    "th": 19,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#2U9VU2L2L",
+    "name": "CL0WN",
+    "th": 19,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#Y9L2Y8CJ",
+    "name": "joeri",
+    "th": 19,
+    "pos": 11,
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#Q9LGCJRPY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 82
+     }
+    ]
+   },
+   {
+    "tag": "#LJR0JR9UG",
+    "name": "DeBrugH",
+    "th": 19,
+    "pos": 22,
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#GCG2PYY2R",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
+   }
+  ]
+ }
+}
