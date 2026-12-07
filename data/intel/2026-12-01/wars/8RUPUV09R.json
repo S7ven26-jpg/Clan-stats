@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RUPUV09R",
  "round": 5,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-06T20:10:38Z",
  "end": "2026-12-07T20:10:38Z",
  "team_size": 15,
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 39,
-  "destruction": 91.47,
+  "stars": 42,
+  "destruction": 98.13,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -106,7 +106,15 @@
     "name": "lamb",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#P098VU2CG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#LCUVG0202",

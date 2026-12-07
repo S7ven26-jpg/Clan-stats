@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RUPUV8U9",
  "round": 5,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-06T20:10:40Z",
  "end": "2026-12-07T20:10:40Z",
  "team_size": 15,
@@ -241,8 +241,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 24,
-  "destruction": 59.07,
+  "stars": 42,
+  "destruction": 99.07,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -264,7 +264,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#R9CG2P8R8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -286,7 +294,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#LY88VY8QQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 179
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -323,7 +339,15 @@
     "name": "Анжи сила",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#G2GLLLC9P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
@@ -390,14 +414,30 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#LJ02YLY9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 175
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
@@ -419,7 +459,15 @@
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#Y9JYGUJ99",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    }
   ]
  }

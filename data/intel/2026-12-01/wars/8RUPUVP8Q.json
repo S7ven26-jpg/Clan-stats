@@ -1,22 +1,30 @@
 {
  "war_tag": "#8RUPUVP8Q",
  "round": 5,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-06T20:10:42Z",
  "end": "2026-12-07T20:10:42Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 33,
-  "destruction": 79.33,
+  "stars": 35,
+  "destruction": 83.73,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#GJUPLGPGR",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 107
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
@@ -233,8 +241,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 22,
-  "destruction": 58.87,
+  "stars": 25,
+  "destruction": 65.53,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -286,7 +294,15 @@
     "name": "Julian",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#9U0P9GJ0C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#L2CPLVYVC",
