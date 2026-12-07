@@ -209,8 +209,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 24,
-  "destruction": 53.33,
+  "stars": 25,
+  "destruction": 58.8,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -372,7 +372,15 @@
     "name": "Najma",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#9UP8UYQJ8",
+      "stars": 1,
+      "destruction": 82,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#9JVJ0G0JU",

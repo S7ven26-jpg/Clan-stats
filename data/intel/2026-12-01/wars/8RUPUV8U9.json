@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 38,
-  "destruction": 88.4,
+  "stars": 40,
+  "destruction": 93.53,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -166,7 +166,15 @@
     "name": "ridvan67",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#YVLV9YJLP",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 116
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
