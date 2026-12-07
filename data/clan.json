@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89650,
- "bb_points": 29105,
+ "bb_points": 29113,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -85,9 +85,9 @@
    "th": 19,
    "exp": 223,
    "trophies": 0,
-   "bb_trophies": 3935,
+   "bb_trophies": 3939,
    "rank": 2,
-   "donations": 234,
+   "donations": 295,
    "received": 516,
    "league": "Unranked"
   },
@@ -153,7 +153,7 @@
    "bb_trophies": 3645,
    "rank": 7,
    "donations": 85,
-   "received": 421,
+   "received": 462,
    "league": "Unranked"
   },
   {
@@ -270,7 +270,7 @@
    "bb_trophies": 3461,
    "rank": 16,
    "donations": 924,
-   "received": 1431,
+   "received": 1464,
    "league": "Unranked"
   },
   {
@@ -306,10 +306,10 @@
    "th": 15,
    "exp": 211,
    "trophies": 0,
-   "bb_trophies": 3418,
+   "bb_trophies": 3416,
    "rank": 19,
    "donations": 1205,
-   "received": 952,
+   "received": 984,
    "league": "Unranked"
   },
   {
@@ -319,9 +319,9 @@
    "th": 16,
    "exp": 174,
    "trophies": 0,
-   "bb_trophies": 2786,
+   "bb_trophies": 2812,
    "rank": 20,
-   "donations": 178,
+   "donations": 223,
    "received": 0,
    "league": "Unranked"
   },
@@ -343,7 +343,7 @@
    "name": "Siegfried",
    "role": "member",
    "th": 16,
-   "exp": 118,
+   "exp": 119,
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 22,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T10:11:54Z"
+ "fetched": "2026-12-07T14:02:21Z"
 }
