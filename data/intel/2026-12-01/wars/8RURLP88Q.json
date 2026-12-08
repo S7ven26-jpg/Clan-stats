@@ -1,7 +1,7 @@
 {
  "war_tag": "#8RURLP88Q",
  "round": 7,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-08T21:34:53Z",
  "end": "2026-12-09T21:34:53Z",
  "team_size": 15,
@@ -121,8 +121,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 6,
+  "destruction": 13.33,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -164,7 +164,15 @@
     "name": "FloWack23",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#2VJ09YRR9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#89U9982JV",
@@ -199,7 +207,15 @@
     "name": "JohnausLissabon",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#YL90PPGY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 159
+     }
+    ]
    },
    {
     "tag": "#P2QJUGJ0C",

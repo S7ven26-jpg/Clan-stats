@@ -1,15 +1,15 @@
 {
  "war_tag": "#8RURL9GPC",
  "round": 7,
- "state": "preparation",
+ "state": "inWar",
  "start": "2026-12-08T21:35:46Z",
  "end": "2026-12-09T21:35:46Z",
  "team_size": 15,
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 10,
+  "destruction": 25.07,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -30,7 +30,15 @@
     "name": "jelle",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#8PJCUJJC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 106
+     }
+    ]
    },
    {
     "tag": "#PYYR2V90",
@@ -51,7 +59,15 @@
     "name": "JTMinimax",
     "th": 19,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#GRL8UPLPV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 85
+     }
+    ]
    },
    {
     "tag": "#RQRUC0LU",
@@ -79,7 +95,15 @@
     "name": "Robin M",
     "th": 19,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#Q2LPP9908",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
@@ -114,15 +138,23 @@
     "name": "DeBrugH",
     "th": 19,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8JGCR880U",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 180
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 2,
+  "destruction": 5.8,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -220,7 +252,15 @@
     "name": "волк",
     "th": 18,
     "pos": 25,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#LJR0JR9UG",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 93
+     }
+    ]
    },
    {
     "tag": "#8PJCUJJC0",
