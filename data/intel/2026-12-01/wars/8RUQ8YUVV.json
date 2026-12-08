@@ -241,15 +241,23 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 26,
-  "destruction": 59.4,
+  "stars": 36,
+  "destruction": 87.47,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#LY88VY8QQ",
+      "stars": 1,
+      "destruction": 94,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -286,7 +294,15 @@
     "name": "Miqo",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#8CVQPY0L8",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 97
+     }
+    ]
    },
    {
     "tag": "#R0VLY0L0",
@@ -308,7 +324,15 @@
     "name": "Kwei Cheng",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#QP0U0PCRV",
+      "stars": 2,
+      "destruction": 64,
+      "duration": 69
+     }
+    ]
    },
    {
     "tag": "#VL8CV98Y",
@@ -420,14 +444,30 @@
     "name": "Najma",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#PQRCYQYV9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 94
+     }
+    ]
    },
    {
     "tag": "#9JVJ0G0JU",
     "name": "WEWE GOMBEL",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#Y9JYGUJ99",
+      "stars": 2,
+      "destruction": 79,
+      "duration": 92
+     }
+    ]
    }
   ]
  }

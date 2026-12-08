@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89400,
- "bb_points": 29148,
+ "bb_points": 29153,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -74,7 +74,7 @@
    "trophies": 112,
    "bb_trophies": 4791,
    "rank": 1,
-   "donations": 468,
+   "donations": 498,
    "received": 519,
    "league": "Titan League I"
   },
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 387,
+   "trophies": 407,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 1441,
@@ -161,7 +161,7 @@
    "name": "Abusamadres",
    "role": "coLeader",
    "th": 17,
-   "exp": 177,
+   "exp": 178,
    "trophies": 0,
    "bb_trophies": 3123,
    "rank": 8,
@@ -253,11 +253,11 @@
    "role": "member",
    "th": 18,
    "exp": 185,
-   "trophies": 69,
+   "trophies": 108,
    "bb_trophies": 3513,
    "rank": 15,
-   "donations": 979,
-   "received": 1547,
+   "donations": 1030,
+   "received": 1600,
    "league": "Unranked"
   },
   {
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 96,
+   "trophies": 234,
    "bb_trophies": 2773,
    "rank": 17,
    "donations": 29,
@@ -305,11 +305,11 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 58,
+   "trophies": 98,
    "bb_trophies": 3440,
    "rank": 19,
-   "donations": 1328,
-   "received": 1067,
+   "donations": 1381,
+   "received": 1149,
    "league": "Unranked"
   },
   {
@@ -318,10 +318,10 @@
    "role": "admin",
    "th": 16,
    "exp": 174,
-   "trophies": 9,
-   "bb_trophies": 2812,
+   "trophies": 60,
+   "bb_trophies": 2832,
    "rank": 20,
-   "donations": 223,
+   "donations": 224,
    "received": 0,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T11:21:22Z"
+ "fetched": "2026-12-08T15:26:30Z"
 }

@@ -209,8 +209,8 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 27,
-  "destruction": 64.33,
+  "stars": 33,
+  "destruction": 77.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -336,14 +336,30 @@
     "name": "Thierry. M.",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#GLVJLU020",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#9JUCCVULC",
     "name": "Thierry 4",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 100
+     }
+    ]
    },
    {
     "tag": "#29PUU9LVP",
