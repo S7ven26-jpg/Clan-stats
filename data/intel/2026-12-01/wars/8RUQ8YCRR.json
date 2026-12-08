@@ -8,15 +8,23 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 42,
+  "destruction": 93.33,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
@@ -165,7 +173,15 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 144
+     }
+    ]
    },
    {
     "tag": "#YP0R2UL8J",
