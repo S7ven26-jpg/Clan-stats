@@ -8,8 +8,8 @@
  "a": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 18,
-  "destruction": 51.53,
+  "stars": 24,
+  "destruction": 64.6,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -53,7 +53,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#PCR0GL28",
+      "stars": 2,
+      "destruction": 63,
+      "duration": 166
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -90,7 +98,15 @@
     "name": "Анжи сила",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#8UYYGRUC",
+      "stars": 2,
+      "destruction": 56,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
@@ -186,7 +202,15 @@
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#P2LJJRVYU",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 180
+     }
+    ]
    }
   ]
  },

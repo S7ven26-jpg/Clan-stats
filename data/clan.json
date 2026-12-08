@@ -74,7 +74,7 @@
    "trophies": 112,
    "bb_trophies": 4791,
    "rank": 1,
-   "donations": 530,
+   "donations": 640,
    "received": 519,
    "league": "Titan League I"
   },
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 0,
+   "trophies": 133,
    "bb_trophies": 3859,
    "rank": 9,
    "donations": 0,
@@ -253,11 +253,11 @@
    "role": "member",
    "th": 18,
    "exp": 185,
-   "trophies": 108,
+   "trophies": 112,
    "bb_trophies": 3513,
    "rank": 15,
-   "donations": 1030,
-   "received": 1600,
+   "donations": 1033,
+   "received": 1683,
    "league": "Unranked"
   },
   {
@@ -305,11 +305,11 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 98,
+   "trophies": 132,
    "bb_trophies": 3440,
    "rank": 19,
-   "donations": 1381,
-   "received": 1149,
+   "donations": 1434,
+   "received": 1232,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 143,
-   "trophies": 29,
+   "trophies": 58,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -417,6 +417,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#R8U0YL9LL",
+   "name": "Kelsier",
+   "role": "member",
+   "th": 15,
+   "exp": 84,
+   "trophies": 30,
+   "bb_trophies": 1977,
+   "rank": 28,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GRGPG228C",
    "name": "diego29",
    "role": "member",
@@ -424,19 +437,6 @@
    "exp": 127,
    "trophies": 0,
    "bb_trophies": 2281,
-   "rank": 28,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R8U0YL9LL",
-   "name": "Kelsier",
-   "role": "member",
-   "th": 15,
-   "exp": 84,
-   "trophies": 0,
-   "bb_trophies": 1977,
    "rank": 29,
    "donations": 0,
    "received": 0,
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T17:52:28Z"
+ "fetched": "2026-12-08T18:54:58Z"
 }

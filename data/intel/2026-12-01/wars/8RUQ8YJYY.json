@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 27,
-  "destruction": 69.93,
+  "stars": 34,
+  "destruction": 88.8,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -83,14 +83,30 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#2U9VU2L2L",
+      "stars": 2,
+      "destruction": 98,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",
     "name": "lamb",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#PYYR2V90",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#PVJJGC8GY",
@@ -157,7 +173,15 @@
     "name": "Greeyhawk_Jr",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#9U0P9GJ0C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 100
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -209,15 +233,23 @@
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 39,
-  "destruction": 91.0,
+  "stars": 41,
+  "destruction": 97.2,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#8CQQG8J88",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
