@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89400,
- "bb_points": 29125,
+ "bb_points": 29148,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -66,30 +66,30 @@
  "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
  "members": [
   {
-   "tag": "#P0YRJCV",
-   "name": "S7ven26",
-   "role": "coLeader",
-   "th": 19,
-   "exp": 223,
-   "trophies": 72,
-   "bb_trophies": 3939,
-   "rank": 1,
-   "donations": 390,
-   "received": 676,
-   "league": "Unranked"
-  },
-  {
    "tag": "#8CQQG8J88",
    "name": "ZOM3R",
    "role": "member",
    "th": 18,
    "exp": 233,
-   "trophies": 8,
+   "trophies": 112,
    "bb_trophies": 4791,
-   "rank": 2,
-   "donations": 366,
+   "rank": 1,
+   "donations": 468,
    "received": 519,
    "league": "Titan League I"
+  },
+  {
+   "tag": "#P0YRJCV",
+   "name": "S7ven26",
+   "role": "coLeader",
+   "th": 19,
+   "exp": 223,
+   "trophies": 83,
+   "bb_trophies": 3939,
+   "rank": 2,
+   "donations": 390,
+   "received": 716,
+   "league": "Unranked"
   },
   {
    "tag": "#2U8JYG9V8",
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 40,
+   "trophies": 51,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 177,
@@ -253,11 +253,11 @@
    "role": "member",
    "th": 18,
    "exp": 185,
-   "trophies": 29,
-   "bb_trophies": 3467,
+   "trophies": 69,
+   "bb_trophies": 3513,
    "rank": 15,
-   "donations": 928,
-   "received": 1464,
+   "donations": 979,
+   "received": 1547,
    "league": "Unranked"
   },
   {
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 41,
+   "trophies": 96,
    "bb_trophies": 2773,
    "rank": 17,
    "donations": 29,
@@ -305,11 +305,11 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 18,
+   "trophies": 58,
    "bb_trophies": 3440,
    "rank": 19,
-   "donations": 1275,
-   "received": 984,
+   "donations": 1328,
+   "received": 1067,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 102,
-   "trophies": 0,
+   "trophies": 25,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T08:41:30Z"
+ "fetched": "2026-12-08T11:21:22Z"
 }
