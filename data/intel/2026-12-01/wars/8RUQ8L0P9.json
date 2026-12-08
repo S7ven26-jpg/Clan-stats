@@ -8,8 +8,8 @@
  "a": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 15,
-  "destruction": 43.8,
+  "stars": 17,
+  "destruction": 47.27,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -141,7 +141,15 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#YQU999U9",
+      "stars": 2,
+      "destruction": 52,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",
