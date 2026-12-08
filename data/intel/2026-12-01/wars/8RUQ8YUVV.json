@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 29,
-  "destruction": 64.8,
+  "stars": 35,
+  "destruction": 78.13,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -195,14 +195,30 @@
     "name": "SoYuTcA",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#VL8CV98Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 75
+     }
+    ]
    },
    {
     "tag": "#YGV8URV9P",
     "name": "YUSUF EMİR",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#2L222P2GU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
+     }
+    ]
    }
   ]
  },

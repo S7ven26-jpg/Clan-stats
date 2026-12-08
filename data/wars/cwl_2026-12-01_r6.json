@@ -12,15 +12,23 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 14,
-  "destruction": 33.2,
+  "stars": 20,
+  "destruction": 51.67,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
     "name": "lucas 2",
     "th": 19,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#9JUCCVULC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#QRUR00J0P",
@@ -122,7 +130,15 @@
     "name": "8A",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#20QY2UYQ2",
+      "stars": 2,
+      "destruction": 87,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -151,7 +167,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#2Y2LYLVJG",
+      "stars": 1,
+      "destruction": 90,
+      "duration": 148
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
