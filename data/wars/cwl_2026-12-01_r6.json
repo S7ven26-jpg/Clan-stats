@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 34,
-  "destruction": 88.8,
+  "stars": 37,
+  "destruction": 95.47,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -50,7 +50,15 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#29PUU9LVP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#8CQQG8J88",

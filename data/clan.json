@@ -74,7 +74,7 @@
    "trophies": 112,
    "bb_trophies": 4791,
    "rank": 1,
-   "donations": 640,
+   "donations": 664,
    "received": 519,
    "league": "Titan League I"
   },
@@ -84,10 +84,10 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 83,
+   "trophies": 112,
    "bb_trophies": 3939,
    "rank": 2,
-   "donations": 390,
+   "donations": 553,
    "received": 716,
    "league": "Unranked"
   },
@@ -136,10 +136,10 @@
    "role": "coLeader",
    "th": 17,
    "exp": 182,
-   "trophies": 51,
+   "trophies": 160,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 177,
+   "donations": 258,
    "received": 519,
    "league": "Unranked"
   },
@@ -170,6 +170,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#R0GVRJ00C",
+   "name": "8A2",
+   "role": "admin",
+   "th": 17,
+   "exp": 137,
+   "trophies": 188,
+   "bb_trophies": 1970,
+   "rank": 9,
+   "donations": 173,
+   "received": 517,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GVYPV8PJG",
    "name": "lamb",
    "role": "admin",
@@ -177,22 +190,9 @@
    "exp": 159,
    "trophies": 133,
    "bb_trophies": 3859,
-   "rank": 9,
+   "rank": 10,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R0GVRJ00C",
-   "name": "8A2",
-   "role": "admin",
-   "th": 17,
-   "exp": 137,
-   "trophies": 0,
-   "bb_trophies": 1970,
-   "rank": 10,
-   "donations": 173,
-   "received": 517,
    "league": "Unranked"
   },
   {
@@ -214,7 +214,7 @@
    "role": "admin",
    "th": 16,
    "exp": 153,
-   "trophies": 9,
+   "trophies": 100,
    "bb_trophies": 2470,
    "rank": 12,
    "donations": 0,
@@ -257,7 +257,7 @@
    "bb_trophies": 3513,
    "rank": 15,
    "donations": 1033,
-   "received": 1683,
+   "received": 1735,
    "league": "Unranked"
   },
   {
@@ -309,7 +309,7 @@
    "bb_trophies": 3440,
    "rank": 19,
    "donations": 1434,
-   "received": 1232,
+   "received": 1285,
    "league": "Unranked"
   },
   {
@@ -360,7 +360,7 @@
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 23,
-   "donations": 14,
+   "donations": 17,
    "received": 0,
    "league": "Unranked"
   },
@@ -426,7 +426,7 @@
    "bb_trophies": 1977,
    "rank": 28,
    "donations": 0,
-   "received": 0,
+   "received": 166,
    "league": "Unranked"
   },
   {
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T18:54:58Z"
+ "fetched": "2026-12-08T20:00:39Z"
 }

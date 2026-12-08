@@ -1513,12 +1513,6 @@
       "pos": 10
      },
      {
-      "tag": "#GLVJLU020",
-      "name": "×{•KAISER•}×",
-      "th": 17,
-      "pos": 12
-     },
-     {
       "tag": "#GVYPV8PJG",
       "name": "lamb",
       "th": 17,
@@ -1535,6 +1529,12 @@
       "name": "lucas 2",
       "th": 19,
       "pos": 18
+     },
+     {
+      "tag": "#R0GVRJ00C",
+      "name": "8A2",
+      "th": 17,
+      "pos": 19
      },
      {
       "tag": "#LCUVG0202",
@@ -1642,7 +1642,7 @@
      }
     ]
    },
-   "captured": "2026-12-08T08:41:22Z"
+   "captured": "2026-12-08T20:00:26Z"
   }
  },
  "rounds_published": 7,

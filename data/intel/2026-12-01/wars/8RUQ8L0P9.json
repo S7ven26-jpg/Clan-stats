@@ -8,8 +8,8 @@
  "a": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 24,
-  "destruction": 64.6,
+  "stars": 29,
+  "destruction": 77.2,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -31,7 +31,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#QYQ9LVYVR",
+      "stars": 2,
+      "destruction": 61,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -113,7 +121,15 @@
     "name": "Ганц",
     "th": 19,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#P2QJUGJ0C",
+      "stars": 2,
+      "destruction": 83,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#Y0U9CJ0UG",
@@ -180,7 +196,15 @@
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#82Q0PGV8G",
+      "stars": 1,
+      "destruction": 45,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
@@ -217,8 +241,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 29,
-  "destruction": 71.13,
+  "stars": 32,
+  "destruction": 77.8,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -270,7 +294,15 @@
     "name": "Julian",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#QJGGQVPPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     }
+    ]
    },
    {
     "tag": "#L2CPLVYVC",
