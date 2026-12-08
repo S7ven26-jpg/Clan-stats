@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 25,
-  "destruction": 63.8,
+  "stars": 27,
+  "destruction": 69.93,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -194,15 +194,23 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2CVRRP8QJ",
+      "stars": 2,
+      "destruction": 92,
+      "duration": 149
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 24,
-  "destruction": 57.67,
+  "stars": 27,
+  "destruction": 64.33,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -349,7 +357,15 @@
     "name": "CL0WN",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#Y9L2Y8CJ",

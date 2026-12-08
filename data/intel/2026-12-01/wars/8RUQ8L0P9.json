@@ -177,8 +177,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 24,
-  "destruction": 58.6,
+  "stars": 26,
+  "destruction": 64.47,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -310,7 +310,15 @@
     "name": "$Compton$",
     "th": 19,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#Y0U9CJ0UG",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#9QJ0LGP2P",
