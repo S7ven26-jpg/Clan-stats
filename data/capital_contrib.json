@@ -1,5 +1,5 @@
 {
- "clan_members": 36,
+ "clan_members": 37,
  "members": [
   {
    "tag": "#2Q0V908P",
@@ -167,6 +167,11 @@
    "contributed": 991369
   },
   {
+   "tag": "#R8U0YL9LL",
+   "name": "Kelsier",
+   "contributed": 132560
+  },
+  {
    "tag": "#Y8UQPVYQ",
    "name": "Mucio_Avepa",
    "contributed": 606987
@@ -182,5 +187,5 @@
    "contributed": 1359605
   }
  ],
- "fetched": "2026-12-08T05:57:03Z"
+ "fetched": "2026-12-08T17:52:26Z"
 }

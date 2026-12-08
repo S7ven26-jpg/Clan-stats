@@ -8,8 +8,8 @@
  "a": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 17,
-  "destruction": 47.27,
+  "stars": 18,
+  "destruction": 51.53,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -75,7 +75,15 @@
     "name": "R_o_m_a`",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#GJUPLGPGR",
+      "stars": 1,
+      "destruction": 64,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#PCP9882V0",
@@ -185,8 +193,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 26,
-  "destruction": 64.47,
+  "stars": 29,
+  "destruction": 71.13,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -311,7 +319,15 @@
     "name": "JohnausLissabon",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#YGYUJLPGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 150
+     }
+    ]
    },
    {
     "tag": "#P2QJUGJ0C",
