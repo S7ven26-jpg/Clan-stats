@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 12,
+  "destruction": 26.67,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -80,7 +80,15 @@
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#JP2ULGP2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 86
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
@@ -108,14 +116,30 @@
     "name": "Kalia",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#2PY0Q8P92",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 148
+     }
+    ]
    },
    {
     "tag": "#GG8YP8QQ8",
     "name": "sopho",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#8YJ892RC0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#P098VU2CG",
