@@ -4,7 +4,7 @@
  "description": "Clan Activo y amigable. Buscamos gente activa para guerra y subir de rango en liga de clanes . Si sos respetuoso , buena onda y competivo no dudes en unirte 💪🏽💪🏽",
  "type": "open",
  "level": 14,
- "points": 89650,
+ "points": 89400,
  "bb_points": 29128,
  "capital_points": 2911,
  "war_frequency": "always",
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 18,
    "exp": 230,
-   "trophies": 0,
+   "trophies": 13,
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 332,
@@ -131,6 +131,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 182,
+   "trophies": 40,
+   "bb_trophies": 3645,
+   "rank": 6,
+   "donations": 177,
+   "received": 519,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GCG2PYY2R",
    "name": "Greeyhawk",
    "role": "coLeader",
@@ -138,23 +151,10 @@
    "exp": 177,
    "trophies": 0,
    "bb_trophies": 3016,
-   "rank": 6,
-   "donations": 93,
-   "received": 658,
-   "league": "Gold League II"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 182,
-   "trophies": 0,
-   "bb_trophies": 3645,
    "rank": 7,
-   "donations": 177,
-   "received": 519,
-   "league": "Unranked"
+   "donations": 93,
+   "received": 713,
+   "league": "Gold League II"
   },
   {
    "tag": "#QCPVC0GU0",
@@ -209,19 +209,6 @@
    "league": "Unranked"
   },
   {
-   "tag": "#PVJJGC8GY",
-   "name": "D1ZZZoe",
-   "role": "admin",
-   "th": 19,
-   "exp": 188,
-   "trophies": 0,
-   "bb_trophies": 2884,
-   "rank": 12,
-   "donations": 15,
-   "received": 59,
-   "league": "Unranked"
-  },
-  {
    "tag": "#GCQRV9U0R",
    "name": "martin",
    "role": "admin",
@@ -229,9 +216,22 @@
    "exp": 153,
    "trophies": 0,
    "bb_trophies": 2470,
-   "rank": 13,
+   "rank": 12,
    "donations": 0,
    "received": 0,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#PVJJGC8GY",
+   "name": "D1ZZZoe",
+   "role": "admin",
+   "th": 19,
+   "exp": 188,
+   "trophies": 80,
+   "bb_trophies": 2884,
+   "rank": 13,
+   "donations": 15,
+   "received": 59,
    "league": "Unranked"
   },
   {
@@ -279,7 +279,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 15,
+   "trophies": 41,
    "bb_trophies": 2773,
    "rank": 17,
    "donations": 29,
@@ -305,10 +305,10 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 0,
+   "trophies": 18,
    "bb_trophies": 3440,
    "rank": 19,
-   "donations": 1220,
+   "donations": 1275,
    "received": 984,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-07T21:40:41Z"
+ "fetched": "2026-12-08T01:00:25Z"
 }
