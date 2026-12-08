@@ -3,13 +3,13 @@
  "round": 6,
  "state": "inWar",
  "start": "2026-12-07T20:48:49Z",
- "end": "2026-12-08T20:48:49Z",
+ "end": "2026-12-08T21:21:49Z",
  "team_size": 15,
  "a": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 14,
-  "destruction": 38.07,
+  "stars": 15,
+  "destruction": 43.8,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -111,7 +111,15 @@
     "name": "RIZA>05",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#QU8G9V8V",
+      "stars": 1,
+      "destruction": 86,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QRYJY0YJY",

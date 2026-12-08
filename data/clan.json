@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89400,
- "bb_points": 29128,
+ "bb_points": 29125,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -92,6 +92,19 @@
    "league": "Titan League I"
   },
   {
+   "tag": "#2U8JYG9V8",
+   "name": "kevin daniel",
+   "role": "member",
+   "th": 19,
+   "exp": 222,
+   "trophies": 387,
+   "bb_trophies": 3800,
+   "rank": 3,
+   "donations": 1441,
+   "received": 2077,
+   "league": "Titan League I"
+  },
+  {
    "tag": "#8LR9GY8V9",
    "name": "Andrewx0202",
    "role": "member",
@@ -99,23 +112,10 @@
    "exp": 231,
    "trophies": 256,
    "bb_trophies": 3411,
-   "rank": 3,
+   "rank": 4,
    "donations": 386,
    "received": 114,
    "league": "Unranked"
-  },
-  {
-   "tag": "#2U8JYG9V8",
-   "name": "kevin daniel",
-   "role": "member",
-   "th": 19,
-   "exp": 222,
-   "trophies": 0,
-   "bb_trophies": 3800,
-   "rank": 4,
-   "donations": 1441,
-   "received": 1451,
-   "league": "Titan League I"
   },
   {
    "tag": "#R2C8PUVQJ",
@@ -126,7 +126,7 @@
    "trophies": 0,
    "bb_trophies": 2486,
    "rank": 5,
-   "donations": 2094,
+   "donations": 2656,
    "received": 469,
    "league": "Unranked"
   },
@@ -187,11 +187,11 @@
    "name": "8A2",
    "role": "admin",
    "th": 17,
-   "exp": 136,
+   "exp": 137,
    "trophies": 0,
    "bb_trophies": 1970,
    "rank": 10,
-   "donations": 109,
+   "donations": 173,
    "received": 517,
    "league": "Unranked"
   },
@@ -430,6 +430,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GJ92LJP0Y",
+   "name": "kojiro_PK",
+   "role": "member",
+   "th": 13,
+   "exp": 103,
+   "trophies": 19,
+   "bb_trophies": 2348,
+   "rank": 29,
+   "donations": 43,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#QJQ0U9RGV",
    "name": "ave fenix",
    "role": "leader",
@@ -437,23 +450,10 @@
    "exp": 152,
    "trophies": 0,
    "bb_trophies": 2600,
-   "rank": 29,
+   "rank": 30,
    "donations": 0,
    "received": 0,
    "league": "Master League III"
-  },
-  {
-   "tag": "#GJ92LJP0Y",
-   "name": "kojiro_PK",
-   "role": "member",
-   "th": 13,
-   "exp": 103,
-   "trophies": 0,
-   "bb_trophies": 2348,
-   "rank": 30,
-   "donations": 43,
-   "received": 0,
-   "league": "Unranked"
   },
   {
    "tag": "#QGCV09UU9",
@@ -514,7 +514,7 @@
    "th": 15,
    "exp": 134,
    "trophies": 0,
-   "bb_trophies": 2727,
+   "bb_trophies": 2715,
    "rank": 35,
    "donations": 0,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T05:57:05Z"
+ "fetched": "2026-12-08T08:41:30Z"
 }

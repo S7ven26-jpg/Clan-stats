@@ -1239,7 +1239,7 @@
    "war_tag": "#8RUQ8YJYY",
    "state": "inWar",
    "start": "2026-12-07T20:48:45Z",
-   "end": "2026-12-08T20:48:45Z",
+   "end": "2026-12-08T21:21:05Z",
    "team_size": 15,
    "ours": {
     "tag": "#2RP29GPCG",
@@ -1437,14 +1437,14 @@
      }
     ]
    },
-   "captured": "2026-12-07T21:40:31Z"
+   "captured": "2026-12-08T08:41:21Z"
   },
   "7": {
    "round": 7,
    "war_tag": "#8RURL9YJ9",
    "state": "preparation",
-   "start": "2026-12-08T21:03:34Z",
-   "end": "2026-12-09T21:03:34Z",
+   "start": "2026-12-08T21:35:11Z",
+   "end": "2026-12-09T21:35:11Z",
    "team_size": 15,
    "ours": {
     "tag": "#2RP29GPCG",
@@ -1642,7 +1642,7 @@
      }
     ]
    },
-   "captured": "2026-12-07T21:40:31Z"
+   "captured": "2026-12-08T08:41:22Z"
   }
  },
  "rounds_published": 7,

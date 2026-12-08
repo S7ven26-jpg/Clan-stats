@@ -3,13 +3,13 @@
  "round": 6,
  "state": "inWar",
  "start": "2026-12-07T20:48:48Z",
- "end": "2026-12-08T20:48:48Z",
+ "end": "2026-12-08T21:21:35Z",
  "team_size": 15,
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 35,
-  "destruction": 78.13,
+  "stars": 39,
+  "destruction": 87.27,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -151,7 +151,15 @@
     "name": "aslan__",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#RV9PQQ9V",
+      "stars": 2,
+      "destruction": 60,
+      "duration": 98
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
@@ -173,7 +181,15 @@
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#Y2J9V2JQR",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",
@@ -225,8 +241,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 14,
-  "destruction": 35.6,
+  "stars": 23,
+  "destruction": 52.73,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -291,7 +307,15 @@
     "name": "FIRMAN FLN",
     "th": 19,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#R2JYYUUJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 72
+     }
+    ]
    },
    {
     "tag": "#RV9PQQ9V",
@@ -313,7 +337,15 @@
     "name": "Tukang Suntik",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#8VJPLYCYQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#8CYRR0JG0",
@@ -350,7 +382,15 @@
     "name": "Nicky Shinten",
     "th": 18,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#R9CG2P8R8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 64
+     }
+    ]
    },
    {
     "tag": "#VL9PLJGC",

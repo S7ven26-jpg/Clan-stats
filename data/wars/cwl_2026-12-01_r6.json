@@ -6,7 +6,7 @@
  "war_tag": "#8RUQ8YJYY",
  "state": "inWar",
  "start": "2026-12-07T20:48:45Z",
- "end": "2026-12-08T20:48:45Z",
+ "end": "2026-12-08T21:21:05Z",
  "team_size": 15,
  "attacks_per_member": 1,
  "clan": {
@@ -189,8 +189,8 @@
  "opponent": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 17,
-  "destruction": 38.67,
+  "stars": 21,
+  "destruction": 51.0,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -204,7 +204,15 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#8LR9GY8V9",
+      "stars": 1,
+      "destruction": 85,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
@@ -226,7 +234,15 @@
     "name": "Poppetje1",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#GVYPV8PJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     }
+    ]
    },
    {
     "tag": "#20QY2UYQ2",
