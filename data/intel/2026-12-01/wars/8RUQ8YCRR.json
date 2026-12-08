@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 24,
-  "destruction": 53.33,
+  "stars": 27,
+  "destruction": 60.0,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -178,15 +178,23 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#8R8R8V8PJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 26,
-  "destruction": 65.47,
+  "stars": 29,
+  "destruction": 72.13,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -297,7 +305,15 @@
     "name": "SAHIL GEN3",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2V00CPY8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#P08Y2JQV8",

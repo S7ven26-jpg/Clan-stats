@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 20,
-  "destruction": 51.67,
+  "stars": 22,
+  "destruction": 57.13,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -108,7 +108,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#LJR0JR9UG",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -189,8 +197,8 @@
  "opponent": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 21,
-  "destruction": 51.0,
+  "stars": 24,
+  "destruction": 57.67,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -249,7 +257,15 @@
     "name": "boboss",
     "th": 19,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#YPUULCPP0",

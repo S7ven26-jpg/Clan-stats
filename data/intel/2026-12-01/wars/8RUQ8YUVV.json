@@ -241,8 +241,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 23,
-  "destruction": 52.73,
+  "stars": 26,
+  "destruction": 59.4,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -293,7 +293,15 @@
     "name": "Ferdy™",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#G99L2YV0U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     }
+    ]
    },
    {
     "tag": "#CVVUJCUU",

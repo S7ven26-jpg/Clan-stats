@@ -177,8 +177,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 9,
-  "destruction": 25.27,
+  "stars": 21,
+  "destruction": 51.93,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -200,14 +200,30 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#YVLV9YJLP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",
     "name": "Blut Phil",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#9RRL9GP8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#PCR0GL28",
@@ -221,7 +237,15 @@
     "name": "Rudi A4",
     "th": 19,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#QRYJY0YJY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#YQU999U9",
@@ -315,7 +339,15 @@
     "name": "Andiiii",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#PCP9882V0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 137
+     }
+    ]
    }
   ]
  }
