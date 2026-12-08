@@ -8,15 +8,23 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 26,
+  "destruction": 59.67,
   "members": [
    {
     "tag": "#LJ02YLY9",
     "name": "AmIMad",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#LC2Q0CG8L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 168
+     }
+    ]
    },
    {
     "tag": "#G2GLLLC9P",
@@ -45,7 +53,15 @@
     "name": "TÜĞBAA",
     "th": 16,
     "pos": 26,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#LV0VR88U2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 101
+     }
+    ]
    },
    {
     "tag": "#22UV8GVLR",
@@ -111,7 +127,15 @@
     "name": "karizmatik",
     "th": 16,
     "pos": 27,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#LRVLU9P89",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#PQRCYQYV9",
@@ -125,7 +149,15 @@
     "name": "Fanta",
     "th": 15,
     "pos": 30,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8VJ9YL029",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 70
+     }
+    ]
    },
    {
     "tag": "#Y9JYGUJ99",
