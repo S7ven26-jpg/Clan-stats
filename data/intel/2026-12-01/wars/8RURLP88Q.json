@@ -225,8 +225,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 29,
-  "destruction": 70.6,
+  "stars": 37,
+  "destruction": 88.53,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -315,7 +315,15 @@
     "name": "timoldi",
     "th": 19,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#2QPVYVL8P",
+      "stars": 2,
+      "destruction": 69,
+      "duration": 73
+     }
+    ]
    },
    {
     "tag": "#P2LJJRVYU",
@@ -397,7 +405,15 @@
     "name": "Chase",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#P098VU2CG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 93
+     }
+    ]
    },
    {
     "tag": "#P8UCJ09VR",
@@ -419,7 +435,15 @@
     "name": "Andiiii",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#9UP8JCCLV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 161
+     }
+    ]
    }
   ]
  }

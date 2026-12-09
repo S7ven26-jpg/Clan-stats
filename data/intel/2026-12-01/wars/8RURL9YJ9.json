@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 34,
-  "destruction": 77.27,
+  "stars": 42,
+  "destruction": 96.47,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -76,7 +76,15 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#9JVJ0G0JU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#GVYPV8PJG",
@@ -113,7 +121,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#Y8R29YLCC",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
@@ -165,7 +181,15 @@
     "name": "Greeyhawk_Jr",
     "th": 18,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#RV9PQQ9V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -217,15 +241,23 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 33,
-  "destruction": 79.0,
+  "stars": 38,
+  "destruction": 91.87,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
     "name": "Dukun Cabul",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#8LR9GY8V9",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#P82RQJU99",
@@ -337,7 +369,15 @@
     "name": "Tukang Suntik",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#GVYPV8PJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
+     }
+    ]
    },
    {
     "tag": "#8CYRR0JG0",
