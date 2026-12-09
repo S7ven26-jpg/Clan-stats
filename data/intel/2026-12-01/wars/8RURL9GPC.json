@@ -8,15 +8,23 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 33,
-  "destruction": 78.13,
+  "stars": 42,
+  "destruction": 98.13,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
     "name": "Mariska",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 27,
+      "defender": "#L00CGUVGY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 118
+     }
+    ]
    },
    {
     "tag": "#RPLU0PGY",
@@ -113,7 +121,15 @@
     "name": "probo123",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#LUYPGV98G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 145
+     }
+    ]
    },
    {
     "tag": "#R2GGCQUG",
@@ -165,7 +181,15 @@
     "name": "Bastiaan",
     "th": 19,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#PG920QVQG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#2U9VU2L2L",
