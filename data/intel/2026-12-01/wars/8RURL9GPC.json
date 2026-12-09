@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 25,
-  "destruction": 58.4,
+  "stars": 28,
+  "destruction": 65.07,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -171,7 +171,15 @@
     "name": "joeri",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#QJGGQVPPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 90
+     }
+    ]
    },
    {
     "tag": "#LJR0JR9UG",
@@ -193,8 +201,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 15,
-  "destruction": 37.67,
+  "stars": 17,
+  "destruction": 42.07,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -318,7 +326,15 @@
     "name": "самурай",
     "th": 19,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#R2GGCQUG",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#YGYUJLPGC",
