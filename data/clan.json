@@ -66,6 +66,19 @@
  "badge": "https://api-assets.clashofclans.com/badges/512/sEiLZQky9y4R3v0rto43wGlCS0WozskVavSdJR8GUq8.png",
  "members": [
   {
+   "tag": "#8CQQG8J88",
+   "name": "ZOM3R",
+   "role": "member",
+   "th": 18,
+   "exp": 233,
+   "trophies": 316,
+   "bb_trophies": 4791,
+   "rank": 1,
+   "donations": 668,
+   "received": 606,
+   "league": "Titan League I"
+  },
+  {
    "tag": "#P0YRJCV",
    "name": "S7ven26",
    "role": "coLeader",
@@ -73,23 +86,10 @@
    "exp": 223,
    "trophies": 260,
    "bb_trophies": 3939,
-   "rank": 1,
+   "rank": 2,
    "donations": 837,
    "received": 716,
    "league": "Unranked"
-  },
-  {
-   "tag": "#8CQQG8J88",
-   "name": "ZOM3R",
-   "role": "member",
-   "th": 18,
-   "exp": 233,
-   "trophies": 216,
-   "bb_trophies": 4791,
-   "rank": 2,
-   "donations": 668,
-   "received": 606,
-   "league": "Titan League I"
   },
   {
    "tag": "#2U8JYG9V8",
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-09T11:21:45Z"
+ "fetched": "2026-12-09T13:04:21Z"
 }
