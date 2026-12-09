@@ -217,8 +217,8 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 17,
-  "destruction": 42.07,
+  "stars": 27,
+  "destruction": 72.67,
   "members": [
    {
     "tag": "#PG920QVQG",
@@ -240,7 +240,15 @@
     "name": "Билал Вацал",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#22UY0CRRV",
+      "stars": 1,
+      "destruction": 95,
+      "duration": 156
+     }
+    ]
    },
    {
     "tag": "#QJGGQVPPG",
@@ -262,7 +270,15 @@
     "name": "анжи",
     "th": 19,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#2Y2LYLVJG",
+      "stars": 2,
+      "destruction": 62,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#YVLV9YJLP",
@@ -291,14 +307,30 @@
     "name": "Анжи сила",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#RPLU0PGY",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GJCR98R0R",
     "name": "Ганц",
     "th": 19,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#YPUULCPP0",
+      "stars": 1,
+      "destruction": 74,
+      "duration": 91
+     }
+    ]
    },
    {
     "tag": "#Y0U9CJ0UG",
@@ -357,7 +389,15 @@
     "name": "nizam",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#20QY2UYQ2",
+      "stars": 2,
+      "destruction": 74,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#GRL8UPLPV",
@@ -379,7 +419,15 @@
     "name": "АББАСС",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#RQRUC0LU",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 129
+     }
+    ]
    }
   ]
  }

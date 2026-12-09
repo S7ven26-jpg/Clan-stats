@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 27,
-  "destruction": 72.27,
+  "stars": 29,
+  "destruction": 78.53,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -46,7 +46,15 @@
     "name": "NitYam",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#P2LJJRVYU",
+      "stars": 2,
+      "destruction": 94,
+      "duration": 171
+     }
+    ]
    },
    {
     "tag": "#9UP8JCCLV",
@@ -225,8 +233,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 37,
-  "destruction": 88.53,
+  "stars": 40,
+  "destruction": 95.2,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -278,7 +286,15 @@
     "name": "Julian",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#8UR8GYVPQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 76
+     }
+    ]
    },
    {
     "tag": "#L2CPLVYVC",
