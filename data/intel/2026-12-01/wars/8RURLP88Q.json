@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 12,
-  "destruction": 32.73,
+  "stars": 16,
+  "destruction": 43.67,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -73,7 +73,15 @@
     "name": "Slim Nashedi",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#PCR0GL28",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#9LVV282LG",
@@ -110,7 +118,15 @@
     "name": "baba ji",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#GJUPLGPGR",
+      "stars": 2,
+      "destruction": 73,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#8UR8GYVPQ",
@@ -169,8 +185,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 10,
-  "destruction": 24.13,
+  "stars": 13,
+  "destruction": 30.8,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -184,7 +200,15 @@
     "name": "BauerOfEvil",
     "th": 19,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#Q8L9VPU9L",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 77
+     }
+    ]
    },
    {
     "tag": "#8UYYGRUC",

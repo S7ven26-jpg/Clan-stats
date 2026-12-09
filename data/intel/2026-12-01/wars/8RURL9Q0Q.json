@@ -209,8 +209,8 @@
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 3,
+  "destruction": 6.67,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -315,7 +315,15 @@
     "name": "akash",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#QP0U0PCRV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    }
   ]
  }
