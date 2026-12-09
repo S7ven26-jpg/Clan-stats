@@ -8,8 +8,8 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 8,
-  "destruction": 24.0,
+  "stars": 12,
+  "destruction": 32.73,
   "members": [
    {
     "tag": "#L0VG88LC0",
@@ -80,7 +80,15 @@
     "name": "प्रणव",
     "th": 16,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#QVYCQ89CP",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#YL90PPGY8",
@@ -146,7 +154,15 @@
     "name": "SWASTIK",
     "th": 17,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#9QJ0LGP2P",
+      "stars": 2,
+      "destruction": 53,
+      "duration": 139
+     }
+    ]
    }
   ]
  },

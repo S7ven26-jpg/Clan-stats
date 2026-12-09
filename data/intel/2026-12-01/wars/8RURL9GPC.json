@@ -8,8 +8,8 @@
  "a": {
   "tag": "#9RCU8VC0",
   "name": "Dragon boys",
-  "stars": 13,
-  "destruction": 31.73,
+  "stars": 16,
+  "destruction": 38.4,
   "members": [
    {
     "tag": "#2CVRRP8QJ",
@@ -23,7 +23,15 @@
     "name": "$--djayro--$",
     "th": 19,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#Y0U9CJ0UG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#2889PC89C",
