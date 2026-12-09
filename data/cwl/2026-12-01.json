@@ -1,6 +1,6 @@
 {
  "season": "2026-12-01",
- "state": "inWar",
+ "state": "ended",
  "roster": [
   {
    "tag": "#8CQQG8J88",
@@ -1442,7 +1442,7 @@
   "7": {
    "round": 7,
    "war_tag": "#8RURL9YJ9",
-   "state": "inWar",
+   "state": "warEnded",
    "start": "2026-12-08T21:35:11Z",
    "end": "2026-12-09T21:35:11Z",
    "team_size": 15,
@@ -1642,7 +1642,7 @@
      }
     ]
    },
-   "captured": "2026-12-08T22:17:22Z"
+   "captured": "2026-12-09T22:30:28Z"
   }
  },
  "rounds_published": 7,
