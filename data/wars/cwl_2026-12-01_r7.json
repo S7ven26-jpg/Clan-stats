@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 31,
-  "destruction": 70.6,
+  "stars": 34,
+  "destruction": 77.27,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
@@ -50,7 +50,15 @@
     "name": "ZOM3R",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#R0VLY0L0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",

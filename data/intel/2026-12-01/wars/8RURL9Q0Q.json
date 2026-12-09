@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 32,
-  "destruction": 73.0,
+  "stars": 44,
+  "destruction": 99.67,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -136,7 +136,15 @@
     "name": "aslan__",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#GCGLJ2RYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 76
+     }
+    ]
    },
    {
     "tag": "#R9CG2P8R8",
@@ -158,7 +166,15 @@
     "name": "Tolgahan",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#JP2ULGP2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     }
+    ]
    },
    {
     "tag": "#RY229PQPY",
@@ -195,22 +211,38 @@
     "name": "SoYuTcA",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#9Q2J2080U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 85
+     }
+    ]
    },
    {
     "tag": "#YGV8URV9P",
     "name": "YUSUF EMİR",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#P08Y2JQV8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 65
+     }
+    ]
    }
   ]
  },
  "b": {
   "tag": "#RYVRQ99U",
   "name": "HaCkErSs.....",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 6,
+  "destruction": 13.33,
   "members": [
    {
     "tag": "#9UP8UYQJ8",
@@ -273,7 +305,15 @@
     "name": "SAHIL GEN3",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#8CVQPY0L8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 168
+     }
+    ]
    },
    {
     "tag": "#P08Y2JQV8",

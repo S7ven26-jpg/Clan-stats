@@ -50672,11 +50672,11 @@
   "name": "timoldi",
   "th": 19,
   "trophies": 0,
-  "war_stars": 23,
+  "war_stars": 30,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 0,
+  "cwl_stars_total": 7,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -50881,7 +50881,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:36Z"
+  "fetched": "2026-12-09T09:25:18Z"
  },
  "#9YYRC9YVU": {
   "name": "Langhals",
@@ -51116,11 +51116,11 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:36Z"
+  "fetched": "2026-12-09T09:25:19Z"
  },
  "#UPPLP8VY": {
   "name": "Gurkensalat",
-  "th": 15,
+  "th": 16,
   "trophies": 0,
   "war_stars": 217,
   "attack_wins": 0,
@@ -51331,7 +51331,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:36Z"
+  "fetched": "2026-12-09T09:25:19Z"
  },
  "#YVV9VRGQ2": {
   "name": "Dein Vater 2.0",
@@ -51536,12 +51536,12 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:36Z"
+  "fetched": "2026-12-09T09:25:19Z"
  },
  "#QRPR8J82L": {
   "name": "Hendrik",
   "th": 18,
-  "trophies": 201,
+  "trophies": 55,
   "war_stars": 100,
   "attack_wins": 0,
   "defense_wins": 0,
@@ -51555,7 +51555,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 93,
+    "level": 94,
     "max": 115
    },
    {
@@ -51570,7 +51570,7 @@
    },
    {
     "name": "Minion Prince",
-    "level": 75,
+    "level": 76,
     "max": 100
    },
    {
@@ -51761,12 +51761,12 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:36Z"
+  "fetched": "2026-12-09T09:25:19Z"
  },
  "#GPYCLV0UQ": {
   "name": "SG11",
   "th": 16,
-  "trophies": 40,
+  "trophies": 0,
   "war_stars": 419,
   "attack_wins": 0,
   "defense_wins": 0,
@@ -51800,7 +51800,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 10,
+    "level": 11,
     "max": 30
    }
   ],
@@ -51996,17 +51996,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:37Z"
+  "fetched": "2026-12-09T09:25:19Z"
  },
  "#8GVLQUGL2": {
   "name": "BauerOfEvil",
   "th": 19,
-  "trophies": 335,
-  "war_stars": 1349,
+  "trophies": 337,
+  "war_stars": 1370,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 679,
+  "cwl_stars_total": 700,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -52015,7 +52015,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 110,
+    "level": 111,
     "max": 115
    },
    {
@@ -52132,7 +52132,7 @@
    },
    {
     "name": "Portal Pendant",
-    "level": 11,
+    "level": 14,
     "max": 27
    },
    {
@@ -52242,7 +52242,7 @@
    },
    {
     "name": "Stun Blaster",
-    "level": 17,
+    "level": 18,
     "max": 18
    },
    {
@@ -52256,12 +52256,12 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:37Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#9R0J9LVGL": {
   "name": "TobiToaster",
   "th": 17,
-  "trophies": 296,
+  "trophies": 219,
   "war_stars": 1392,
   "attack_wins": 0,
   "defense_wins": 0,
@@ -52275,17 +52275,17 @@
    },
    {
     "name": "Archer Queen",
-    "level": 97,
+    "level": 98,
     "max": 115
    },
    {
     "name": "Grand Warden",
-    "level": 70,
+    "level": 71,
     "max": 90
    },
    {
     "name": "Royal Champion",
-    "level": 46,
+    "level": 47,
     "max": 60
    },
    {
@@ -52501,12 +52501,12 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:37Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#YJQUQ9UPR": {
   "name": "Genialo",
   "th": 17,
-  "trophies": 223,
+  "trophies": 70,
   "war_stars": 676,
   "attack_wins": 0,
   "defense_wins": 0,
@@ -52672,7 +52672,7 @@
    },
    {
     "name": "Rage Gem",
-    "level": 2,
+    "level": 11,
     "max": 18
    },
    {
@@ -52721,7 +52721,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:37Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#QUP889RPU": {
   "name": "Adrinho",
@@ -52891,17 +52891,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:37Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#P8UCJ09VR": {
   "name": "PaiiinZz",
   "th": 19,
-  "trophies": 178,
-  "war_stars": 815,
+  "trophies": 71,
+  "war_stars": 822,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 436,
+  "cwl_stars_total": 443,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -52972,7 +52972,7 @@
    },
    {
     "name": "Electro Boots",
-    "level": 20,
+    "level": 23,
     "max": 27
    },
    {
@@ -53116,7 +53116,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#999L8PGV2": {
   "name": "Iris",
@@ -53135,7 +53135,7 @@
    },
    {
     "name": "Archer Queen",
-    "level": 92,
+    "level": 93,
     "max": 115
    },
    {
@@ -53321,7 +53321,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:20Z"
  },
  "#G028JQVJR": {
   "name": "Weizenmane",
@@ -53521,7 +53521,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#2VR2LU0R": {
   "name": "geilomt3000",
@@ -53545,12 +53545,12 @@
    },
    {
     "name": "Grand Warden",
-    "level": 82,
+    "level": 84,
     "max": 90
    },
    {
     "name": "Royal Champion",
-    "level": 54,
+    "level": 55,
     "max": 60
    },
    {
@@ -53560,7 +53560,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 9,
+    "level": 10,
     "max": 30
    }
   ],
@@ -53746,17 +53746,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#P2LJJRVYU": {
   "name": "Markus",
   "th": 19,
-  "trophies": 23,
-  "war_stars": 668,
+  "trophies": 0,
+  "war_stars": 681,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "out",
-  "cwl_stars_total": 288,
+  "cwl_stars_total": 301,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -54006,7 +54006,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#RVCGRGJL": {
   "name": "Luca",
@@ -54146,7 +54146,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:38Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#89PLJ28UR": {
   "name": "turis",
@@ -54336,17 +54336,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#QU8G9V8V": {
   "name": "Portgas D Ace",
   "th": 19,
-  "trophies": 241,
-  "war_stars": 1734,
+  "trophies": 344,
+  "war_stars": 1752,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "out",
-  "cwl_stars_total": 814,
+  "cwl_stars_total": 832,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -54375,7 +54375,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 28,
+    "level": 30,
     "max": 30
    }
   ],
@@ -54527,7 +54527,7 @@
    },
    {
     "name": "Vampstache",
-    "level": 17,
+    "level": 18,
     "max": 18
    },
    {
@@ -54596,7 +54596,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:21Z"
  },
  "#LGU8GJVVL": {
   "name": "PlayToRush",
@@ -54610,7 +54610,7 @@
   "heroes": [
    {
     "name": "Barbarian King",
-    "level": 74,
+    "level": 75,
     "max": 115
    },
    {
@@ -54625,12 +54625,12 @@
    },
    {
     "name": "Royal Champion",
-    "level": 47,
+    "level": 48,
     "max": 60
    },
    {
     "name": "Minion Prince",
-    "level": 77,
+    "level": 78,
     "max": 100
    },
    {
@@ -54826,7 +54826,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:22Z"
  },
  "#Q2G0UJ0P": {
   "name": "Gamboo",
@@ -55026,17 +55026,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:22Z"
  },
  "#8UYYGRUC": {
   "name": "Blut Phil",
   "th": 19,
-  "trophies": 208,
-  "war_stars": 2097,
+  "trophies": 263,
+  "war_stars": 2117,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 747,
+  "cwl_stars_total": 767,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -55050,7 +55050,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 85,
+    "level": 86,
     "max": 90
    },
    {
@@ -55082,7 +55082,7 @@
    },
    {
     "name": "Spiky Ball",
-    "level": 20,
+    "level": 23,
     "max": 27
    },
    {
@@ -55286,7 +55286,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:22Z"
  },
  "#QLUPYJ02": {
   "name": "andreas",
@@ -55294,7 +55294,7 @@
   "trophies": 0,
   "war_stars": 1516,
   "attack_wins": 0,
-  "defense_wins": 7,
+  "defense_wins": 9,
   "war_pref": "out",
   "cwl_stars_total": 666,
   "heroes": [
@@ -55546,7 +55546,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:39Z"
+  "fetched": "2026-12-09T09:25:22Z"
  },
  "#G0JJVL0VP": {
   "name": "Poco",
@@ -55761,7 +55761,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:40Z"
+  "fetched": "2026-12-09T09:25:22Z"
  },
  "#2VU2YLRPQ": {
   "name": "Lil' andi",
@@ -55931,7 +55931,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:40Z"
+  "fetched": "2026-12-09T09:25:23Z"
  },
  "#UGRC8JUY": {
   "name": "LUCAS",
@@ -56171,12 +56171,12 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:40Z"
+  "fetched": "2026-12-09T09:25:23Z"
  },
  "#QY2JGCRYU": {
   "name": "König gold",
-  "th": 18,
-  "trophies": 0,
+  "th": 19,
+  "trophies": 68,
   "war_stars": 63,
   "attack_wins": 0,
   "defense_wins": 0,
@@ -56401,17 +56401,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:40Z"
+  "fetched": "2026-12-09T09:25:23Z"
  },
  "#PCR0GL28": {
   "name": "Julian",
   "th": 19,
   "trophies": 0,
-  "war_stars": 1739,
+  "war_stars": 1753,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 860,
+  "cwl_stars_total": 874,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -56661,17 +56661,17 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:40Z"
+  "fetched": "2026-12-09T09:25:23Z"
  },
  "#YQU999U9": {
   "name": "FloWack23",
   "th": 19,
-  "trophies": 151,
-  "war_stars": 1821,
+  "trophies": 0,
+  "war_stars": 1835,
   "attack_wins": 0,
   "defense_wins": 0,
   "war_pref": "in",
-  "cwl_stars_total": 863,
+  "cwl_stars_total": 877,
   "heroes": [
    {
     "name": "Barbarian King",
@@ -56685,7 +56685,7 @@
    },
    {
     "name": "Grand Warden",
-    "level": 85,
+    "level": 86,
     "max": 90
    },
    {
@@ -56700,7 +56700,7 @@
    },
    {
     "name": "Dragon Duke",
-    "level": 29,
+    "level": 30,
     "max": 30
    }
   ],
@@ -56921,7 +56921,7 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:41Z"
+  "fetched": "2026-12-09T09:25:23Z"
  },
  "#YLP8PLVVV": {
   "name": "hannah",
@@ -57146,6 +57146,6 @@
     "max": 18
    }
   ],
-  "fetched": "2026-12-02T07:38:41Z"
+  "fetched": "2026-12-09T09:25:24Z"
  }
 }
