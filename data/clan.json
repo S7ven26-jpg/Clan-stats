@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 89900,
- "bb_points": 29350,
+ "bb_points": 29341,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 248,
+   "trophies": 260,
    "bb_trophies": 3939,
    "rank": 1,
    "donations": 837,
@@ -84,11 +84,11 @@
    "role": "member",
    "th": 18,
    "exp": 233,
-   "trophies": 112,
+   "trophies": 216,
    "bb_trophies": 4791,
    "rank": 2,
-   "donations": 664,
-   "received": 519,
+   "donations": 668,
+   "received": 606,
    "league": "Titan League I"
   },
   {
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 702,
+   "trophies": 710,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 2621,
@@ -114,7 +114,7 @@
    "bb_trophies": 3411,
    "rank": 4,
    "donations": 416,
-   "received": 173,
+   "received": 232,
    "league": "Unranked"
   },
   {
@@ -188,10 +188,10 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 133,
+   "trophies": 145,
    "bb_trophies": 3859,
    "rank": 10,
-   "donations": 0,
+   "donations": 55,
    "received": 0,
    "league": "Unranked"
   },
@@ -317,11 +317,11 @@
    "name": "josephe",
    "role": "admin",
    "th": 16,
-   "exp": 174,
-   "trophies": 60,
-   "bb_trophies": 2832,
+   "exp": 175,
+   "trophies": 73,
+   "bb_trophies": 2796,
    "rank": 20,
-   "donations": 224,
+   "donations": 311,
    "received": 0,
    "league": "Unranked"
   },
@@ -396,7 +396,7 @@
    "role": "admin",
    "th": 15,
    "exp": 136,
-   "trophies": 0,
+   "trophies": 9,
    "bb_trophies": 2470,
    "rank": 26,
    "donations": 0,
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-09T07:17:56Z"
+ "fetched": "2026-12-09T11:21:45Z"
 }
