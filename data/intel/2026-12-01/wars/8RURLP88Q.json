@@ -8,22 +8,38 @@
  "a": {
   "tag": "#QR280929",
   "name": "THE SECOND FORT",
-  "stars": 19,
-  "destruction": 50.33,
+  "stars": 27,
+  "destruction": 72.27,
   "members": [
    {
     "tag": "#L0VG88LC0",
     "name": "SATAN",
     "th": 16,
     "pos": 21,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#P2QJUGJ0C",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 172
+     }
+    ]
    },
    {
     "tag": "#9YLLQPGL2",
     "name": "DANGEROUS ATIF",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#8UYYGRUC",
+      "stars": 2,
+      "destruction": 65,
+      "duration": 75
+     }
+    ]
    },
    {
     "tag": "#2V00CPY8C",
@@ -74,7 +90,15 @@
     "name": "King Zurich",
     "th": 17,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#8GVLQUGL2",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#2QPVYVL8P",
@@ -141,7 +165,15 @@
     "name": "ghost",
     "th": 15,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#89U9982JV",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#YP0R2UL8J",
@@ -193,8 +225,8 @@
  "b": {
   "tag": "#J0L2VQYC",
   "name": "HUNTER GUYS",
-  "stars": 26,
-  "destruction": 63.93,
+  "stars": 29,
+  "destruction": 70.6,
   "members": [
    {
     "tag": "#QU8G9V8V",
@@ -305,7 +337,15 @@
     "name": "dikdik",
     "th": 19,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2VL0YQCRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#QVYCQ89CP",
