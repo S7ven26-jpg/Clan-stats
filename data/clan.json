@@ -87,7 +87,7 @@
    "trophies": 112,
    "bb_trophies": 3939,
    "rank": 2,
-   "donations": 701,
+   "donations": 754,
    "received": 716,
    "league": "Unranked"
   },
@@ -100,7 +100,7 @@
    "trophies": 676,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 1441,
+   "donations": 2445,
    "received": 2797,
    "league": "Titan League I"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 0,
+   "trophies": 328,
    "bb_trophies": 2486,
    "rank": 5,
    "donations": 3344,
-   "received": 469,
+   "received": 1385,
    "league": "Unranked"
   },
   {
@@ -179,7 +179,7 @@
    "bb_trophies": 1970,
    "rank": 9,
    "donations": 173,
-   "received": 517,
+   "received": 605,
    "league": "Unranked"
   },
   {
@@ -420,13 +420,13 @@
    "tag": "#R8U0YL9LL",
    "name": "Kelsier",
    "role": "member",
-   "th": 15,
+   "th": 16,
    "exp": 84,
    "trophies": 30,
    "bb_trophies": 1977,
    "rank": 28,
    "donations": 0,
-   "received": 166,
+   "received": 219,
    "league": "Unranked"
   },
   {
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-08T23:23:20Z"
+ "fetched": "2026-12-09T00:36:16Z"
 }

@@ -8,15 +8,23 @@
  "a": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 15,
+  "destruction": 33.33,
   "members": [
    {
     "tag": "#Q9LGCJRPY",
     "name": "lucas 2",
     "th": 19,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#P82RQJU99",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#QRUR00J0P",
@@ -80,7 +88,15 @@
     "name": "8A2",
     "th": 17,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#QQPUYJQGY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -94,7 +110,15 @@
     "name": "8A",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#8CYRR0JG0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 160
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -115,7 +139,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#CVVUJCUU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
@@ -129,8 +161,8 @@
  "b": {
   "tag": "#29LCLGYU9",
   "name": "LINGKAR TIMUR",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 8,
+  "destruction": 19.93,
   "members": [
    {
     "tag": "#8QUGL2Q2P",
@@ -151,7 +183,15 @@
     "name": "IPMAN 7",
     "th": 19,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#20RYR8Q9Y",
@@ -165,7 +205,15 @@
     "name": "Ferdy™",
     "th": 19,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#8CQQG8J88",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#CVVUJCUU",
@@ -207,7 +255,15 @@
     "name": "doeloer dewe",
     "th": 19,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#QQPUYJQGY",

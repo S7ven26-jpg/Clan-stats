@@ -8,8 +8,8 @@
  "a": {
   "tag": "#2CUC0GU29",
   "name": "LİDERLER",
-  "stars": 26,
-  "destruction": 59.67,
+  "stars": 29,
+  "destruction": 66.33,
   "members": [
    {
     "tag": "#LJ02YLY9",
@@ -46,7 +46,15 @@
     "name": "BEŞİKTAŞ",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#2V9GYUJPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 110
+     }
+    ]
    },
    {
     "tag": "#R2JYYUUJ9",

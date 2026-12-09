@@ -161,15 +161,23 @@
  "b": {
   "tag": "#VQC82VCY",
   "name": "Реал 05",
-  "stars": 2,
-  "destruction": 5.8,
+  "stars": 15,
+  "destruction": 37.67,
   "members": [
    {
     "tag": "#PG920QVQG",
     "name": "Samira 05",
     "th": 18,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#Y9L2Y8CJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#LUYPGV98G",
@@ -183,7 +191,15 @@
     "name": "ХИЩНИК 2",
     "th": 18,
     "pos": 23,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#PYYR2V90",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 179
+     }
+    ]
    },
    {
     "tag": "#9RRL9GP8J",
@@ -197,7 +213,15 @@
     "name": "ХАЛК 2018",
     "th": 18,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#9JUCCVULC",
+      "stars": 2,
+      "destruction": 85,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#L00CGUVGY",
@@ -225,7 +249,15 @@
     "name": "Хищник",
     "th": 19,
     "pos": 24,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#2CVRRP8QJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     }
+    ]
    },
    {
     "tag": "#8JGCR880U",
@@ -239,7 +271,15 @@
     "name": "Рамазан 2025",
     "th": 18,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#29PUU9LVP",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#Q2LPP9908",
