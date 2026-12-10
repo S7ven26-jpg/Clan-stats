@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 302,
+   "trophies": 330,
    "bb_trophies": 3939,
    "rank": 1,
    "donations": 1156,
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 552,
+   "trophies": 667,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 195,
@@ -135,7 +135,7 @@
    "name": "pipemono",
    "role": "coLeader",
    "th": 17,
-   "exp": 182,
+   "exp": 183,
    "trophies": 200,
    "bb_trophies": 3645,
    "rank": 6,
@@ -331,7 +331,7 @@
    "role": "admin",
    "th": 15,
    "exp": 143,
-   "trophies": 113,
+   "trophies": 129,
    "bb_trophies": 2557,
    "rank": 21,
    "donations": 0,
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 15,
    "exp": 136,
-   "trophies": 196,
+   "trophies": 380,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 0,
@@ -408,8 +408,8 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 84,
-   "trophies": 30,
+   "exp": 85,
+   "trophies": 41,
    "bb_trophies": 1977,
    "rank": 27,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-10T09:43:49Z"
+ "fetched": "2026-12-10T13:14:15Z"
 }
