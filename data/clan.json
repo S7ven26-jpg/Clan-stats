@@ -84,7 +84,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 223,
-   "trophies": 274,
+   "trophies": 302,
    "bb_trophies": 3939,
    "rank": 2,
    "donations": 1156,
@@ -97,10 +97,10 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 710,
+   "trophies": 738,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 3590,
+   "donations": 4562,
    "received": 2797,
    "league": "Titan League I"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 439,
+   "trophies": 645,
    "bb_trophies": 2486,
    "rank": 5,
    "donations": 3347,
-   "received": 1561,
+   "received": 2093,
    "league": "Unranked"
   },
   {
@@ -175,11 +175,11 @@
    "role": "admin",
    "th": 17,
    "exp": 137,
-   "trophies": 288,
+   "trophies": 462,
    "bb_trophies": 1970,
    "rank": 9,
    "donations": 173,
-   "received": 869,
+   "received": 1309,
    "league": "Unranked"
   },
   {
@@ -547,5 +547,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-10T01:25:00Z"
+ "fetched": "2026-12-10T05:23:35Z"
 }
