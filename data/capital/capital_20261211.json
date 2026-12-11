@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-11T07:00:00Z",
  "end": "2026-12-14T07:00:00Z",
- "total_loot": 49278,
+ "total_loot": 63302,
  "raids_completed": 0,
- "total_attacks": 14,
- "districts_destroyed": 3,
+ "total_attacks": 20,
+ "districts_destroyed": 7,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -37,10 +37,10 @@
   {
    "tag": "#8LR9GY8V9",
    "name": "Andrewx0202",
-   "attacks": 0,
+   "attacks": 6,
    "attack_limit": 5,
-   "bonus_attack_limit": 0,
-   "looted": 0
+   "bonus_attack_limit": 1,
+   "looted": 14024
   }
  ]
 }
