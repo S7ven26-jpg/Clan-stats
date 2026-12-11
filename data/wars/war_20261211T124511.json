@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 20,
-  "destruction": 46.53,
+  "stars": 22,
+  "destruction": 52.6,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -70,7 +70,15 @@
     "name": "JTRC",
     "th": 18,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#9PY8LCPVR",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",

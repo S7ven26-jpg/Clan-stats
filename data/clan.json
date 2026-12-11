@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 86100,
- "bb_points": 28102,
+ "bb_points": 28116,
  "capital_points": 2911,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -87,8 +87,8 @@
    "trophies": 755,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 5383,
-   "received": 2797,
+   "donations": 5531,
+   "received": 2891,
    "league": "Titan League I"
   },
   {
@@ -113,8 +113,8 @@
    "trophies": 656,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 3572,
-   "received": 2973,
+   "donations": 3666,
+   "received": 3033,
    "league": "Unranked"
   },
   {
@@ -166,7 +166,7 @@
    "bb_trophies": 1970,
    "rank": 8,
    "donations": 173,
-   "received": 1309,
+   "received": 1397,
    "league": "Unranked"
   },
   {
@@ -240,10 +240,10 @@
    "role": "member",
    "th": 18,
    "exp": 185,
-   "trophies": 243,
-   "bb_trophies": 3582,
+   "trophies": 254,
+   "bb_trophies": 3611,
    "rank": 14,
-   "donations": 1176,
+   "donations": 1186,
    "received": 2196,
    "league": "Unranked"
   },
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 331,
-   "bb_trophies": 3434,
+   "trophies": 385,
+   "bb_trophies": 3435,
    "rank": 18,
    "donations": 2028,
-   "received": 1711,
+   "received": 1721,
    "league": "Unranked"
   },
   {
@@ -395,7 +395,7 @@
    "name": "8A3",
    "role": "member",
    "th": 13,
-   "exp": 102,
+   "exp": 103,
    "trophies": 354,
    "bb_trophies": 2107,
    "rank": 26,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-11T13:23:55Z"
+ "fetched": "2026-12-11T16:54:22Z"
 }
