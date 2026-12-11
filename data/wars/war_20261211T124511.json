@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 31,
-  "destruction": 72.6,
+  "stars": 33,
+  "destruction": 73.33,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -85,6 +85,13 @@
       "stars": 2,
       "destruction": 91,
       "duration": 151
+     },
+     {
+      "order": 16,
+      "defender": "#QCY8UJ0C2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
      }
     ]
    },
@@ -100,6 +107,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 116
+     },
+     {
+      "order": 15,
+      "defender": "#9PY8LCPVR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
      }
     ]
    },
