@@ -70,11 +70,11 @@
    "name": "S7ven26",
    "role": "coLeader",
    "th": 19,
-   "exp": 223,
-   "trophies": 361,
+   "exp": 224,
+   "trophies": 767,
    "bb_trophies": 3939,
    "rank": 1,
-   "donations": 1348,
+   "donations": 1477,
    "received": 840,
    "league": "Unranked"
   },
@@ -97,11 +97,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 573,
+   "trophies": 604,
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 492,
-   "received": 409,
+   "received": 467,
    "league": "Unranked"
   },
   {
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 656,
+   "trophies": 684,
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 3666,
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 688,
+   "trophies": 697,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 195,
@@ -136,10 +136,10 @@
    "role": "coLeader",
    "th": 17,
    "exp": 183,
-   "trophies": 226,
+   "trophies": 266,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 258,
+   "donations": 288,
    "received": 577,
    "league": "Unranked"
   },
@@ -243,7 +243,7 @@
    "trophies": 254,
    "bb_trophies": 3611,
    "rank": 14,
-   "donations": 1186,
+   "donations": 1196,
    "received": 2196,
    "league": "Unranked"
   },
@@ -296,7 +296,7 @@
    "bb_trophies": 3435,
    "rank": 18,
    "donations": 2028,
-   "received": 1721,
+   "received": 1875,
    "league": "Unranked"
   },
   {
@@ -308,7 +308,7 @@
    "trophies": 91,
    "bb_trophies": 2796,
    "rank": 19,
-   "donations": 449,
+   "donations": 492,
    "received": 0,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-11T16:54:22Z"
+ "fetched": "2026-12-11T21:01:18Z"
 }

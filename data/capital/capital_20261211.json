@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-11T07:00:00Z",
  "end": "2026-12-14T07:00:00Z",
- "total_loot": 63302,
- "raids_completed": 0,
- "total_attacks": 20,
- "districts_destroyed": 7,
+ "total_loot": 81195,
+ "raids_completed": 1,
+ "total_attacks": 26,
+ "districts_destroyed": 9,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -41,6 +41,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 14024
+  },
+  {
+   "tag": "#QCPVC0GU0",
+   "name": "Abusamadres",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 17893
   }
  ]
 }
