@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 159,
-   "trophies": 199,
+   "trophies": 283,
    "bb_trophies": 3859,
    "rank": 9,
    "donations": 55,
@@ -408,7 +408,7 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 85,
+   "exp": 86,
    "trophies": 41,
    "bb_trophies": 1977,
    "rank": 27,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-10T23:10:59Z"
+ "fetched": "2026-12-11T02:25:43Z"
 }
