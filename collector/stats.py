@@ -558,12 +558,18 @@ def main():
     wars_dir = data_dir / "wars"
     wars = [load_json(p) for p in sorted(wars_dir.glob("*.json"))] if wars_dir.exists() else []
     cwl_dir = data_dir / "cwl"
-    rosters = {p.stem: load_json(p).get("roster", []) for p in cwl_dir.glob("*.json")} if cwl_dir.exists() else {}
+    # La API puede dar la temporada de CWL como "AAAA-MM-DD" (p. ej. "2026-12-01");
+    # se agrupa todo por mes "AAAA-MM" para que guerras y liga del mismo mes salgan juntas.
+    month = lambda s: str(s)[:7]
+    rosters = defaultdict(list)
+    if cwl_dir.exists():
+        for p in cwl_dir.glob("*.json"):
+            rosters[month(p.stem)].extend(load_json(p).get("roster", []))
 
     by_season = defaultdict(list)
     for w in wars:
         if w.get("season"):
-            by_season[w["season"]].append(summarize_war(w, W))
+            by_season[month(w["season"])].append(summarize_war(w, W))
 
     now = _parse_iso(args.now) if args.now else datetime.now(timezone.utc)
     now_month = now.strftime("%Y-%m")
