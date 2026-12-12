@@ -3,13 +3,21 @@
  "state": "ongoing",
  "start": "2026-12-11T07:00:00Z",
  "end": "2026-12-14T07:00:00Z",
- "total_loot": 150862,
- "raids_completed": 1,
- "total_attacks": 46,
- "districts_destroyed": 16,
+ "total_loot": 163915,
+ "raids_completed": 2,
+ "total_attacks": 52,
+ "districts_destroyed": 18,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
+  {
+   "tag": "#QRUR00J0P",
+   "name": "lucas",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 13053
+  },
   {
    "tag": "#2R0PGVQL",
    "name": "DESTROYERS",

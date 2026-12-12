@@ -71,10 +71,10 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 923,
+   "trophies": 942,
    "bb_trophies": 3939,
    "rank": 1,
-   "donations": 1695,
+   "donations": 1876,
    "received": 1032,
    "league": "Unranked"
   },
@@ -100,7 +100,7 @@
    "trophies": 604,
    "bb_trophies": 3411,
    "rank": 3,
-   "donations": 492,
+   "donations": 570,
    "received": 467,
    "league": "Unranked"
   },
@@ -213,7 +213,7 @@
    "name": "D1ZZZoe",
    "role": "admin",
    "th": 19,
-   "exp": 188,
+   "exp": 189,
    "trophies": 526,
    "bb_trophies": 2884,
    "rank": 12,
@@ -348,7 +348,7 @@
    "bb_trophies": 2146,
    "rank": 22,
    "donations": 209,
-   "received": 360,
+   "received": 473,
    "league": "Unranked"
   },
   {
@@ -383,11 +383,11 @@
    "role": "admin",
    "th": 15,
    "exp": 136,
-   "trophies": 404,
+   "trophies": 436,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 0,
-   "received": 76,
+   "received": 154,
    "league": "Unranked"
   },
   {
@@ -413,7 +413,7 @@
    "bb_trophies": 1977,
    "rank": 27,
    "donations": 0,
-   "received": 439,
+   "received": 507,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-12T01:18:38Z"
+ "fetched": "2026-12-12T04:35:10Z"
 }

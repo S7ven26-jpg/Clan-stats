@@ -262,15 +262,30 @@
  "opponent": {
   "tag": "#2J28G2LQG",
   "name": "TAGUITE TG.",
-  "stars": 9,
-  "destruction": 20.0,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#QR098GQUY",
     "name": "Invalid name!",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 31,
+      "defender": "#GVYPV8PJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     },
+     {
+      "order": 34,
+      "defender": "#QCPVC0GU0",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#QCY8UJ0C2",
@@ -284,6 +299,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 106
+     },
+     {
+      "order": 23,
+      "defender": "#R8U0YL9LL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 62
      }
     ]
    },
@@ -321,7 +343,22 @@
     "name": "darK_o2",
     "th": 15,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#2R0PGVQL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     },
+     {
+      "order": 25,
+      "defender": "#GRG9V2YCG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 101
+     }
+    ]
    },
    {
     "tag": "#GJ9V20QJV",
@@ -335,14 +372,44 @@
     "name": "shikadai",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#R2C8PUVQJ",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 90
+     },
+     {
+      "order": 35,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 105
+     }
+    ]
    },
    {
     "tag": "#9G9VUUL2L",
     "name": "shadow",
     "th": 18,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 32,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     },
+     {
+      "order": 33,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#GRRGYJ9U0",
@@ -356,14 +423,44 @@
     "name": "DARK VADER",
     "th": 16,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#QV82CU9RV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 82
+     },
+     {
+      "order": 29,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#QRJL9CQJ9",
     "name": "J.S gamer",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 36,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 157
+     },
+     {
+      "order": 37,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#8Q8CVC2P0",
@@ -399,7 +496,22 @@
     "name": "DARK MOMPO",
     "th": 15,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 103
+     },
+     {
+      "order": 27,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 80
+     }
+    ]
    }
   ]
  }
