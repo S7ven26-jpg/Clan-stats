@@ -136,10 +136,10 @@
    "role": "coLeader",
    "th": 17,
    "exp": 183,
-   "trophies": 276,
+   "trophies": 287,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 288,
+   "donations": 291,
    "received": 577,
    "league": "Unranked"
   },
@@ -174,12 +174,12 @@
    "name": "lamb",
    "role": "admin",
    "th": 17,
-   "exp": 159,
-   "trophies": 283,
+   "exp": 160,
+   "trophies": 323,
    "bb_trophies": 3859,
    "rank": 9,
    "donations": 55,
-   "received": 0,
+   "received": 88,
    "league": "Unranked"
   },
   {
@@ -243,7 +243,7 @@
    "trophies": 254,
    "bb_trophies": 3648,
    "rank": 14,
-   "donations": 1206,
+   "donations": 1291,
    "received": 2278,
    "league": "Unranked"
   },
@@ -266,7 +266,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 319,
+   "trophies": 480,
    "bb_trophies": 2773,
    "rank": 16,
    "donations": 120,
@@ -305,7 +305,7 @@
    "role": "admin",
    "th": 16,
    "exp": 175,
-   "trophies": 91,
+   "trophies": 131,
    "bb_trophies": 2774,
    "rank": 19,
    "donations": 492,
@@ -331,7 +331,7 @@
    "role": "admin",
    "th": 15,
    "exp": 143,
-   "trophies": 198,
+   "trophies": 206,
    "bb_trophies": 2557,
    "rank": 21,
    "donations": 0,
@@ -343,7 +343,7 @@
    "name": "Siegfried",
    "role": "member",
    "th": 16,
-   "exp": 119,
+   "exp": 120,
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 22,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-12T16:04:21Z"
+ "fetched": "2026-12-12T19:55:47Z"
 }
