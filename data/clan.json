@@ -71,11 +71,11 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 767,
+   "trophies": 923,
    "bb_trophies": 3939,
    "rank": 1,
-   "donations": 1477,
-   "received": 840,
+   "donations": 1695,
+   "received": 1032,
    "league": "Unranked"
   },
   {
@@ -87,7 +87,7 @@
    "trophies": 755,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 5531,
+   "donations": 5619,
    "received": 2891,
    "league": "Titan League I"
   },
@@ -113,7 +113,7 @@
    "trophies": 684,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 3666,
+   "donations": 3749,
    "received": 3033,
    "league": "Unranked"
   },
@@ -166,7 +166,7 @@
    "bb_trophies": 1970,
    "rank": 8,
    "donations": 173,
-   "received": 1397,
+   "received": 1485,
    "league": "Unranked"
   },
   {
@@ -239,7 +239,7 @@
    "name": "JTRC",
    "role": "member",
    "th": 18,
-   "exp": 185,
+   "exp": 186,
    "trophies": 254,
    "bb_trophies": 3611,
    "rank": 14,
@@ -266,7 +266,7 @@
    "role": "admin",
    "th": 16,
    "exp": 167,
-   "trophies": 281,
+   "trophies": 296,
    "bb_trophies": 2773,
    "rank": 16,
    "donations": 29,
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 211,
-   "trophies": 385,
+   "trophies": 425,
    "bb_trophies": 3435,
    "rank": 18,
    "donations": 2028,
-   "received": 1875,
+   "received": 1958,
    "league": "Unranked"
   },
   {
@@ -331,7 +331,7 @@
    "role": "admin",
    "th": 15,
    "exp": 143,
-   "trophies": 158,
+   "trophies": 198,
    "bb_trophies": 2557,
    "rank": 21,
    "donations": 0,
@@ -347,8 +347,8 @@
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 22,
-   "donations": 17,
-   "received": 279,
+   "donations": 209,
+   "received": 360,
    "league": "Unranked"
   },
   {
@@ -413,7 +413,7 @@
    "bb_trophies": 1977,
    "rank": 27,
    "donations": 0,
-   "received": 302,
+   "received": 439,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-11T21:01:18Z"
+ "fetched": "2026-12-12T01:18:38Z"
 }
