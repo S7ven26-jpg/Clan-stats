@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 942,
+   "trophies": 957,
    "bb_trophies": 3899,
    "rank": 1,
    "donations": 1936,
@@ -87,7 +87,7 @@
    "trophies": 755,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 5619,
+   "donations": 5623,
    "received": 2891,
    "league": "Titan League I"
   },
@@ -97,11 +97,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 616,
+   "trophies": 656,
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 570,
-   "received": 467,
+   "received": 526,
    "league": "Unranked"
   },
   {
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 291,
-   "received": 577,
+   "received": 634,
    "league": "Unranked"
   },
   {
@@ -178,7 +178,7 @@
    "trophies": 323,
    "bb_trophies": 3859,
    "rank": 9,
-   "donations": 55,
+   "donations": 110,
    "received": 88,
    "league": "Unranked"
   },
@@ -214,7 +214,7 @@
    "role": "admin",
    "th": 19,
    "exp": 189,
-   "trophies": 526,
+   "trophies": 595,
    "bb_trophies": 2884,
    "rank": 12,
    "donations": 24,
@@ -305,10 +305,10 @@
    "role": "admin",
    "th": 16,
    "exp": 175,
-   "trophies": 131,
+   "trophies": 305,
    "bb_trophies": 2774,
    "rank": 19,
-   "donations": 492,
+   "donations": 549,
    "received": 0,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-12T19:55:47Z"
+ "fetched": "2026-12-12T23:01:44Z"
 }
