@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 42,
-  "destruction": 93.33,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -71,6 +71,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 77
+     },
+     {
+      "order": 20,
+      "defender": "#9JGVGJ8CY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
      }
     ]
    },
@@ -166,6 +173,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 64
+     },
+     {
+      "order": 21,
+      "defender": "#GPYLY2PJ9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
      }
     ]
    },
@@ -248,8 +262,8 @@
  "opponent": {
   "tag": "#2J28G2LQG",
   "name": "TAGUITE TG.",
-  "stars": 6,
-  "destruction": 13.33,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#QR098GQUY",
@@ -263,7 +277,15 @@
     "name": "£¥€π√",
     "th": 14,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#GG2GGQ80V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 106
+     }
+    ]
    },
    {
     "tag": "#9PY8LCPVR",
