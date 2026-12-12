@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-11T12:45:11Z",
  "end": "2026-12-12T12:45:11Z",
  "team_size": 15,
@@ -372,7 +372,22 @@
     "name": "❀✥supremo✥❀",
     "th": 16,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 42,
+      "defender": "#QCPVC0GU0",
+      "stars": 2,
+      "destruction": 54,
+      "duration": 99
+     },
+     {
+      "order": 43,
+      "defender": "#QV82CU9RV",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#GPYLY2PJ9",
