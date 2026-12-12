@@ -56,6 +56,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 84
+     },
+     {
+      "order": 41,
+      "defender": "#QRJCR8J0U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 73
      }
     ]
    },
@@ -496,7 +503,22 @@
     "name": "ƜɪẔΛ尺Ð ҚɪЛƓ",
     "th": 17,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 39,
+      "defender": "#P0YRJCV",
+      "stars": 1,
+      "destruction": 50,
+      "duration": 104
+     },
+     {
+      "order": 40,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 61,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#LRJJ8UQGU",
