@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-11T07:00:00Z",
  "end": "2026-12-14T07:00:00Z",
- "total_loot": 248574,
+ "total_loot": 257767,
  "raids_completed": 3,
- "total_attacks": 78,
- "districts_destroyed": 27,
+ "total_attacks": 81,
+ "districts_destroyed": 28,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -25,6 +25,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 13053
+  },
+  {
+   "tag": "#YLL22GQRQ",
+   "name": "josephe",
+   "attacks": 3,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 9193
   },
   {
    "tag": "#P0YRJCV",
