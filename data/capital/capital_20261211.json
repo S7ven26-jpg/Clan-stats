@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-11T07:00:00Z",
  "end": "2026-12-14T07:00:00Z",
- "total_loot": 229755,
- "raids_completed": 2,
- "total_attacks": 72,
- "districts_destroyed": 26,
+ "total_loot": 248574,
+ "raids_completed": 3,
+ "total_attacks": 78,
+ "districts_destroyed": 27,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -49,6 +49,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 19989
+  },
+  {
+   "tag": "#PVJJGC8GY",
+   "name": "D1ZZZoe",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 18819
   },
   {
    "tag": "#LCUVG0202",
