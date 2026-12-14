@@ -105,8 +105,8 @@
  "opponent": {
   "tag": "#2QQG09LLP",
   "name": "Cavaleiros",
-  "stars": 5,
-  "destruction": 19.7,
+  "stars": 11,
+  "destruction": 39.7,
   "members": [
    {
     "tag": "#LUQP2YQVR",
@@ -127,6 +127,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 150
+     },
+     {
+      "order": 5,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 91
      }
     ]
    },
@@ -178,7 +185,15 @@
     "name": "Clasher",
     "th": 17,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QV82CU9RV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#8GLJJL2YG",

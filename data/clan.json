@@ -127,7 +127,7 @@
    "bb_trophies": 3016,
    "rank": 5,
    "donations": 239,
-   "received": 1145,
+   "received": 1200,
    "league": "Gold League II"
   },
   {
@@ -165,7 +165,7 @@
    "trophies": 0,
    "bb_trophies": 1970,
    "rank": 8,
-   "donations": 173,
+   "donations": 228,
    "received": 1485,
    "league": "Unranked"
   },
@@ -395,7 +395,7 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 86,
+   "exp": 87,
    "trophies": 0,
    "bb_trophies": 1977,
    "rank": 26,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-14T12:09:39Z"
+ "fetched": "2026-12-14T16:09:00Z"
 }
