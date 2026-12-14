@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 86800,
- "bb_points": 28194,
+ "bb_points": 28209,
  "capital_points": 2815,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -100,8 +100,8 @@
    "trophies": 0,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 5626,
-   "received": 2891,
+   "donations": 6430,
+   "received": 3015,
    "league": "Titan League I"
   },
   {
@@ -110,11 +110,11 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 0,
+   "trophies": 232,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 3749,
-   "received": 3152,
+   "donations": 3916,
+   "received": 4011,
    "league": "Unranked"
   },
   {
@@ -127,7 +127,7 @@
    "bb_trophies": 3016,
    "rank": 5,
    "donations": 239,
-   "received": 1200,
+   "received": 1203,
    "league": "Gold League II"
   },
   {
@@ -235,6 +235,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#LCUVG0202",
+   "name": "JTRC",
+   "role": "member",
+   "th": 18,
+   "exp": 186,
+   "trophies": 11,
+   "bb_trophies": 3685,
+   "rank": 14,
+   "donations": 1377,
+   "received": 2278,
+   "league": "Unranked"
+  },
+  {
    "tag": "#QV82CU9RV",
    "name": "ANGELTRE#",
    "role": "admin",
@@ -242,7 +255,7 @@
    "exp": 168,
    "trophies": 0,
    "bb_trophies": 2802,
-   "rank": 14,
+   "rank": 15,
    "donations": 120,
    "received": 0,
    "league": "Unranked"
@@ -255,33 +268,7 @@
    "exp": 181,
    "trophies": 0,
    "bb_trophies": 2996,
-   "rank": 15,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#LCUVG0202",
-   "name": "JTRC",
-   "role": "member",
-   "th": 18,
-   "exp": 186,
-   "trophies": 0,
-   "bb_trophies": 3672,
    "rank": 16,
-   "donations": 1311,
-   "received": 2278,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QRUR00J0P",
-   "name": "lucas",
-   "role": "admin",
-   "th": 17,
-   "exp": 189,
-   "trophies": 29,
-   "bb_trophies": 2906,
-   "rank": 17,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -292,11 +279,24 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 0,
-   "bb_trophies": 3547,
+   "trophies": 40,
+   "bb_trophies": 3564,
+   "rank": 17,
+   "donations": 2031,
+   "received": 2204,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QRUR00J0P",
+   "name": "lucas",
+   "role": "admin",
+   "th": 17,
+   "exp": 189,
+   "trophies": 29,
+   "bb_trophies": 2906,
    "rank": 18,
-   "donations": 2029,
-   "received": 2151,
+   "donations": 0,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 103,
-   "trophies": 0,
+   "trophies": 40,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 55,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-14T19:17:37Z"
+ "fetched": "2026-12-14T20:45:16Z"
 }
