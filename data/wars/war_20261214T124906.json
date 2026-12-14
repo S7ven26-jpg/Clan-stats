@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 4,
-  "destruction": 17.9,
+  "stars": 8,
+  "destruction": 29.0,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -41,7 +41,15 @@
     "name": "8A2",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8GLJJL2YG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -98,15 +106,23 @@
     "name": "8A3",
     "th": 13,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#GGJ98G8RG",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 146
+     }
+    ]
    }
   ]
  },
  "opponent": {
   "tag": "#2QQG09LLP",
   "name": "Cavaleiros",
-  "stars": 11,
-  "destruction": 39.7,
+  "stars": 15,
+  "destruction": 57.0,
   "members": [
    {
     "tag": "#LUQP2YQVR",
@@ -200,14 +216,30 @@
     "name": "luckysds",
     "th": 16,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#Q8VGC8QRR",
     "name": "é o mendesuai",
     "th": 16,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#GG2GGQ80V",
+      "stars": 1,
+      "destruction": 73,
+      "duration": 113
+     }
+    ]
    }
   ]
  }
