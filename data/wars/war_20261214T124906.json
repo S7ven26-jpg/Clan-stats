@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 20,
-  "destruction": 69.0,
+  "stars": 27,
+  "destruction": 90.0,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -42,7 +42,22 @@
     "name": "Siegfried",
     "th": 16,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#GC2JY8QJR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 91
+     },
+     {
+      "order": 20,
+      "defender": "#GGJ98G8RG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 96
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
@@ -101,7 +116,15 @@
     "name": "Kelsier",
     "th": 16,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#Q8VGC8QRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 82
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -153,8 +176,8 @@
  "opponent": {
   "tag": "#2QQG09LLP",
   "name": "Cavaleiros",
-  "stars": 18,
-  "destruction": 67.0,
+  "stars": 24,
+  "destruction": 80.0,
   "members": [
    {
     "tag": "#LUQP2YQVR",
@@ -190,7 +213,22 @@
     "name": "MarrowKai",
     "th": 15,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#R8U0YL9LL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     },
+     {
+      "order": 18,
+      "defender": "#GG2GGQ80V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 123
+     }
+    ]
    },
    {
     "tag": "#8QPGLL9C9",
@@ -262,6 +300,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 121
+     },
+     {
+      "order": 16,
+      "defender": "#GRG9V2YCG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
      }
     ]
    },
