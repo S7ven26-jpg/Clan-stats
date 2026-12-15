@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 86800,
- "bb_points": 28207,
+ "bb_points": 28208,
  "capital_points": 2815,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -84,10 +84,10 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 512,
+   "trophies": 539,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 7201,
+   "donations": 7847,
    "received": 4797,
    "league": "Titan League I"
   },
@@ -97,11 +97,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 347,
+   "trophies": 387,
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 611,
-   "received": 585,
+   "received": 589,
    "league": "Unranked"
   },
   {
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 179,
-   "trophies": 588,
+   "trophies": 600,
    "bb_trophies": 2486,
    "rank": 4,
    "donations": 5465,
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 241,
+   "trophies": 264,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 309,
@@ -136,10 +136,10 @@
    "role": "coLeader",
    "th": 17,
    "exp": 183,
-   "trophies": 45,
+   "trophies": 57,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 395,
+   "donations": 399,
    "received": 806,
    "league": "Unranked"
   },
@@ -162,11 +162,11 @@
    "role": "admin",
    "th": 17,
    "exp": 137,
-   "trophies": 8,
+   "trophies": 472,
    "bb_trophies": 1970,
    "rank": 8,
    "donations": 228,
-   "received": 1485,
+   "received": 2131,
    "league": "Unranked"
   },
   {
@@ -306,7 +306,7 @@
    "th": 16,
    "exp": 175,
    "trophies": 58,
-   "bb_trophies": 2770,
+   "bb_trophies": 2775,
    "rank": 19,
    "donations": 651,
    "received": 0,
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 15,
    "exp": 137,
-   "trophies": 195,
+   "trophies": 244,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-15T15:06:14Z"
+ "fetched": "2026-12-15T18:16:23Z"
 }
