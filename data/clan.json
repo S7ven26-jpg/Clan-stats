@@ -274,6 +274,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QRUR00J0P",
+   "name": "lucas",
+   "role": "admin",
+   "th": 17,
+   "exp": 189,
+   "trophies": 100,
+   "bb_trophies": 2906,
+   "rank": 17,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#2R0PGVQL",
    "name": "DESTROYERS",
    "role": "member",
@@ -281,22 +294,9 @@
    "exp": 212,
    "trophies": 80,
    "bb_trophies": 3564,
-   "rank": 17,
+   "rank": 18,
    "donations": 2200,
    "received": 2257,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QRUR00J0P",
-   "name": "lucas",
-   "role": "admin",
-   "th": 17,
-   "exp": 189,
-   "trophies": 77,
-   "bb_trophies": 2906,
-   "rank": 18,
-   "donations": 0,
-   "received": 0,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-15T22:39:38Z"
+ "fetched": "2026-12-15T23:55:30Z"
 }
