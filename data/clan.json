@@ -74,9 +74,22 @@
    "trophies": 0,
    "bb_trophies": 3899,
    "rank": 1,
-   "donations": 3103,
+   "donations": 3648,
    "received": 1032,
    "league": "Unranked"
+  },
+  {
+   "tag": "#2U8JYG9V8",
+   "name": "kevin daniel",
+   "role": "member",
+   "th": 19,
+   "exp": 222,
+   "trophies": 499,
+   "bb_trophies": 3800,
+   "rank": 2,
+   "donations": 7201,
+   "received": 4703,
+   "league": "Titan League I"
   },
   {
    "tag": "#8LR9GY8V9",
@@ -86,34 +99,21 @@
    "exp": 231,
    "trophies": 312,
    "bb_trophies": 3411,
-   "rank": 2,
-   "donations": 570,
-   "received": 526,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#2U8JYG9V8",
-   "name": "kevin daniel",
-   "role": "member",
-   "th": 19,
-   "exp": 222,
-   "trophies": 0,
-   "bb_trophies": 3800,
    "rank": 3,
-   "donations": 7201,
-   "received": 3015,
-   "league": "Titan League I"
+   "donations": 570,
+   "received": 585,
+   "league": "Unranked"
   },
   {
    "tag": "#R2C8PUVQJ",
    "name": "8A",
    "role": "coLeader",
    "th": 18,
-   "exp": 178,
+   "exp": 179,
    "trophies": 588,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 4001,
+   "donations": 5371,
    "received": 4900,
    "league": "Unranked"
   },
@@ -123,10 +123,10 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 71,
+   "trophies": 241,
    "bb_trophies": 3123,
    "rank": 5,
-   "donations": 300,
+   "donations": 309,
    "received": 115,
    "league": "Unranked"
   },
@@ -162,7 +162,7 @@
    "role": "admin",
    "th": 17,
    "exp": 137,
-   "trophies": 0,
+   "trophies": 8,
    "bb_trophies": 1970,
    "rank": 8,
    "donations": 228,
@@ -209,6 +209,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GCQRV9U0R",
+   "name": "martin",
+   "role": "admin",
+   "th": 16,
+   "exp": 154,
+   "trophies": 28,
+   "bb_trophies": 2470,
+   "rank": 12,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GLVJLU020",
    "name": "×{•KAISER•}×",
    "role": "admin",
@@ -216,21 +229,8 @@
    "exp": 154,
    "trophies": 0,
    "bb_trophies": 1883,
-   "rank": 12,
-   "donations": 55,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GCQRV9U0R",
-   "name": "martin",
-   "role": "admin",
-   "th": 16,
-   "exp": 154,
-   "trophies": 0,
-   "bb_trophies": 2470,
    "rank": 13,
-   "donations": 0,
+   "donations": 55,
    "received": 0,
    "league": "Unranked"
   },
@@ -240,7 +240,7 @@
    "role": "member",
    "th": 18,
    "exp": 186,
-   "trophies": 119,
+   "trophies": 135,
    "bb_trophies": 3685,
    "rank": 14,
    "donations": 1377,
@@ -256,7 +256,7 @@
    "trophies": 0,
    "bb_trophies": 2802,
    "rank": 15,
-   "donations": 120,
+   "donations": 374,
    "received": 0,
    "league": "Unranked"
   },
@@ -335,7 +335,7 @@
    "bb_trophies": 2146,
    "rank": 21,
    "donations": 209,
-   "received": 699,
+   "received": 1058,
    "league": "Unranked"
   },
   {
@@ -378,6 +378,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#R20CGVRQQ",
+   "name": "shinra xz11",
+   "role": "admin",
+   "th": 15,
+   "exp": 137,
+   "trophies": 57,
+   "bb_trophies": 2470,
+   "rank": 25,
+   "donations": 114,
+   "received": 154,
+   "league": "Unranked"
+  },
+  {
    "tag": "#R8U0YL9LL",
    "name": "Kelsier",
    "role": "member",
@@ -385,22 +398,9 @@
    "exp": 87,
    "trophies": 19,
    "bb_trophies": 1977,
-   "rank": 25,
-   "donations": 0,
-   "received": 1406,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R20CGVRQQ",
-   "name": "shinra xz11",
-   "role": "admin",
-   "th": 15,
-   "exp": 137,
-   "trophies": 17,
-   "bb_trophies": 2470,
    "rank": 26,
-   "donations": 50,
-   "received": 154,
+   "donations": 0,
+   "received": 1542,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-14T21:56:41Z"
+ "fetched": "2026-12-15T02:19:59Z"
 }
