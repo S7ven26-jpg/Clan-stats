@@ -198,8 +198,8 @@
  "opponent": {
   "tag": "#2QQG09LLP",
   "name": "Cavaleiros",
-  "stars": 24,
-  "destruction": 80.0,
+  "stars": 27,
+  "destruction": 90.0,
   "members": [
    {
     "tag": "#LUQP2YQVR",
@@ -307,6 +307,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 147
+     },
+     {
+      "order": 25,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
      }
     ]
    },
