@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-14T12:49:06Z",
  "end": "2026-12-15T12:49:06Z",
  "team_size": 10,
@@ -198,8 +198,8 @@
  "opponent": {
   "tag": "#2QQG09LLP",
   "name": "Cavaleiros",
-  "stars": 27,
-  "destruction": 90.0,
+  "stars": 30,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#LUQP2YQVR",
@@ -264,7 +264,22 @@
     "name": "❄ICEMAN❄",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 93
+     },
+     {
+      "order": 27,
+      "defender": "#2U8JYG9V8",
+      "stars": 1,
+      "destruction": 85,
+      "duration": 107
+     }
+    ]
    },
    {
     "tag": "#QGGYJ9LG2",
