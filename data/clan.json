@@ -84,11 +84,11 @@
    "role": "member",
    "th": 19,
    "exp": 222,
-   "trophies": 499,
+   "trophies": 512,
    "bb_trophies": 3800,
    "rank": 2,
    "donations": 7201,
-   "received": 4703,
+   "received": 4797,
    "league": "Titan League I"
   },
   {
@@ -113,7 +113,7 @@
    "trophies": 588,
    "bb_trophies": 2486,
    "rank": 4,
-   "donations": 5371,
+   "donations": 5465,
    "received": 4900,
    "league": "Unranked"
   },
@@ -131,6 +131,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 183,
+   "trophies": 32,
+   "bb_trophies": 3645,
+   "rank": 6,
+   "donations": 395,
+   "received": 765,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GCG2PYY2R",
    "name": "Greeyhawk",
    "role": "coLeader",
@@ -138,23 +151,10 @@
    "exp": 177,
    "trophies": 0,
    "bb_trophies": 3016,
-   "rank": 6,
+   "rank": 7,
    "donations": 239,
    "received": 1203,
    "league": "Gold League II"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 183,
-   "trophies": 0,
-   "bb_trophies": 3645,
-   "rank": 7,
-   "donations": 395,
-   "received": 748,
-   "league": "Unranked"
   },
   {
    "tag": "#R0GVRJ00C",
@@ -235,6 +235,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QV82CU9RV",
+   "name": "ANGELTRE#",
+   "role": "admin",
+   "th": 16,
+   "exp": 168,
+   "trophies": 172,
+   "bb_trophies": 2802,
+   "rank": 14,
+   "donations": 391,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#LCUVG0202",
    "name": "JTRC",
    "role": "member",
@@ -242,22 +255,9 @@
    "exp": 186,
    "trophies": 135,
    "bb_trophies": 3685,
-   "rank": 14,
+   "rank": 15,
    "donations": 1377,
    "received": 2361,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QV82CU9RV",
-   "name": "ANGELTRE#",
-   "role": "admin",
-   "th": 16,
-   "exp": 168,
-   "trophies": 0,
-   "bb_trophies": 2802,
-   "rank": 15,
-   "donations": 374,
-   "received": 0,
    "league": "Unranked"
   },
   {
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 15,
    "exp": 137,
-   "trophies": 57,
+   "trophies": 137,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
@@ -396,7 +396,7 @@
    "role": "member",
    "th": 16,
    "exp": 87,
-   "trophies": 19,
+   "trophies": 46,
    "bb_trophies": 1977,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-15T02:19:59Z"
+ "fetched": "2026-12-15T03:59:04Z"
 }
