@@ -165,8 +165,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 15,
-  "destruction": 33.33,
+  "stars": 16,
+  "destruction": 38.87,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -238,7 +238,15 @@
     "name": "el javi",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#2U8JYG9V8",
+      "stars": 1,
+      "destruction": 83,
+      "duration": 80
+     }
+    ]
    },
    {
     "tag": "#GRJJ22CPJ",
