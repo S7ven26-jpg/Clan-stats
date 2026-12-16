@@ -165,8 +165,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 12,
-  "destruction": 26.67,
+  "stars": 15,
+  "destruction": 33.33,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -187,6 +187,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 77
+     },
+     {
+      "order": 10,
+      "defender": "#R8U0YL9LL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
      }
     ]
    },
