@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 86800,
- "bb_points": 28208,
+ "bb_points": 28218,
  "capital_points": 2815,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3899,
    "rank": 1,
-   "donations": 3648,
+   "donations": 3698,
    "received": 1032,
    "league": "Unranked"
   },
@@ -87,7 +87,7 @@
    "trophies": 539,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 7847,
+   "donations": 7902,
    "received": 4797,
    "league": "Titan League I"
   },
@@ -101,7 +101,7 @@
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 656,
-   "received": 594,
+   "received": 644,
    "league": "Unranked"
   },
   {
@@ -110,8 +110,8 @@
    "role": "coLeader",
    "th": 18,
    "exp": 179,
-   "trophies": 600,
-   "bb_trophies": 2486,
+   "trophies": 614,
+   "bb_trophies": 2564,
    "rank": 4,
    "donations": 5465,
    "received": 4900,
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 264,
+   "trophies": 407,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 309,
-   "received": 115,
+   "received": 170,
    "league": "Unranked"
   },
   {
@@ -163,7 +163,7 @@
    "th": 17,
    "exp": 137,
    "trophies": 472,
-   "bb_trophies": 1970,
+   "bb_trophies": 1978,
    "rank": 8,
    "donations": 228,
    "received": 2131,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-15T23:55:30Z"
+ "fetched": "2026-12-16T03:37:08Z"
 }
