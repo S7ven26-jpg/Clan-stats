@@ -1,0 +1,246 @@
+{
+ "id": "war_20261216T144112",
+ "type": "war",
+ "season": "2026-12",
+ "round": null,
+ "war_tag": null,
+ "state": "inWar",
+ "start": "2026-12-16T14:41:12Z",
+ "end": "2026-12-17T14:41:12Z",
+ "team_size": 15,
+ "attacks_per_member": 2,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 3,
+  "destruction": 6.67,
+  "members": [
+   {
+    "tag": "#QV82CU9RV",
+    "name": "ANGELTRE#",
+    "th": 16,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#2URRVPGY9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 99
+     }
+    ]
+   },
+   {
+    "tag": "#GRG9V2YCG",
+    "name": "Siegfried",
+    "th": 16,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#R0GVRJ00C",
+    "name": "8A2",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#R2RV2RRV0",
+    "name": "Greeyhawk_Jr",
+    "th": 18,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#R8U0YL9LL",
+    "name": "Kelsier",
+    "th": 16,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GG2GGQ80V",
+    "name": "8A3",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2RLYCLL2P",
+  "name": "¥Tirrans®®",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#G0L8LGUGL",
+    "name": "$$$…$$$…@",
+    "th": 16,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#GGC8JYYRR",
+    "name": "zenz",
+    "th": 15,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#LR0VRRUL",
+    "name": "Sean Brendan",
+    "th": 16,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#G2GYJVJC9",
+    "name": "Dr.Strange",
+    "th": 16,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#YGU99GGGY",
+    "name": "Dhiraj",
+    "th": 18,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GYR800QYQ",
+    "name": "ODYSSEUS [10]",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#QUJ22R2RP",
+    "name": "el javi",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#GRJJ22CPJ",
+    "name": "Lotus fog",
+    "th": 16,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#2URRVPGY9",
+    "name": "CAP 18",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#JUL22VPR",
+    "name": "SeekNDstroy",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#YUJJJLJC",
+    "name": "亜紀穂・Akiho",
+    "th": 18,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#LG0RG0LYU",
+    "name": "T¥∆GI>>AMIT",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#V9V8QC2J",
+    "name": "nnaesor",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#8L928J0R",
+    "name": "EVIL RIDER 《》《》",
+    "th": 18,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Q088QCRQ",
+    "name": "Ghost><><>Rider",
+    "th": 17,
+    "pos": 12,
+    "attacks": []
+   }
+  ]
+ }
+}
