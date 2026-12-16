@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 8,
+  "destruction": 19.73,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -56,14 +56,30 @@
     "name": "JTRC",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#8L928J0R",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
     "name": "8A2",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#G2GYJVJC9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -133,8 +149,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 9,
+  "destruction": 20.0,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -155,7 +171,15 @@
     "name": "Sean Brendan",
     "th": 16,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 2,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 122
+     }
+    ]
    },
    {
     "tag": "#G2GYJVJC9",
@@ -190,7 +214,22 @@
     "name": "Lotus fog",
     "th": 16,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 143
+     },
+     {
+      "order": 4,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     }
+    ]
    },
    {
     "tag": "#2URRVPGY9",
