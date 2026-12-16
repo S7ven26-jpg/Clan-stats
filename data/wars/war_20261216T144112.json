@@ -195,8 +195,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 19,
-  "destruction": 45.53,
+  "stars": 22,
+  "destruction": 52.2,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -326,7 +326,15 @@
     "name": "亜紀穂・Akiho",
     "th": 18,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#LG0RG0LYU",
