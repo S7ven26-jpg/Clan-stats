@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 10,
-  "destruction": 25.07,
+  "stars": 13,
+  "destruction": 31.73,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -93,7 +93,15 @@
     "name": "8A",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#V9V8QC2J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -157,8 +165,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 9,
-  "destruction": 20.0,
+  "stars": 12,
+  "destruction": 26.67,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -172,7 +180,15 @@
     "name": "zenz",
     "th": 15,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#GG2GGQ80V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 77
+     }
+    ]
    },
    {
     "tag": "#LR0VRRUL",
