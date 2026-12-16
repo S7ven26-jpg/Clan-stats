@@ -1,5 +1,5 @@
 {
-  "_como_editar": "Cada TH vive en armies['<nivel>']. Para añadir un TH nuevo, agrega otro bloque con la misma forma (th, fuente, confianzaIDs, ejercitos). Los nombres en null se muestran como 'Tropa #ID'.",
+  "_como_editar": "Cada TH vive en armies['<nivel>']. Para añadir un TH nuevo, agrega otro bloque con la misma forma (th, fuente, confianzaIDs, ejercitos). Los nombres en null se muestran como 'Tropa #ID'. Las fuentes pueden ir como lista en fuente.fuentes ([{nombre, url}]) cuando no vienen de un solo video.",
   "armies": {
     "19": {
       "th": 19,
@@ -4377,6 +4377,3663 @@
           "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1p8e20_48-7p4e60_52-0p9e32_14-2p7e24_19i1x87-1x147-1x58d2x120-1x9u6x147-3x123-1x97-2x5-1x28-2x23-2x10s1x70-4x98-1x5",
           "banner": "th15/super-yeti-mass-revive.webp",
           "bannerMovil": "2/1"
+        }
+      ]
+    },
+    "14": {
+      "th": 14,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: mejores ejércitos por TH",
+            "url": "https://trophycoach.com/clash-of-clans/guides/best-armies-by-town-hall"
+          },
+          {
+            "nombre": "Blueprint CoC: TH14",
+            "url": "https://blueprintcoc.com/blogs/town-hall-14/top-5-th14-army-links"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH14",
+            "url": "https://www.clashchamps.com/army-iq/th14-armies/"
+          },
+          {
+            "nombre": "LDShop: estrategias por TH",
+            "url": "https://www.ldshop.gg/blog/clash-of-clans/attack-strategy.html"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "dragbat",
+          "orden": 1,
+          "nombre": "DragBat (Dragones + murciélagos)",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH14 (Dragones, 43.9% de los ataques Ranked). Dragones por el centro con Furia y el Gran centinela, y murciélagos al final.",
+          "comoUsarlo": [
+            "Pon la Reina arquera y el Cuartel de asedio en un lado y el Rey bárbaro en el otro para hacer el embudo.",
+            "Usa la Flecha gigante de la Reina para quitar un Controlador aéreo o unos Cohetes de defensa.",
+            "Mete los Dragones por el centro con la Furia y la habilidad del Gran centinela.",
+            "Congela de inmediato las Torres de magos y la Torre infierno múltiple que toquen el grupo.",
+            "Los murciélagos van al final, cuando las defensas de daño en área ya estén caídas."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 12,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 6,
+                "id": 28,
+                "nombre": "Hechizo de murciélagos",
+                "en": "Bat Spell",
+                "icono": "img/planner/spell/bat.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 3,
+                  "id": 84,
+                  "nombre": "Superesbirro",
+                  "en": "Super Minion",
+                  "icono": "img/planner/super/super_minion.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 57,
+                  "nombre": "Globo cohete",
+                  "en": "Rocket Balloon",
+                  "icono": "img/planner/super/rocket_balloon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 75,
+                  "nombre": "Cuartel de asedio",
+                  "en": "Siege Barracks",
+                  "icono": "img/planner/siege/siege_barracks.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Hechizo de veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1p3e17_48-0p1e8_14-2m1p2e4_24-4p0e13_40i3x84-1x57-1x1-1x75d2x120-1x9u12x8-8x5-2x6-2x1-1x23s1x2-3x5-6x28",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El equipo de los héroes lo carga el enlace."
+          ]
+        },
+        {
+          "id": "electro-dragones",
+          "orden": 2,
+          "nombre": "Electro Dragones",
+          "etiquetas": [
+            "meta",
+            "aéreo"
+          ],
+          "resumen": "Segundo más usado en TH14 (32% de los ataques Ranked). Los Electro Dragones encadenan rayos por los edificios en línea.",
+          "comoUsarlo": [
+            "Embuda con la Reina arquera y el Cuartel de asedio en un lado y el Rey bárbaro en el otro.",
+            "Quita los Controladores aéreos con la Flecha gigante de la Reina.",
+            "Suelta los Electro Dragones entre los dos embudos, juntos y no muy abiertos.",
+            "Usa pronto la habilidad del Gran centinela para empujar al centro, y la Luchadora real para apoyar el lado más débil."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 8,
+                "id": 59,
+                "nombre": "Dragón eléctrico",
+                "en": "Electro Dragon",
+                "icono": "img/planner/troop/electro_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 17,
+                "nombre": "Hechizo esquelético",
+                "en": "Skeleton Spell",
+                "icono": "img/planner/spell/skeleton.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 3,
+                  "id": 84,
+                  "nombre": "Superesbirro",
+                  "en": "Super Minion",
+                  "icono": "img/planner/super/super_minion.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 57,
+                  "nombre": "Globo cohete",
+                  "en": "Rocket Balloon",
+                  "icono": "img/planner/super/rocket_balloon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 75,
+                  "nombre": "Cuartel de asedio",
+                  "en": "Siege Barracks",
+                  "icono": "img/planner/siege/siege_barracks.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Hechizo de veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1p3e17_48-0p1e8_14-2m1p2e4_24-4p0e13_40i3x84-1x57-1x1-1x75d2x120-1x9u8x59-8x5-1x23-2x6-2x1s3x2-3x5-2x17",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El equipo de los héroes lo carga el enlace."
+          ]
+        },
+        {
+          "id": "super-brujas-fireball",
+          "orden": 3,
+          "nombre": "Super Brujas con Fireball",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Las Brujas tienen uno de los mejores porcentajes de 3 estrellas en TH14 (41%). La bola de fuego del Gran centinela quita un bloque fuerte antes de entrar.",
+          "comoUsarlo": [
+            "Pon temprano al Gran centinela y lanza la bola de fuego a una Torre infierno o a un compartimento del centro.",
+            "Usa la Invisibilidad para que la bola de fuego haga su trabajo.",
+            "Embuda con el Rey bárbaro, la Reina arquera y el Cuartel de asedio, y luego manda las Super Brujas hacia el Águila de artillería.",
+            "Usa el Salto y el Hielo para que no se queden atascadas. Ve rápido: el riesgo es quedarse sin tiempo."
+          ],
+          "heroes": [
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 5,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 66,
+                "nombre": "Superbruja",
+                "en": "Super Witch",
+                "icono": "img/planner/super/super_witch.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 35,
+                "nombre": "Hechizo de invisibilidad",
+                "en": "Invisibility Spell",
+                "icono": "img/planner/spell/invisibility.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 3,
+                "nombre": "Hechizo de salto",
+                "en": "Jump Spell",
+                "icono": "img/planner/spell/jump.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 3,
+                  "id": 84,
+                  "nombre": "Superesbirro",
+                  "en": "Super Minion",
+                  "icono": "img/planner/super/super_minion.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 57,
+                  "nombre": "Globo cohete",
+                  "en": "Rocket Balloon",
+                  "icono": "img/planner/super/rocket_balloon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 75,
+                  "nombre": "Cuartel de asedio",
+                  "en": "Siege Barracks",
+                  "icono": "img/planner/siege/siege_barracks.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Hechizo de veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h2p2e22_24-0p1e32_14-1p3e17_48-4p0e40_13i3x84-1x57-1x1-1x75d2x120-1x9u5x7-4x66-2x28-2x82-2x6-1x23-4x5-2x10s4x35-2x10-1x2-1x3-1x5",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC; Clash Champs trae otra versión de la misma idea."
+          ]
+        },
+        {
+          "id": "super-yetis",
+          "orden": 4,
+          "nombre": "Super Yetis",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Yeti Smash tiene el mejor porcentaje de 3 estrellas de los ejércitos populares en TH14 (42.7%). Los Super Yetis y sus Yetimitas llenan el centro detrás de un tanque.",
+          "comoUsarlo": [
+            "Haz la carga de la Reina arquera con las 5 Curanderas para abrir un lado y quitar el castillo rival.",
+            "Entra con el Gólem de hielo delante y los Super Yetis detrás, con el Gran centinela.",
+            "Usa la Furia al entrar al centro y el Hielo sobre las defensas que más daño hacen.",
+            "El Crecimiento salvaje justo antes del anillo interior evita que las defensas se recuperen."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 5,
+                "id": 147,
+                "nombre": "Super Yeti",
+                "en": "Super Yeti",
+                "icono": "img/planner/super/super_yeti.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 5,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 70,
+                "nombre": "Hechizo de crecimiento salvaje",
+                "en": "Overgrowth Spell",
+                "icono": "img/planner/spell/overgrowth.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 17,
+                "nombre": "Hechizo esquelético",
+                "en": "Skeleton Spell",
+                "icono": "img/planner/spell/skeleton.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 75,
+                  "nombre": "Cuartel de asedio",
+                  "en": "Siege Barracks",
+                  "icono": "img/planner/siege/siege_barracks.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 109,
+                  "nombre": null,
+                  "en": null,
+                  "icono": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 1,
+                  "id": 58,
+                  "nombre": "Gólem de hielo",
+                  "en": "Ice Golem",
+                  "icono": "img/planner/troop/ice_golem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 6,
+                  "nombre": "Mago",
+                  "en": "Wizard",
+                  "icono": "img/planner/troop/wizard.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 3,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1p3e48_17-2p2e19_4-0p1e8_63-4p0e6_13i1x75-1x109-1x58-1x6d3x120u5x147-1x5-5x7-1x58-1x82-1x28-1x1-2x23s1x70-3x5-2x2-1x9-1x17",
+          "notasEquipo": [
+            "Desde el 16 de noviembre de 2026 los Yetimitas tardan más en salir (primero a los 1.200 de daño en el Yeti y 800 en el Super Yeti): conviene darles más tanque al entrar.",
+            "Composición y enlace de Clash Champs; los pasos combinan TrophyCoach y la composición del enlace."
+          ]
+        },
+        {
+          "id": "sui-lalo",
+          "orden": 5,
+          "nombre": "Sui LaLo",
+          "etiquetas": [
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "Para jugadores con buen tiempo de despliegue: héroes y Lanzatroncos abren el centro, y después Sabuesos de lava y Globos rematan.",
+          "comoUsarlo": [
+            "Empieza con el Rey bárbaro, la Reina arquera, un Gólem de hielo y el Lanzatroncos para abrir el centro.",
+            "La meta es quitar el Águila de artillería o al menos un Disparador de dispersión.",
+            "Usa las Cazadoras de héroes para quitar pronto a los héroes rivales.",
+            "Con el centro abierto, suelta los Sabuesos de lava y los Globos; los Globos sueltos sirven para quitar defensas de fuera y dirigir el camino."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 25,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 11,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 17,
+                "nombre": "Sabueso de lava",
+                "en": "Lava Hound",
+                "icono": "img/planner/troop/lava_hound.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 13,
+                "nombre": "Gólem",
+                "en": "Golem",
+                "icono": "img/planner/troop/golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 11,
+                "nombre": "Hechizo de aceleración",
+                "en": "Haste Spell",
+                "icono": "img/planner/spell/haste.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 53,
+                  "nombre": "Yeti",
+                  "en": "Yeti",
+                  "icono": "img/planner/troop/yeti.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 57,
+                  "nombre": "Globo cohete",
+                  "en": "Rocket Balloon",
+                  "icono": "img/planner/super/rocket_balloon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 87,
+                  "nombre": "Lanzatroncos",
+                  "en": "Log Launcher",
+                  "icono": "img/planner/siege/log_launcher.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 3,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1p3e39_48-0p1e8_14-2m1p2e4_24-4p0e13_40i2x53-1x57-1x1-1x87d3x120u25x5-1x6-11x10-2x17-1x23-2x28-1x13-1x58-3x82s2x2-1x9-4x11-2x5",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC; EZArena también lo recomienda para TH14."
+          ]
+        }
+      ]
+    },
+    "13": {
+      "th": 13,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Blueprint CoC: TH13",
+            "url": "https://blueprintcoc.com/blogs/town-hall-13/best-armies"
+          },
+          {
+            "nombre": "Blueprint CoC: 5 ejércitos por TH",
+            "url": "https://blueprintcoc.com/blogs/coc-attack-strategies/top-5-armies-every-th"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH13",
+            "url": "https://www.clashchamps.com/army-iq/th13-armies/"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          },
+          {
+            "nombre": "LDShop: estrategias por TH",
+            "url": "https://www.ldshop.gg/blog/clash-of-clans/attack-strategy.html"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "dragones-clon",
+          "orden": 1,
+          "nombre": "Dragones con Clon",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH13 (40.8% de los ataques Ranked). Una línea de Dragones con el Dirigible y Clon en el centro.",
+          "comoUsarlo": [
+            "Usa la Reina arquera y el Rey bárbaro para limpiar un lado y hacer el embudo.",
+            "Suelta los Dragones en línea por el lado con menos defensas aéreas, con los Montadragones y los Globos detrás.",
+            "Manda el Dirigible bélico hacia el Ayuntamiento y usa la habilidad aérea del Gran centinela para protegerlo.",
+            "Lanza los Clones cuando el grupo llegue al centro, y la Furia sobre ellos."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 12,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 65,
+                "nombre": "Montadragones",
+                "en": "Dragon Rider",
+                "icono": "img/planner/troop/dragon_rider.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 16,
+                "nombre": "Hechizo clonador",
+                "en": "Clone Spell",
+                "icono": "img/planner/spell/clone.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 52,
+                  "nombre": "Dirigible bélico",
+                  "en": "Battle Blimp",
+                  "icono": "img/planner/siege/battle_blimp.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 147,
+                  "nombre": "Super Yeti",
+                  "en": "Super Yeti",
+                  "icono": "img/planner/super/super_yeti.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 5,
+                  "nombre": "Hechizo de hielo",
+                  "en": "Freeze Spell",
+                  "icono": "img/planner/spell/freeze.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1e17_20-2m1e4_24-4e40_13-0e10_14i1x52-1x147d1x120-1x5u12x8-2x65-2x5s1x2-3x16",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs. Blueprint CoC recomienda una idea parecida (Super Archer Clone Hydra)."
+          ]
+        },
+        {
+          "id": "electro-dragones",
+          "orden": 2,
+          "nombre": "Electro Dragones",
+          "etiquetas": [
+            "meta",
+            "aéreo"
+          ],
+          "resumen": "Segundo más usado en TH13 (33.7% de los ataques Ranked). Funciona mejor contra bases compactas.",
+          "comoUsarlo": [
+            "Elige bases compactas y fíjate dónde están los Controladores aéreos.",
+            "Limpia un lado con los héroes, suelta un Electro Dragón para embudar y después el resto en línea, con los Globos detrás.",
+            "Dos Furias en el centro para el máximo daño, y Hielo sobre las Torres infierno y los Cohetes de defensa.",
+            "Usa la habilidad del Gran centinela sobre la zona más defendida."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 9,
+                "id": 59,
+                "nombre": "Dragón eléctrico",
+                "en": "Electro Dragon",
+                "icono": "img/planner/troop/electro_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 6,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 51,
+                "nombre": "Destrozamuros",
+                "en": "Wall Wrecker",
+                "icono": "img/planner/siege/wall_wrecker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 52,
+                "nombre": "Dirigible bélico",
+                "en": "Battle Blimp",
+                "icono": "img/planner/siege/battle_blimp.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 62,
+                "nombre": "Arrojapiedras",
+                "en": "Stone Slammer",
+                "icono": "img/planner/siege/stone_slammer.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 62,
+                  "nombre": "Arrojapiedras",
+                  "en": "Stone Slammer",
+                  "icono": "img/planner/siege/stone_slammer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 65,
+                  "nombre": "Montadragones",
+                  "en": "Dragon Rider",
+                  "icono": "img/planner/troop/dragon_rider.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 8,
+                  "nombre": "Dragón",
+                  "en": "Dragon",
+                  "icono": "img/planner/troop/dragon.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e10_14-1e17_20-2m1e4_24-4e40_13i1x62-1x65-1x8d2x120u9x59-6x5-1x51-1x52-1x62s4x2-3x5",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs; los pasos son los de Blueprint CoC para Electro Dragones."
+          ]
+        },
+        {
+          "id": "yeti-superarqueras",
+          "orden": 3,
+          "nombre": "Yetis con Superarqueras",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "La mejor opción terrestre en TH13 según Blueprint CoC y EZArena, y Yeti Smash tiene buen 3 estrellas (46.9%).",
+          "comoUsarlo": [
+            "Suelta 2 Gólems de hielo como tanque.",
+            "Pon los Yetis en línea detrás de ellos.",
+            "Los héroes y el Lanzatroncos van por el centro.",
+            "Reparte las Superarqueras por los dos lados y una por el centro. Usa el Salto para conectar compartimentos."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": [
+                "Earthquake Boots"
+              ]
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": [
+                "Frozen Arrow",
+                "Magic Mirror"
+              ]
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp",
+              "equipo": [
+                "Rocket Spear"
+              ]
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 10,
+                "id": 53,
+                "nombre": "Yeti",
+                "en": "Yeti",
+                "icono": "img/planner/troop/yeti.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 7,
+                "id": 27,
+                "nombre": "Superarquera",
+                "en": "Super Archer",
+                "icono": "img/planner/super/super_archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 87,
+                "nombre": "Lanzatroncos",
+                "en": "Log Launcher",
+                "icono": "img/planner/siege/log_launcher.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 2,
+                "id": 3,
+                "nombre": "Hechizo de salto",
+                "en": "Jump Spell",
+                "icono": "img/planner/spell/jump.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u10x53-7x27-2x58-1x82-1x87s2x3-3x2-1x9",
+          "notasEquipo": [
+            "Desde el 16 de noviembre de 2026 los Yetimitas tardan más en salir (primero a los 1.200 de daño en el Yeti y 800 en el Super Yeti): conviene darles más tanque al entrar.",
+            "Composición, equipo y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        },
+        {
+          "id": "super-brujas-fireball",
+          "orden": 4,
+          "nombre": "Super Brujas con Fireball",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Las Brujas tienen buen porcentaje de 3 estrellas en TH13 (48.3%). La bola de fuego abre un bloque fuerte antes de entrar.",
+          "comoUsarlo": [
+            "Lanza la bola de fuego del Gran centinela al castillo rival o a un grupo fuerte del centro, y sigue con los Terremotos.",
+            "Suelta las Super Brujas con las Curanderas y acerca al Gran centinela al grupo principal.",
+            "Guarda al Rey bárbaro hasta que las tropas grandes hayan recibido el daño.",
+            "Usa el Cuartel de asedio para entrar y la Invisibilidad para proteger el camino. Ve rápido."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp"
+            },
+            {
+              "nombre": "Luchadora real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 1,
+                "id": 0,
+                "nombre": "Bárbaro",
+                "en": "Barbarian",
+                "icono": "img/planner/troop/barbarian.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 5,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 66,
+                "nombre": "Superbruja",
+                "en": "Super Witch",
+                "icono": "img/planner/super/super_witch.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 97,
+                "nombre": "Centinela aprendiz",
+                "en": "Apprentice Warden",
+                "icono": "img/planner/troop/apprentice_warden.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 62,
+                "nombre": "Arrojapiedras",
+                "en": "Stone Slammer",
+                "icono": "img/planner/siege/stone_slammer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 75,
+                "nombre": "Cuartel de asedio",
+                "en": "Siege Barracks",
+                "icono": "img/planner/siege/siege_barracks.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 87,
+                "nombre": "Lanzatroncos",
+                "en": "Log Launcher",
+                "icono": "img/planner/siege/log_launcher.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 35,
+                "nombre": "Hechizo de invisibilidad",
+                "en": "Invisibility Spell",
+                "icono": "img/planner/spell/invisibility.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 10,
+                  "nombre": "Esbirro",
+                  "en": "Minion",
+                  "icono": "img/planner/troop/minion.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 2,
+                  "id": 84,
+                  "nombre": "Superesbirro",
+                  "en": "Super Minion",
+                  "icono": "img/planner/super/super_minion.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 150,
+                  "nombre": null,
+                  "en": null,
+                  "icono": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 1,
+                  "id": 91,
+                  "nombre": "Lanzallamas",
+                  "en": "Flame Flinger",
+                  "icono": "img/planner/siege/flame_flinger.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 109,
+                  "nombre": "Ice Block Spell",
+                  "en": "Ice Block Spell",
+                  "icono": "img/planner/spell/ice_block.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e63_8-1e48_39-2e22_24-4e6_13i1x1-1x10-2x84-1x150-1x91d1x109-1x120u1x0-4x1-2x28-3x5-2x6-5x7-1x23-3x66-2x58-1x82-1x97-1x62-1x75-1x87s1x2-2x5-3x35-1x9-3x10",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs; los pasos son los de Blueprint CoC para Super Brujas con Fireball."
+          ]
+        }
+      ]
+    },
+    "12": {
+      "th": 12,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Blueprint CoC: TH12",
+            "url": "https://blueprintcoc.com/blogs/town-hall-12/best-th12-attack-strategies"
+          },
+          {
+            "nombre": "Blueprint CoC: 5 ejércitos por TH",
+            "url": "https://blueprintcoc.com/blogs/coc-attack-strategies/top-5-armies-every-th"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH12",
+            "url": "https://www.clashchamps.com/army-iq/th12-armies/"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          },
+          {
+            "nombre": "LDShop: estrategias por TH",
+            "url": "https://www.ldshop.gg/blog/clash-of-clans/attack-strategy.html"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "zap-dragons",
+          "orden": 1,
+          "nombre": "Zap Dragons",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH12 (40.9% de los ataques Ranked): Rayos y Terremotos quitan las defensas aéreas antes de los Dragones.",
+          "comoUsarlo": [
+            "Usa la Flecha gigante en un Controlador aéreo y unos Cohetes de defensa para abrir camino.",
+            "Embuda con el Rey bárbaro si hay muchos edificios fuera; si no, con el Bebé dragón.",
+            "Zapquake: 2 Rayos y 1 Terremoto por cada Cohetes de defensa.",
+            "Suelta los Dragones juntos, el Dirigible detrás, usa pronto la habilidad del Gran centinela y pon Furia y Hielo en la zona del Ayuntamiento."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": [
+                "Giant Arrow"
+              ]
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 9,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 10,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 52,
+                "nombre": "Dirigible bélico",
+                "en": "Battle Blimp",
+                "icono": "img/planner/siege/battle_blimp.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u3x1-9x5-1x6-10x8-2x23-1x28-1x52s4x0-2x2-1x5-2x10",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        },
+        {
+          "id": "electro-dragones",
+          "orden": 2,
+          "nombre": "Electro Dragones",
+          "etiquetas": [
+            "meta",
+            "aéreo"
+          ],
+          "resumen": "Segundo más usado en TH12 (35.1% de los ataques Ranked). Despliégalos en línea recta desde el lado aéreo más débil.",
+          "comoUsarlo": [
+            "Despliega los Electro Dragones en línea recta desde el lado con menos defensa aérea.",
+            "Usa la Furia en el centro y el Hielo sobre las Torres infierno y los Cohetes de defensa.",
+            "Usa los héroes para limpiar un lado antes de soltarlos."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": null,
+          "notasEquipo": [
+            "Ninguna fuente trae un enlace de copiar para TH12; la composición queda pendiente."
+          ]
+        },
+        {
+          "id": "zap-witches",
+          "orden": 3,
+          "nombre": "Zap Witches",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "El ejército con mejor porcentaje de 3 estrellas en TH12 (52%): Rayos y Terremotos quitan una Torre infierno y las Brujas entran detrás de los Gólems.",
+          "comoUsarlo": [
+            "Quita una Torre infierno con 4 Rayos y 1 Terremoto.",
+            "Pon 1 Gólem con Brujas en cada lado y abre los muros con los Superrompemuros.",
+            "El resto de Gólems y Brujas, los héroes y el Lanzatroncos van por el centro.",
+            "Usa los Terremotos sobrantes para abrir muros cerca del centro."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 13,
+                "nombre": "Gólem",
+                "en": "Golem",
+                "icono": "img/planner/troop/golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 13,
+                "id": 15,
+                "nombre": "Bruja",
+                "en": "Witch",
+                "icono": "img/planner/troop/witch.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 8,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 87,
+                  "nombre": "Lanzatroncos",
+                  "en": "Log Launcher",
+                  "icono": "img/planner/siege/log_launcher.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 109,
+                  "nombre": null,
+                  "en": null,
+                  "icono": null,
+                  "confianza": null
+                },
+                {
+                  "cantidad": 2,
+                  "id": 3,
+                  "nombre": "Gigante",
+                  "en": "Giant",
+                  "icono": "img/planner/troop/giant.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 6,
+                  "nombre": "Mago",
+                  "en": "Wizard",
+                  "icono": "img/planner/troop/wizard.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h1e39_48-0e8_14-2e4_24i1x87-1x109-2x3-1x6d2x120u2x10-2x13-13x15-3x28-2x58-1x82s8x0-1x9-2x10",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs; los pasos son los de Blueprint CoC para Zap Witch."
+          ]
+        },
+        {
+          "id": "queen-charge-hybrid",
+          "orden": 4,
+          "nombre": "Queen Charge Hybrid",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Carga de Reina con Curanderas y después Mineros y Montapuercos juntos. Mejor contra bases tipo caja o diamante con el Ayuntamiento cerca del borde.",
+          "comoUsarlo": [
+            "Elige una base con el Ayuntamiento cerca del borde. Lleva Hielo o Invisibilidad para las Torres infierno simples.",
+            "Quita las tropas del castillo antes de empezar el Hybrid. Si hay un Príncipe esbirro, usa una Cazadora de héroes.",
+            "Embuda con el Rey bárbaro y el Cuartel de asedio. Suelta Mineros y Montapuercos en línea para que entren juntos.",
+            "Primer Hechizo curativo, después la habilidad del Gran centinela, después el segundo curativo."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": null,
+          "notasEquipo": [
+            "El enlace de Blueprint CoC para este ejército es un error de su página (repite otro ejército), así que no lo incluyo."
+          ]
+        }
+      ]
+    },
+    "11": {
+      "th": 11,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Blueprint CoC: TH11",
+            "url": "https://blueprintcoc.com/blogs/town-hall-11/best-th11-attack-strategies"
+          },
+          {
+            "nombre": "Blueprint CoC: 5 ejércitos por TH",
+            "url": "https://blueprintcoc.com/blogs/coc-attack-strategies/top-5-armies-every-th"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH11",
+            "url": "https://www.clashchamps.com/army-iq/th11-armies/"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "dragones",
+          "orden": 1,
+          "nombre": "Dragones",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH11 (49% de los ataques Ranked). Dragones en línea con Furia, Hielo y un Clon en el centro.",
+          "comoUsarlo": [
+            "Limpia un lado con la Reina arquera y el Príncipe esbirro.",
+            "Suelta los Dragones en línea, sin amontonarlos, con los Globos detrás.",
+            "Usa la habilidad aérea del Gran centinela al entrar al centro.",
+            "Furia y Clon sobre el grupo en el centro; el Hielo, para las Torres infierno y los Cohetes de defensa."
+          ],
+          "heroes": [
+            {
+              "nombre": "Príncipe esbirro",
+              "en": "Minion Prince",
+              "icono": "img/planner/hero/minion_prince.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "modo": "modo aéreo"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 2,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 11,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 16,
+                "nombre": "Hechizo clonador",
+                "en": "Clone Spell",
+                "icono": "img/planner/spell/clone.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 52,
+                  "nombre": "Dirigible bélico",
+                  "en": "Battle Blimp",
+                  "icono": "img/planner/siege/battle_blimp.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 7,
+                  "id": 5,
+                  "nombre": "Globo bombástico",
+                  "en": "Balloon",
+                  "icono": "img/planner/troop/balloon.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h6e49_43-1e48_17-2m1e24_4i1x52-7x5d2x120u2x23-11x8-4x5s2x2-3x5-1x9-1x16",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs."
+          ]
+        },
+        {
+          "id": "electro-dragones",
+          "orden": 2,
+          "nombre": "Electro Dragones",
+          "etiquetas": [
+            "meta",
+            "aéreo"
+          ],
+          "resumen": "Segundo más usado en TH11 (27.6% de los ataques Ranked) y con mejor 3 estrellas que los Dragones (61%).",
+          "comoUsarlo": [
+            "Elige bases compactas y fíjate en los Controladores aéreos.",
+            "Limpia un lado con los héroes, suelta un Electro Dragón para embudar y después el resto en línea, con los Globos detrás.",
+            "Dos Furias en el centro, Hielo sobre las Torres infierno y los Cohetes de defensa.",
+            "Sin Arrojapiedras, suelta los Globos del castillo junto a los Electro Dragones."
+          ],
+          "heroes": [
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 7,
+                "id": 59,
+                "nombre": "Dragón eléctrico",
+                "en": "Electro Dragon",
+                "icono": "img/planner/troop/electro_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u7x59-8x5-1x23s3x2-4x5-1x9",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        },
+        {
+          "id": "zap-witches",
+          "orden": 3,
+          "nombre": "Zap Witches",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "La opción más fácil en TH11 según EZArena y Blueprint CoC: Rayos y Terremotos quitan las Torres infierno.",
+          "comoUsarlo": [
+            "Quita cada Torre infierno con 4 Rayos y 1 Terremoto.",
+            "Pon 1 Gólem con 4 Brujas en cada lado y abre los muros con los Rompemuros.",
+            "El último Gólem y el resto de Brujas van por el centro.",
+            "Usa el Salto para conectar compartimentos."
+          ],
+          "heroes": [],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 3,
+                "id": 13,
+                "nombre": "Gólem",
+                "en": "Golem",
+                "icono": "img/planner/troop/golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 12,
+                "id": 15,
+                "nombre": "Bruja",
+                "en": "Witch",
+                "icono": "img/planner/troop/witch.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 9,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 8,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u3x13-12x15-2x6-9x4s8x0-2x10-1x9",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        },
+        {
+          "id": "queen-charge-hybrid",
+          "orden": 4,
+          "nombre": "Queen Charge Hybrid",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "La opción de más habilidad en TH11: carga de Reina con Curanderas y después Mineros y Montapuercos.",
+          "comoUsarlo": [
+            "Embuda a la Reina arquera con las Curanderas hacia el castillo rival y los héroes enemigos.",
+            "Pon al Rey bárbaro en el lado contrario para embudar, y suelta Mineros y Montapuercos en línea entre los dos.",
+            "Usa pronto los Hechizos curativos, la habilidad del Gran centinela en el centro y el Hielo sobre las Torres infierno."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 5,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 11,
+                "nombre": "Montapuercos",
+                "en": "Hog Rider",
+                "icono": "img/planner/troop/hog_rider.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 15,
+                "id": 24,
+                "nombre": "Minero",
+                "en": "Miner",
+                "icono": "img/planner/troop/miner.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Hechizo curativo",
+                "en": "Healing Spell",
+                "icono": "img/planner/spell/healing.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u5x7-3x28-8x11-15x24-1x23-3x5-3x1-2x6s2x2-2x1-3x5",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        }
+      ]
+    },
+    "10": {
+      "th": 10,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: mejores ejércitos por TH",
+            "url": "https://trophycoach.com/clash-of-clans/guides/best-armies-by-town-hall"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Blueprint CoC: TH10",
+            "url": "https://blueprintcoc.com/blogs/town-hall-10/best-th10-attack-strategies"
+          },
+          {
+            "nombre": "Blueprint CoC: 5 ejércitos por TH",
+            "url": "https://blueprintcoc.com/blogs/coc-attack-strategies/top-5-armies-every-th"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH10",
+            "url": "https://www.clashchamps.com/army-iq/th10-armies/"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "zap-dragons",
+          "orden": 1,
+          "nombre": "Zap Dragons",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH10 (63.5% de los ataques Ranked): quitar los Cohetes de defensa primero hace el ataque sencillo.",
+          "comoUsarlo": [
+            "Usa Rayos y el Terremoto sobre dos Cohetes de defensa que estén cerca uno del otro.",
+            "Reparte los Dragones en 5 o 6 casillas para que no se amontonen, con los Globos detrás.",
+            "Usa el Bebé dragón y los Esbirros para limpiar al final."
+          ],
+          "heroes": [],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 1,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 9,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 9,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 6,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u1x1-9x5-9x8-2x10-1x23s6x0-1x10-1x2-2x5",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        },
+        {
+          "id": "zap-witches",
+          "orden": 2,
+          "nombre": "Zap Witches",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Rayos y Terremotos quitan la Torre infierno más protegida y las Brujas entran detrás de los Gólems.",
+          "comoUsarlo": [
+            "Quita con Rayos y Terremoto la Torre infierno con más defensas alrededor.",
+            "Divide Gólems y Brujas en dos embudos en lados opuestos.",
+            "Manda el Gólem del castillo, los héroes y el resto de Brujas por el centro, con los Rompemuros en grupos de tres."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 6,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 13,
+                "nombre": "Gólem",
+                "en": "Golem",
+                "icono": "img/planner/troop/golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 14,
+                "id": 15,
+                "nombre": "Bruja",
+                "en": "Witch",
+                "icono": "img/planner/troop/witch.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 3,
+                  "nombre": "Gigante",
+                  "en": "Giant",
+                  "icono": "img/planner/troop/giant.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 29,
+                  "nombre": "Supergigante",
+                  "en": "Super Giant",
+                  "icono": "img/planner/super/super_giant.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 110,
+                  "nombre": "Druida salvaje",
+                  "en": "Root Rider",
+                  "icono": "img/planner/troop/root_rider.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 51,
+                  "nombre": "Destrozamuros",
+                  "en": "Wall Wrecker",
+                  "icono": "img/planner/siege/wall_wrecker.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 120,
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e14_8-1e48_17i1x3-1x29-1x110-1x51d1x120u6x4-2x13-14x15s1x9-2x10-8x0",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs; los pasos son los de Blueprint CoC."
+          ]
+        },
+        {
+          "id": "queen-charge-hybrid",
+          "orden": 3,
+          "nombre": "Queen Charge Hybrid",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "Carga de Reina hacia una Torre infierno múltiple y después Mineros y Montapuercos con curativos.",
+          "comoUsarlo": [
+            "Carga a la Reina arquera hacia una Torre infierno múltiple; evita las simples.",
+            "Manda primero los Globos para limpiar las trampas aéreas antes de las Curanderas.",
+            "Pon al Rey bárbaro en el flanco para embudar y suelta Mineros y después Montapuercos.",
+            "Hechizo curativo para mantener el Hybrid y Hielo sobre las Torres infierno o la Reina rival."
+          ],
+          "heroes": [
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipo": []
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipo": []
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 4,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 10,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 15,
+                "id": 24,
+                "nombre": "Minero",
+                "en": "Miner",
+                "icono": "img/planner/troop/miner.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 7,
+                "id": 11,
+                "nombre": "Montapuercos",
+                "en": "Hog Rider",
+                "icono": "img/planner/troop/hog_rider.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Hechizo curativo",
+                "en": "Healing Spell",
+                "icono": "img/planner/spell/healing.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [],
+              "hechizos": []
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=u4x7-3x5-10x4-3x6-15x24-7x11-1x23-2x1s2x1-2x2-3x5",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. El enlace no incluye héroes ni castillo."
+          ]
+        }
+      ]
+    },
+    "9": {
+      "th": 9,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: mejores ejércitos por TH",
+            "url": "https://trophycoach.com/clash-of-clans/guides/best-armies-by-town-hall"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Blueprint CoC: TH9",
+            "url": "https://blueprintcoc.com/blogs/town-hall-9/best-armies"
+          },
+          {
+            "nombre": "Blueprint CoC: 5 ejércitos por TH",
+            "url": "https://blueprintcoc.com/blogs/coc-attack-strategies/top-5-armies-every-th"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "zap-dragons",
+          "orden": 1,
+          "nombre": "Zap Dragons",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH9 (56.2% de los ataques Ranked, con 68.1% de 3 estrellas).",
+          "comoUsarlo": [
+            "Empieza con Rayos sobre los Cohetes de defensa y Controladores aéreos que estén juntos.",
+            "Suelta los Dragones en línea para que no se amontonen.",
+            "Manda al Príncipe esbirro y los Esbirros a limpiar edificios de fuera y guiar al grupo al centro.",
+            "Usa la Furia para acelerar el daño de los Dragones."
+          ],
+          "heroes": [
+            {
+              "nombre": "Príncipe esbirro",
+              "en": "Minion Prince",
+              "icono": "img/planner/hero/minion_prince.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 8,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 6,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 6,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 8,
+                  "nombre": "Dragón",
+                  "en": "Dragon",
+                  "icono": "img/planner/troop/dragon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 23,
+                  "nombre": "Bebé dragón",
+                  "en": "Baby Dragon",
+                  "icono": "img/planner/troop/baby_dragon.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 10,
+                  "nombre": "Hechizo de terremoto",
+                  "en": "Earthquake Spell",
+                  "icono": "img/planner/spell/earthquake.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h6e42_43-1e17_48i1x8-1x23d1x10u8x8-6x5-2x23-3x10-1x6s6x0-1x10-1x2",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC."
+          ]
+        },
+        {
+          "id": "queen-charge-gowipe",
+          "orden": 2,
+          "nombre": "Queen Charge GoWiPe con Montapuercos",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "La opción terrestre de TH9: carga de Reina, Gólems y P.E.K.K.A. al centro, y Montapuercos para rematar.",
+          "comoUsarlo": [
+            "Haz una carga de Reina embudada para quitar los objetivos de más valor.",
+            "Suelta los Gólems para recibir el daño y detrás los P.E.K.K.A. y los Magos.",
+            "Guarda los Montapuercos para la parte de atrás de la base.",
+            "Usa la Furia sobre la Reina y los Montapuercos."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 7,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 9,
+                "nombre": "P.E.K.K.A.",
+                "en": "P.E.K.K.A",
+                "icono": "img/planner/troop/pekka.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 12,
+                "id": 11,
+                "nombre": "Montapuercos",
+                "en": "Hog Rider",
+                "icono": "img/planner/troop/hog_rider.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 1,
+                "id": 3,
+                "nombre": "Hechizo de salto",
+                "en": "Jump Spell",
+                "icono": "img/planner/spell/jump.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 17,
+                "nombre": "Hechizo esquelético",
+                "en": "Skeleton Spell",
+                "icono": "img/planner/spell/skeleton.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 13,
+                  "nombre": "Gólem",
+                  "en": "Golem",
+                  "icono": "img/planner/troop/golem.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Hechizo de veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e8_14-1e15_48i1x13d1x9u7x4-2x9-12x11-8x6-4x7-1x5-1x10-1x1s1x3-2x2-3x17",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. TrophyCoach recomienda la misma idea (carga de Reina hacia Montapuercos, o GoWiPe)."
+          ]
+        },
+        {
+          "id": "queen-charge-lalo",
+          "orden": 3,
+          "nombre": "Queen Charge LaLo",
+          "etiquetas": [
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "La alternativa aérea de TH9: carga de Reina y después Sabuesos de lava con Globos.",
+          "comoUsarlo": [
+            "Embuda a la Reina arquera hacia los héroes rivales, el castillo y las defensas clave. Usa Furia para mantenerla viva.",
+            "Con las defensas debilitadas, suelta los Sabuesos de lava como tanque y los Globos en oleadas.",
+            "Termina con los Esbirros sobre los edificios que queden."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 4,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 8,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 17,
+                "nombre": "Sabueso de lava",
+                "en": "Lava Hound",
+                "icono": "img/planner/troop/lava_hound.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 16,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 10,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 17,
+                "nombre": "Hechizo esquelético",
+                "en": "Skeleton Spell",
+                "icono": "img/planner/spell/skeleton.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 17,
+                  "nombre": "Sabueso de lava",
+                  "en": "Lava Hound",
+                  "icono": "img/planner/troop/lava_hound.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Hechizo de veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e8_14-1e15_48i1x17d1x9u4x7-8x4-1x23-2x6-1x17-16x5-10x10s4x2-1x17",
+          "notasEquipo": [
+            "Composición y enlace de Blueprint CoC. TrophyCoach recomienda LavaLoon como opción aérea en TH9."
+          ]
+        }
+      ]
+    },
+    "8": {
+      "th": 8,
+      "fuente": {
+        "canal": null,
+        "video": null,
+        "fuentes": [
+          {
+            "nombre": "TrophyCoach: uso en ataques Ranked (últimos 30 días)",
+            "url": "https://trophycoach.com/clash-of-clans/army-meta"
+          },
+          {
+            "nombre": "TrophyCoach: mejores ejércitos por TH",
+            "url": "https://trophycoach.com/clash-of-clans/guides/best-armies-by-town-hall"
+          },
+          {
+            "nombre": "TrophyCoach: ejércitos de guerra",
+            "url": "https://trophycoach.com/clash-of-clans/guides/war-attack-strategies-2026"
+          },
+          {
+            "nombre": "Clash Champs: ejércitos de TH8",
+            "url": "https://www.clashchamps.com/army-iq/th8-armies/"
+          },
+          {
+            "nombre": "EZArena: estrategias por TH",
+            "url": "https://www.ezarena.com/blog/best-attack-strategies-for-every-town-hall-2026/"
+          }
+        ],
+        "actualizacion": "Clash of Titans (16 de noviembre de 2026)",
+        "revisado": "2026-12-16",
+        "nota": "Cada ejército aparece en al menos dos de estas fuentes. Los enlaces de copiar salen tal cual de Blueprint CoC o Clash Champs; los que no tienen enlace no lo traían en ninguna fuente."
+      },
+      "ejercitos": [
+        {
+          "id": "dragones",
+          "orden": 1,
+          "nombre": "Dragones",
+          "etiquetas": [
+            "meta",
+            "guerra",
+            "aéreo"
+          ],
+          "resumen": "El ejército más usado en TH8 en los ataques Ranked. Rayos sobre unos Cohetes de defensa y después todos los Dragones en línea.",
+          "comoUsarlo": [
+            "Usa los Rayos para quitar unos Cohetes de defensa antes de soltar los Dragones.",
+            "Suelta los Dragones en una línea abierta desde un solo lado.",
+            "El Rey bárbaro ayuda a limpiar un lado antes de soltar los Dragones."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 10,
+                "id": 8,
+                "nombre": "Dragón",
+                "en": "Dragon",
+                "icono": "img/planner/troop/dragon.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 7,
+                "id": 0,
+                "nombre": "Hechizo de rayo",
+                "en": "Lightning Spell",
+                "icono": "img/planner/spell/lightning.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 8,
+                  "nombre": "Dragón",
+                  "en": "Dragon",
+                  "icono": "img/planner/troop/dragon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 5,
+                  "nombre": "Globo bombástico",
+                  "en": "Balloon",
+                  "icono": "img/planner/troop/balloon.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 0,
+                  "nombre": "Hechizo de rayo",
+                  "en": "Lightning Spell",
+                  "icono": "img/planner/spell/lightning.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e0_1i1x8-1x5d1x0u10x8s7x0",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs. En TH8 hay menos ataques registrados: TrophyCoach no tenía suficientes batallas para un ranking completo."
+          ]
+        },
+        {
+          "id": "govawi",
+          "orden": 2,
+          "nombre": "Gólem con Valquirias y Magos",
+          "etiquetas": [
+            "guerra"
+          ],
+          "resumen": "La opción terrestre fiable de TH8: Gólems de tanque, Magos para limpiar y Valquirias al centro con curativos.",
+          "comoUsarlo": [
+            "Suelta los Gólems primero para recibir el daño.",
+            "Detrás, los Magos limpian los edificios de fuera y hacen el embudo.",
+            "Abre los muros con los Rompemuros y manda las Valquirias al centro.",
+            "Usa los Hechizos curativos sobre las Valquirias cuando reciban mucho daño, y el Veneno para el castillo rival."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp"
+            }
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 2,
+                "id": 13,
+                "nombre": "Gólem",
+                "en": "Golem",
+                "icono": "img/planner/troop/golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 10,
+                "id": 12,
+                "nombre": "Valquiria",
+                "en": "Valkyrie",
+                "icono": "img/planner/troop/valkyrie.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 6,
+                "id": 4,
+                "nombre": "Rompemuros",
+                "en": "Wall Breaker",
+                "icono": "img/planner/troop/wall_breaker.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 12,
+                "id": 6,
+                "nombre": "Mago",
+                "en": "Wizard",
+                "icono": "img/planner/troop/wizard.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Hechizo curativo",
+                "en": "Healing Spell",
+                "icono": "img/planner/spell/healing.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 9,
+                "nombre": "Hechizo de veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 1,
+                  "id": 1,
+                  "nombre": "Arquera",
+                  "en": "Archer",
+                  "icono": "img/planner/troop/archer.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 6,
+                  "nombre": "Mago",
+                  "en": "Wizard",
+                  "icono": "img/planner/troop/wizard.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 110,
+                  "nombre": "Druida salvaje",
+                  "en": "Root Rider",
+                  "icono": "img/planner/troop/root_rider.webp",
+                  "confianza": "alta"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 5,
+                  "nombre": "Hechizo de hielo",
+                  "en": "Freeze Spell",
+                  "icono": "img/planner/spell/freeze.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/en/?action=CopyArmy&army=h0e0_8i1x1-1x6-1x110d1x5u2x13-10x12-6x4-12x6s3x1-1x9",
+          "notasEquipo": [
+            "Composición y enlace de Clash Champs; EZArena también lo recomienda para TH8."
+          ]
         }
       ]
     }
