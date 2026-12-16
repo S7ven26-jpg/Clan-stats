@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 407,
+   "trophies": 418,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 309,
@@ -152,7 +152,7 @@
    "trophies": 0,
    "bb_trophies": 3016,
    "rank": 7,
-   "donations": 239,
+   "donations": 241,
    "received": 1203,
    "league": "Gold League II"
   },
@@ -209,6 +209,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GLVJLU020",
+   "name": "×{•KAISER•}×",
+   "role": "admin",
+   "th": 17,
+   "exp": 154,
+   "trophies": 142,
+   "bb_trophies": 1883,
+   "rank": 12,
+   "donations": 55,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GCQRV9U0R",
    "name": "martin",
    "role": "admin",
@@ -216,21 +229,8 @@
    "exp": 154,
    "trophies": 55,
    "bb_trophies": 2470,
-   "rank": 12,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GLVJLU020",
-   "name": "×{•KAISER•}×",
-   "role": "admin",
-   "th": 17,
-   "exp": 154,
-   "trophies": 0,
-   "bb_trophies": 1883,
    "rank": 13,
-   "donations": 55,
+   "donations": 0,
    "received": 0,
    "league": "Unranked"
   },
@@ -253,11 +253,11 @@
    "role": "member",
    "th": 18,
    "exp": 186,
-   "trophies": 247,
+   "trophies": 273,
    "bb_trophies": 3679,
    "rank": 15,
-   "donations": 1528,
-   "received": 2607,
+   "donations": 1611,
+   "received": 2690,
    "league": "Unranked"
   },
   {
@@ -279,11 +279,11 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 199,
+   "trophies": 223,
    "bb_trophies": 3627,
    "rank": 17,
-   "donations": 2412,
-   "received": 2423,
+   "donations": 2493,
+   "received": 2506,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 104,
-   "trophies": 40,
+   "trophies": 65,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 55,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-16T20:11:46Z"
+ "fetched": "2026-12-16T21:37:43Z"
 }
