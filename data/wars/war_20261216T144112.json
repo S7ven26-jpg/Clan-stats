@@ -195,8 +195,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 28,
-  "destruction": 65.53,
+  "stars": 36,
+  "destruction": 80.0,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -333,6 +333,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 113
+     },
+     {
+      "order": 20,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
      }
     ]
    },
@@ -341,7 +348,22 @@
     "name": "T¥∆GI>>AMIT",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#QV82CU9RV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 89
+     },
+     {
+      "order": 22,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#V9V8QC2J",
