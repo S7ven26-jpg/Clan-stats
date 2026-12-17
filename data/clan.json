@@ -87,8 +87,8 @@
    "trophies": 539,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 8314,
-   "received": 4983,
+   "donations": 8376,
+   "received": 5171,
    "league": "Titan League I"
   },
   {
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 491,
+   "trophies": 504,
    "bb_trophies": 3411,
    "rank": 3,
    "donations": 703,
@@ -126,7 +126,7 @@
    "trophies": 418,
    "bb_trophies": 3123,
    "rank": 5,
-   "donations": 309,
+   "donations": 310,
    "received": 173,
    "league": "Unranked"
   },
@@ -139,8 +139,8 @@
    "trophies": 76,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 399,
-   "received": 806,
+   "donations": 587,
+   "received": 864,
    "league": "Unranked"
   },
   {
@@ -200,12 +200,12 @@
    "name": "D1ZZZoe",
    "role": "admin",
    "th": 19,
-   "exp": 189,
-   "trophies": 57,
+   "exp": 190,
+   "trophies": 645,
    "bb_trophies": 2884,
    "rank": 11,
    "donations": 29,
-   "received": 59,
+   "received": 95,
    "league": "Unranked"
   },
   {
@@ -256,7 +256,7 @@
    "trophies": 273,
    "bb_trophies": 3679,
    "rank": 15,
-   "donations": 1692,
+   "donations": 1728,
    "received": 2773,
    "league": "Unranked"
   },
@@ -330,7 +330,7 @@
    "name": "Siegfried",
    "role": "member",
    "th": 16,
-   "exp": 120,
+   "exp": 121,
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 21,
@@ -387,7 +387,7 @@
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
-   "received": 277,
+   "received": 282,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-17T01:24:29Z"
+ "fetched": "2026-12-17T10:30:54Z"
 }

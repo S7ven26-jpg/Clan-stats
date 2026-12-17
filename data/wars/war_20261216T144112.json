@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 26,
-  "destruction": 58.67,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -42,6 +42,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 99
+     },
+     {
+      "order": 28,
+      "defender": "#LG0RG0LYU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
      }
     ]
    },
@@ -50,7 +57,22 @@
     "name": "Siegfried",
     "th": 16,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 31,
+      "defender": "#Q088QCRQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
+     },
+     {
+      "order": 32,
+      "defender": "#GGC8JYYRR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
+     }
+    ]
    },
    {
     "tag": "#GCG2PYY2R",
@@ -71,6 +93,13 @@
       "stars": 2,
       "destruction": 96,
       "duration": 114
+     },
+     {
+      "order": 44,
+      "defender": "#LR0VRRUL",
+      "stars": 2,
+      "destruction": 64,
+      "duration": 96
      }
     ]
    },
@@ -101,7 +130,22 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 29,
+      "defender": "#GYR800QYQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     },
+     {
+      "order": 30,
+      "defender": "#LR0VRRUL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -144,7 +188,22 @@
     "name": "Kelsier",
     "th": 16,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 33,
+      "defender": "#G0L8LGUGL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 71
+     },
+     {
+      "order": 34,
+      "defender": "#JUL22VPR",
+      "stars": 2,
+      "destruction": 66,
+      "duration": 97
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -195,7 +254,15 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 35,
+      "defender": "#JUL22VPR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",
@@ -217,8 +284,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -276,7 +343,22 @@
     "name": "Dr.Strange",
     "th": 16,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#GRG9V2YCG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 150
+     },
+     {
+      "order": 27,
+      "defender": "#R20CGVRQQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 158
+     }
+    ]
    },
    {
     "tag": "#YGU99GGGY",
@@ -290,7 +372,22 @@
     "name": "ODYSSEUS [10]",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 38,
+      "defender": "#R2RV2RRV0",
+      "stars": 1,
+      "destruction": 65,
+      "duration": 24
+     },
+     {
+      "order": 39,
+      "defender": "#LCUVG0202",
+      "stars": 2,
+      "destruction": 76,
+      "duration": 46
+     }
+    ]
    },
    {
     "tag": "#QUJ22R2RP",
@@ -334,7 +431,22 @@
     "name": "CAP 18",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 36,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 159
+     },
+     {
+      "order": 37,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 71
+     }
+    ]
    },
    {
     "tag": "#JUL22VPR",
@@ -414,14 +526,44 @@
     "name": "EVIL RIDER 《》《》",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 40,
+      "defender": "#R2RV2RRV0",
+      "stars": 2,
+      "destruction": 57,
+      "duration": 36
+     },
+     {
+      "order": 41,
+      "defender": "#LCUVG0202",
+      "stars": 1,
+      "destruction": 59,
+      "duration": 24
+     }
+    ]
    },
    {
     "tag": "#Q088QCRQ",
     "name": "Ghost><><>Rider",
     "th": 17,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 42,
+      "defender": "#R2RV2RRV0",
+      "stars": 2,
+      "destruction": 88,
+      "duration": 44
+     },
+     {
+      "order": 43,
+      "defender": "#LCUVG0202",
+      "stars": 1,
+      "destruction": 55,
+      "duration": 20
+     }
+    ]
    }
   ]
  }
