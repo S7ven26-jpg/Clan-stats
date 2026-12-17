@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-16T14:41:12Z",
  "end": "2026-12-17T14:41:12Z",
  "team_size": 15,
@@ -566,5 +566,6 @@
     ]
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }

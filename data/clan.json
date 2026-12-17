@@ -10,7 +10,7 @@
  "war_frequency": "always",
  "war_win_streak": 3,
  "war_wins": 69,
- "war_ties": 20,
+ "war_ties": 21,
  "war_losses": 31,
  "war_log_public": true,
  "location": "International",
@@ -87,7 +87,7 @@
    "trophies": 539,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 8376,
+   "donations": 9229,
    "received": 5171,
    "league": "Titan League I"
   },
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 179,
-   "trophies": 626,
+   "trophies": 637,
    "bb_trophies": 2564,
    "rank": 4,
    "donations": 5586,
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 178,
-   "trophies": 418,
+   "trophies": 437,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 310,
@@ -135,12 +135,12 @@
    "name": "pipemono",
    "role": "coLeader",
    "th": 17,
-   "exp": 183,
-   "trophies": 76,
+   "exp": 184,
+   "trophies": 89,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 587,
-   "received": 864,
+   "donations": 664,
+   "received": 921,
    "league": "Unranked"
   },
   {
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 160,
-   "trophies": 10,
+   "trophies": 29,
    "bb_trophies": 3859,
    "rank": 9,
    "donations": 110,
@@ -205,7 +205,7 @@
    "bb_trophies": 2884,
    "rank": 11,
    "donations": 29,
-   "received": 95,
+   "received": 121,
    "league": "Unranked"
   },
   {
@@ -240,7 +240,7 @@
    "role": "admin",
    "th": 16,
    "exp": 168,
-   "trophies": 332,
+   "trophies": 342,
    "bb_trophies": 2802,
    "rank": 14,
    "donations": 506,
@@ -257,7 +257,7 @@
    "bb_trophies": 3679,
    "rank": 15,
    "donations": 1728,
-   "received": 2773,
+   "received": 2856,
    "league": "Unranked"
   },
   {
@@ -308,7 +308,7 @@
    "trophies": 113,
    "bb_trophies": 2812,
    "rank": 19,
-   "donations": 651,
+   "donations": 730,
    "received": 0,
    "league": "Unranked"
   },
@@ -395,7 +395,7 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 87,
+   "exp": 88,
    "trophies": 55,
    "bb_trophies": 1977,
    "rank": 26,
@@ -409,11 +409,11 @@
    "role": "member",
    "th": 13,
    "exp": 104,
-   "trophies": 65,
+   "trophies": 309,
    "bb_trophies": 2107,
    "rank": 27,
-   "donations": 55,
-   "received": 1001,
+   "donations": 57,
+   "received": 1846,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-17T10:30:54Z"
+ "fetched": "2026-12-17T16:55:14Z"
 }
