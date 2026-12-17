@@ -87,8 +87,8 @@
    "trophies": 539,
    "bb_trophies": 3800,
    "rank": 2,
-   "donations": 8139,
-   "received": 4797,
+   "donations": 8314,
+   "received": 4983,
    "league": "Titan League I"
   },
   {
@@ -113,8 +113,8 @@
    "trophies": 626,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 5467,
-   "received": 5019,
+   "donations": 5586,
+   "received": 5106,
    "league": "Unranked"
   },
   {
@@ -165,8 +165,8 @@
    "trophies": 472,
    "bb_trophies": 1978,
    "rank": 8,
-   "donations": 228,
-   "received": 2249,
+   "donations": 292,
+   "received": 2337,
    "league": "Unranked"
   },
   {
@@ -243,7 +243,7 @@
    "trophies": 332,
    "bb_trophies": 2802,
    "rank": 14,
-   "donations": 391,
+   "donations": 506,
    "received": 0,
    "league": "Unranked"
   },
@@ -256,8 +256,8 @@
    "trophies": 273,
    "bb_trophies": 3679,
    "rank": 15,
-   "donations": 1611,
-   "received": 2690,
+   "donations": 1692,
+   "received": 2773,
    "league": "Unranked"
   },
   {
@@ -282,8 +282,8 @@
    "trophies": 223,
    "bb_trophies": 3627,
    "rank": 17,
-   "donations": 2493,
-   "received": 2506,
+   "donations": 2544,
+   "received": 2589,
    "league": "Unranked"
   },
   {
@@ -387,7 +387,7 @@
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
-   "received": 199,
+   "received": 277,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-16T21:37:43Z"
+ "fetched": "2026-12-17T01:24:29Z"
 }

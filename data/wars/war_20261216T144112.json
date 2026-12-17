@@ -195,8 +195,8 @@
  "opponent": {
   "tag": "#2RLYCLL2P",
   "name": "¥Tirrans®®",
-  "stars": 22,
-  "destruction": 52.2,
+  "stars": 28,
+  "destruction": 65.53,
   "members": [
    {
     "tag": "#G0L8LGUGL",
@@ -348,7 +348,22 @@
     "name": "nnaesor",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     },
+     {
+      "order": 19,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 104
+     }
+    ]
    },
    {
     "tag": "#8L928J0R",
