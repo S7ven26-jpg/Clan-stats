@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 86800,
- "bb_points": 28255,
+ "bb_points": 28269,
  "capital_points": 2815,
  "war_frequency": "always",
  "war_win_streak": 3,
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 0,
+   "trophies": 8,
    "bb_trophies": 3899,
    "rank": 1,
    "donations": 4153,
@@ -88,7 +88,7 @@
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 705,
-   "received": 703,
+   "received": 712,
    "league": "Unranked"
   },
   {
@@ -204,7 +204,7 @@
    "trophies": 674,
    "bb_trophies": 2884,
    "rank": 11,
-   "donations": 38,
+   "donations": 47,
    "received": 121,
    "league": "Unranked"
   },
@@ -274,6 +274,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QRUR00J0P",
+   "name": "lucas",
+   "role": "admin",
+   "th": 17,
+   "exp": 190,
+   "trophies": 623,
+   "bb_trophies": 2906,
+   "rank": 17,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#2R0PGVQL",
    "name": "DESTROYERS",
    "role": "member",
@@ -281,22 +294,9 @@
    "exp": 212,
    "trophies": 223,
    "bb_trophies": 3627,
-   "rank": 17,
+   "rank": 18,
    "donations": 2544,
    "received": 2589,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QRUR00J0P",
-   "name": "lucas",
-   "role": "admin",
-   "th": 17,
-   "exp": 189,
-   "trophies": 143,
-   "bb_trophies": 2906,
-   "rank": 18,
-   "donations": 0,
-   "received": 0,
    "league": "Unranked"
   },
   {
@@ -306,9 +306,9 @@
    "th": 16,
    "exp": 175,
    "trophies": 113,
-   "bb_trophies": 2812,
+   "bb_trophies": 2868,
    "rank": 19,
-   "donations": 730,
+   "donations": 732,
    "received": 0,
    "league": "Unranked"
   },
@@ -387,7 +387,7 @@
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
-   "received": 332,
+   "received": 334,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-18T05:53:55Z"
+ "fetched": "2026-12-18T12:11:22Z"
 }
