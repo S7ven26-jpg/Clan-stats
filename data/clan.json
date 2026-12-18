@@ -71,11 +71,11 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 222,
+   "trophies": 514,
    "bb_trophies": 3899,
    "rank": 1,
-   "donations": 4153,
-   "received": 1350,
+   "donations": 4785,
+   "received": 1666,
    "league": "Unranked"
   },
   {
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 591,
+   "trophies": 771,
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 737,
@@ -96,11 +96,11 @@
    "name": "kevin daniel",
    "role": "member",
    "th": 19,
-   "exp": 222,
+   "exp": 223,
    "trophies": 557,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 9229,
+   "donations": 9526,
    "received": 5171,
    "league": "Titan League I"
   },
@@ -161,12 +161,12 @@
    "name": "8A2",
    "role": "admin",
    "th": 17,
-   "exp": 137,
+   "exp": 138,
    "trophies": 472,
    "bb_trophies": 1978,
    "rank": 8,
-   "donations": 292,
-   "received": 2337,
+   "donations": 341,
+   "received": 2513,
    "league": "Unranked"
   },
   {
@@ -253,11 +253,11 @@
    "role": "member",
    "th": 18,
    "exp": 187,
-   "trophies": 273,
+   "trophies": 283,
    "bb_trophies": 3660,
    "rank": 15,
-   "donations": 1728,
-   "received": 2939,
+   "donations": 1809,
+   "received": 3143,
    "league": "Unranked"
   },
   {
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 251,
+   "trophies": 322,
    "bb_trophies": 3626,
    "rank": 18,
-   "donations": 2604,
-   "received": 2589,
+   "donations": 2856,
+   "received": 2752,
    "league": "Unranked"
   },
   {
@@ -331,11 +331,11 @@
    "role": "member",
    "th": 16,
    "exp": 121,
-   "trophies": 0,
+   "trophies": 240,
    "bb_trophies": 2146,
    "rank": 21,
-   "donations": 467,
-   "received": 1306,
+   "donations": 786,
+   "received": 2000,
    "league": "Unranked"
   },
   {
@@ -413,7 +413,7 @@
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 57,
-   "received": 1846,
+   "received": 1923,
    "league": "Unranked"
   },
   {
@@ -435,7 +435,7 @@
    "role": "member",
    "th": 13,
    "exp": 104,
-   "trophies": 226,
+   "trophies": 346,
    "bb_trophies": 2348,
    "rank": 29,
    "donations": 94,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-18T17:45:43Z"
+ "fetched": "2026-12-18T21:41:19Z"
 }

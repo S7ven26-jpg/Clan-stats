@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-18T07:00:00Z",
  "end": "2026-12-21T07:00:00Z",
- "total_loot": 26850,
+ "total_loot": 64730,
  "raids_completed": 0,
- "total_attacks": 6,
- "districts_destroyed": 3,
+ "total_attacks": 17,
+ "districts_destroyed": 6,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -17,6 +17,30 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 26850
+  },
+  {
+   "tag": "#2R0PGVQL",
+   "name": "DESTROYERS",
+   "attacks": 3,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 9046
+  },
+  {
+   "tag": "#PVJJGC8GY",
+   "name": "D1ZZZoe",
+   "attacks": 2,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 6737
+  },
+  {
+   "tag": "#LCUVG0202",
+   "name": "JTRC",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 22097
   }
  ]
 }
