@@ -56,6 +56,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 87
+     },
+     {
+      "order": 23,
+      "defender": "#JY820R8J",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 113
      }
     ]
    },
@@ -93,6 +100,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 84
+     },
+     {
+      "order": 24,
+      "defender": "#JY820R8J",
+      "stars": 2,
+      "destruction": 89,
+      "duration": 157
      }
     ]
    },
@@ -255,7 +269,22 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#2Y9PPURVG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 106
+     },
+     {
+      "order": 26,
+      "defender": "#LVGG9RJGJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",
