@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-18T07:00:00Z",
  "end": "2026-12-21T07:00:00Z",
- "total_loot": 134826,
- "raids_completed": 2,
- "total_attacks": 39,
- "districts_destroyed": 15,
+ "total_loot": 194792,
+ "raids_completed": 3,
+ "total_attacks": 55,
+ "districts_destroyed": 22,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -57,6 +57,38 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 20670
+  },
+  {
+   "tag": "#R2C8PUVQJ",
+   "name": "8A",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 22386
+  },
+  {
+   "tag": "#GJ92LJP0Y",
+   "name": "kojiro_PK",
+   "attacks": 2,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 6035
+  },
+  {
+   "tag": "#R20CGVRQQ",
+   "name": "shinra xz11",
+   "attacks": 2,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 5840
+  },
+  {
+   "tag": "#2U8JYG9V8",
+   "name": "kevin daniel",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 25705
   },
   {
    "tag": "#GG2GGQ80V",

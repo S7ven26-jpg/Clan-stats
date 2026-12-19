@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-18T14:32:04Z",
  "end": "2026-12-19T14:32:04Z",
  "team_size": 15,
@@ -313,8 +313,8 @@
  "opponent": {
   "tag": "#8PQ9Y0L0",
   "name": "MANIPUR STAR***",
-  "stars": 3,
-  "destruction": 6.67,
+  "stars": 6,
+  "destruction": 13.6,
   "members": [
    {
     "tag": "#88RL9VR8U",
@@ -430,5 +430,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }
