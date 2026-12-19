@@ -4,7 +4,7 @@
  "description": "Clan Activo y amigable. Buscamos gente activa para guerra y subir de rango en liga de clanes . Si sos respetuoso , buena onda y competivo no dudes en unirte 💪🏽💪🏽",
  "type": "open",
  "level": 14,
- "points": 86800,
+ "points": 86700,
  "bb_points": 28290,
  "capital_points": 2815,
  "war_frequency": "always",
@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 557,
+   "trophies": 579,
    "bb_trophies": 3899,
    "rank": 1,
    "donations": 5112,
@@ -113,7 +113,7 @@
    "trophies": 637,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 5942,
+   "donations": 6047,
    "received": 5106,
    "league": "Unranked"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 583,
+   "trophies": 593,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 423,
-   "received": 291,
+   "received": 316,
    "league": "Unranked"
   },
   {
@@ -296,7 +296,7 @@
    "bb_trophies": 3639,
    "rank": 18,
    "donations": 3013,
-   "received": 2915,
+   "received": 2995,
    "league": "Unranked"
   },
   {
@@ -365,19 +365,6 @@
    "league": "Unranked"
   },
   {
-   "tag": "#L8JLQPU28",
-   "name": "Jandrovillaa",
-   "role": "coLeader",
-   "th": 15,
-   "exp": 143,
-   "trophies": 0,
-   "bb_trophies": 2620,
-   "rank": 24,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
    "role": "admin",
@@ -385,7 +372,7 @@
    "exp": 137,
    "trophies": 406,
    "bb_trophies": 2470,
-   "rank": 25,
+   "rank": 24,
    "donations": 114,
    "received": 334,
    "league": "Unranked"
@@ -398,9 +385,22 @@
    "exp": 88,
    "trophies": 135,
    "bb_trophies": 1977,
-   "rank": 26,
+   "rank": 25,
    "donations": 0,
    "received": 1992,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#L8JLQPU28",
+   "name": "Jandrovillaa",
+   "role": "coLeader",
+   "th": 15,
+   "exp": 144,
+   "trophies": 0,
+   "bb_trophies": 2620,
+   "rank": 26,
+   "donations": 0,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-19T20:30:20Z"
+ "fetched": "2026-12-19T23:29:59Z"
 }
