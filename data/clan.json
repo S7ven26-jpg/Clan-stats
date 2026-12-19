@@ -71,11 +71,11 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 514,
+   "trophies": 531,
    "bb_trophies": 3899,
    "rank": 1,
-   "donations": 4785,
-   "received": 1666,
+   "donations": 5112,
+   "received": 1730,
    "league": "Unranked"
   },
   {
@@ -87,7 +87,7 @@
    "trophies": 771,
    "bb_trophies": 3411,
    "rank": 2,
-   "donations": 737,
+   "donations": 767,
    "received": 712,
    "league": "Unranked"
   },
@@ -100,7 +100,7 @@
    "trophies": 557,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 9526,
+   "donations": 9603,
    "received": 5359,
    "league": "Titan League I"
   },
@@ -113,7 +113,7 @@
    "trophies": 637,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 5826,
+   "donations": 5940,
    "received": 5106,
    "league": "Unranked"
   },
@@ -127,7 +127,7 @@
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 310,
-   "received": 173,
+   "received": 261,
    "league": "Unranked"
   },
   {
@@ -165,8 +165,8 @@
    "trophies": 472,
    "bb_trophies": 1978,
    "rank": 8,
-   "donations": 341,
-   "received": 2513,
+   "donations": 373,
+   "received": 2601,
    "league": "Unranked"
   },
   {
@@ -334,8 +334,8 @@
    "trophies": 240,
    "bb_trophies": 2146,
    "rank": 21,
-   "donations": 786,
-   "received": 2000,
+   "donations": 850,
+   "received": 2081,
    "league": "Unranked"
   },
   {
@@ -383,7 +383,7 @@
    "role": "admin",
    "th": 15,
    "exp": 137,
-   "trophies": 344,
+   "trophies": 366,
    "bb_trophies": 2470,
    "rank": 25,
    "donations": 114,
@@ -396,11 +396,11 @@
    "role": "member",
    "th": 16,
    "exp": 88,
-   "trophies": 55,
+   "trophies": 135,
    "bb_trophies": 1977,
    "rank": 26,
    "donations": 0,
-   "received": 1746,
+   "received": 1992,
    "league": "Unranked"
   },
   {
@@ -408,12 +408,12 @@
    "name": "8A3",
    "role": "member",
    "th": 13,
-   "exp": 104,
+   "exp": 105,
    "trophies": 325,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 57,
-   "received": 1923,
+   "received": 2000,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-19T01:03:21Z"
+ "fetched": "2026-12-19T06:28:52Z"
 }

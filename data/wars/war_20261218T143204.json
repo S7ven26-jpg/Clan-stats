@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 30,
-  "destruction": 66.67,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -34,6 +34,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 111
+     },
+     {
+      "order": 22,
+      "defender": "#2Y20VJYJR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 110
      }
     ]
    },
@@ -64,6 +71,13 @@
       "stars": 2,
       "destruction": 89,
       "duration": 159
+     },
+     {
+      "order": 20,
+      "defender": "#2Y9PPURVG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 171
      }
     ]
    },
@@ -116,6 +130,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 96
+     },
+     {
+      "order": 21,
+      "defender": "#2Y20VJYJR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
      }
     ]
    },
@@ -131,6 +152,13 @@
       "stars": 2,
       "destruction": 80,
       "duration": 180
+     },
+     {
+      "order": 14,
+      "defender": "#2QRULRQVJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
      }
     ]
    },
@@ -154,14 +182,44 @@
     "name": "shinra xz11",
     "th": 15,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#GRYJVCJGG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 152
+     },
+     {
+      "order": 17,
+      "defender": "#2QUYRRPP0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#R8U0YL9LL",
     "name": "Kelsier",
     "th": 16,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#2Y9PPURVG",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 112
+     },
+     {
+      "order": 19,
+      "defender": "#LCJ2L08LJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -211,6 +269,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 138
+     },
+     {
+      "order": 15,
+      "defender": "#2QUYRRPP0",
+      "stars": 2,
+      "destruction": 82,
+      "duration": 180
      }
     ]
    }
