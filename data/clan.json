@@ -101,7 +101,7 @@
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 9526,
-   "received": 5171,
+   "received": 5359,
    "league": "Titan League I"
   },
   {
@@ -113,7 +113,7 @@
    "trophies": 637,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 5636,
+   "donations": 5826,
    "received": 5106,
    "league": "Unranked"
   },
@@ -122,8 +122,8 @@
    "name": "Abusamadres",
    "role": "coLeader",
    "th": 17,
-   "exp": 178,
-   "trophies": 437,
+   "exp": 179,
+   "trophies": 583,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 310,
@@ -136,7 +136,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 184,
-   "trophies": 89,
+   "trophies": 115,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 664,
@@ -257,7 +257,7 @@
    "bb_trophies": 3660,
    "rank": 15,
    "donations": 1809,
-   "received": 3143,
+   "received": 3196,
    "league": "Unranked"
   },
   {
@@ -295,7 +295,7 @@
    "trophies": 322,
    "bb_trophies": 3626,
    "rank": 18,
-   "donations": 2856,
+   "donations": 2907,
    "received": 2752,
    "league": "Unranked"
   },
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-18T21:41:19Z"
+ "fetched": "2026-12-19T01:03:21Z"
 }
