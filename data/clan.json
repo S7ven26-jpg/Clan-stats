@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 579,
+   "trophies": 596,
    "bb_trophies": 3899,
    "rank": 1,
    "donations": 5112,
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 570,
+   "trophies": 587,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 9603,
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 593,
+   "trophies": 633,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 423,
-   "received": 316,
+   "received": 346,
    "league": "Unranked"
   },
   {
@@ -148,7 +148,7 @@
    "name": "Greeyhawk",
    "role": "coLeader",
    "th": 18,
-   "exp": 177,
+   "exp": 178,
    "trophies": 0,
    "bb_trophies": 3016,
    "rank": 7,
@@ -162,7 +162,7 @@
    "role": "admin",
    "th": 17,
    "exp": 138,
-   "trophies": 498,
+   "trophies": 511,
    "bb_trophies": 1978,
    "rank": 8,
    "donations": 373,
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 160,
-   "trophies": 29,
+   "trophies": 37,
    "bb_trophies": 3859,
    "rank": 9,
    "donations": 110,
@@ -243,7 +243,7 @@
    "trophies": 342,
    "bb_trophies": 2802,
    "rank": 14,
-   "donations": 554,
+   "donations": 584,
    "received": 0,
    "league": "Unranked"
   },
@@ -370,7 +370,7 @@
    "role": "admin",
    "th": 15,
    "exp": 137,
-   "trophies": 406,
+   "trophies": 503,
    "bb_trophies": 2470,
    "rank": 24,
    "donations": 114,
@@ -512,7 +512,7 @@
    "name": "Daniel",
    "role": "member",
    "th": 15,
-   "exp": 135,
+   "exp": 136,
    "trophies": 0,
    "bb_trophies": 2708,
    "rank": 35,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-19T23:29:59Z"
+ "fetched": "2026-12-20T08:44:03Z"
 }
