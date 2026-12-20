@@ -1,0 +1,238 @@
+{
+ "id": "war_20261220T142937",
+ "type": "war",
+ "season": "2026-12",
+ "round": null,
+ "war_tag": null,
+ "state": "inWar",
+ "start": "2026-12-20T14:29:37Z",
+ "end": "2026-12-21T14:29:37Z",
+ "team_size": 15,
+ "attacks_per_member": 2,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8C8UJCPG",
+    "name": "Daniel",
+    "th": 15,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#GRG9V2YCG",
+    "name": "Siegfried",
+    "th": 16,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#R0GVRJ00C",
+    "name": "8A2",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#GJ92LJP0Y",
+    "name": "kojiro_PK",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GG2GGQ80V",
+    "name": "8A3",
+    "th": 13,
+    "pos": 14,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2R002QL8J",
+  "name": "AMRON REAL",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#Q9CVG9GJV",
+    "name": "GromHellScr*am",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#20QPGVLQ2",
+    "name": "VTM々 Aero",
+    "th": 16,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#QRRU9CUJ2",
+    "name": "LORD UTHER",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#GPV9JCJ2U",
+    "name": "Bjorn Ironside",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#9C9VURLVG",
+    "name": "EL'Capitano_SR4",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0988R8J8",
+    "name": "Shirohige",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#LQGYVQQR",
+    "name": "Legion Of '45",
+    "th": 19,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#YVVY9VULG",
+    "name": "DACESS",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#QUJV8VCG9",
+    "name": "Ghatel^_^",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#Y0JQRJQJ",
+    "name": "Slegedeb",
+    "th": 15,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#22JUPYYL",
+    "name": "King Arthas",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#R0VCYV0VY",
+    "name": "RagnarLothbrok",
+    "th": 17,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#LCRRCY92C",
+    "name": "MR JOKER.",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#G8LQUQLLQ",
+    "name": "kelthuzad",
+    "th": 15,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#Q2JP9RVPG",
+    "name": "BentengRoma",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   }
+  ]
+ }
+}
