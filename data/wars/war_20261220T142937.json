@@ -12,15 +12,23 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 17,
+  "destruction": 43.93,
   "members": [
    {
     "tag": "#QRUR00J0P",
     "name": "lucas",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#Q2JP9RVPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
+     }
+    ]
    },
    {
     "tag": "#GLVJLU020",
@@ -55,14 +63,30 @@
     "name": "Greeyhawk",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#22JUPYYL",
+      "stars": 1,
+      "destruction": 85,
+      "duration": 165
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
     "name": "8A2",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#20QPGVLQ2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -76,7 +100,15 @@
     "name": "8A",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#R0VCYV0VY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 129
+     }
+    ]
    },
    {
     "tag": "#GJ92LJP0Y",
@@ -104,29 +136,53 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#QRRU9CUJ2",
+      "stars": 1,
+      "destruction": 74,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
     "name": "Abusamadres",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#9C9VURLVG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 114
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",
     "name": "8A3",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#Y0JQRJQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     }
+    ]
    }
   ]
  },
  "opponent": {
   "tag": "#2R002QL8J",
   "name": "AMRON REAL",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 13,
+  "destruction": 31.2,
   "members": [
    {
     "tag": "#Q9CVG9GJV",
@@ -147,7 +203,15 @@
     "name": "LORD UTHER",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 167
+     }
+    ]
    },
    {
     "tag": "#GPV9JCJ2U",
@@ -168,7 +232,22 @@
     "name": "Shirohige",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#P0YRJCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 148
+     },
+     {
+      "order": 2,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 98,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#LQGYVQQR",
@@ -203,7 +282,22 @@
     "name": "King Arthas",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     },
+     {
+      "order": 6,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 129
+     }
+    ]
    },
    {
     "tag": "#R0VCYV0VY",
@@ -217,7 +311,22 @@
     "name": "MR JOKER.",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#GJ92LJP0Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     },
+     {
+      "order": 7,
+      "defender": "#GG2GGQ80V",
+      "stars": 1,
+      "destruction": 68,
+      "duration": 144
+     }
+    ]
    },
    {
     "tag": "#G8LQUQLLQ",
