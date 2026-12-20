@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 17,
-  "destruction": 43.93,
+  "stars": 33,
+  "destruction": 73.33,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -42,14 +42,37 @@
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#Y0988R8J8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     },
+     {
+      "order": 16,
+      "defender": "#QRRU9CUJ2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 102
+     }
+    ]
    },
    {
     "tag": "#Q8C8UJCPG",
     "name": "Daniel",
     "th": 15,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#G8LQUQLLQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 164
+     }
+    ]
    },
    {
     "tag": "#GRG9V2YCG",
@@ -85,6 +108,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 130
+     },
+     {
+      "order": 18,
+      "defender": "#Q9CVG9GJV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
      }
     ]
    },
@@ -107,6 +137,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 129
+     },
+     {
+      "order": 20,
+      "defender": "#LQGYVQQR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 112
      }
     ]
    },
@@ -158,6 +195,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 114
+     },
+     {
+      "order": 17,
+      "defender": "#22JUPYYL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 132
      }
     ]
    },
