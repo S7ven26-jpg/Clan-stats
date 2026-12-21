@@ -5,12 +5,12 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28294,
+ "bb_points": 28259,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 4,
  "war_wins": 70,
- "war_ties": 21,
+ "war_ties": 22,
  "war_losses": 31,
  "war_log_public": true,
  "location": "International",
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3919,
    "rank": 1,
-   "donations": 6235,
+   "donations": 6320,
    "received": 2582,
    "league": "Unranked"
   },
@@ -100,7 +100,7 @@
    "trophies": 0,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 9740,
+   "donations": 10509,
    "received": 5359,
    "league": "Titan League I"
   },
@@ -140,7 +140,7 @@
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 816,
-   "received": 1036,
+   "received": 1037,
    "league": "Unranked"
   },
   {
@@ -152,8 +152,8 @@
    "trophies": 0,
    "bb_trophies": 3123,
    "rank": 7,
-   "donations": 533,
-   "received": 549,
+   "donations": 534,
+   "received": 634,
    "league": "Unranked"
   },
   {
@@ -200,7 +200,7 @@
    "name": "×{•KAISER•}×",
    "role": "admin",
    "th": 17,
-   "exp": 154,
+   "exp": 155,
    "trophies": 0,
    "bb_trophies": 1883,
    "rank": 11,
@@ -241,7 +241,7 @@
    "th": 18,
    "exp": 187,
    "trophies": 0,
-   "bb_trophies": 3690,
+   "bb_trophies": 3644,
    "rank": 14,
    "donations": 1971,
    "received": 3445,
@@ -304,9 +304,9 @@
    "name": "josephe",
    "role": "admin",
    "th": 16,
-   "exp": 175,
+   "exp": 176,
    "trophies": 0,
-   "bb_trophies": 2889,
+   "bb_trophies": 2842,
    "rank": 19,
    "donations": 732,
    "received": 0,
@@ -343,8 +343,8 @@
    "name": "J.ENP21",
    "role": "admin",
    "th": 15,
-   "exp": 143,
-   "trophies": 0,
+   "exp": 144,
+   "trophies": 18,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -408,12 +408,12 @@
    "name": "8A3",
    "role": "member",
    "th": 13,
-   "exp": 105,
-   "trophies": 0,
+   "exp": 106,
+   "trophies": 336,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 57,
-   "received": 2077,
+   "received": 2846,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-21T08:33:17Z"
+ "fetched": "2026-12-21T18:11:54Z"
 }

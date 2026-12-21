@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-20T14:29:37Z",
  "end": "2026-12-21T14:29:37Z",
  "team_size": 15,
@@ -293,8 +293,8 @@
  "opponent": {
   "tag": "#2R002QL8J",
   "name": "AMRON REAL",
-  "stars": 19,
-  "destruction": 44.53,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#Q9CVG9GJV",
@@ -470,5 +470,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }
