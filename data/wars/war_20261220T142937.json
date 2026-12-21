@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 42,
-  "destruction": 93.33,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -86,6 +86,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 108
+     },
+     {
+      "order": 29,
+      "defender": "#G8LQUQLLQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
      }
     ]
    },
@@ -131,7 +138,22 @@
     "name": "Andrewx0202",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#LQGYVQQR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 165
+     },
+     {
+      "order": 27,
+      "defender": "#QRRU9CUJ2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 88
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
@@ -160,14 +182,37 @@
     "name": "kojiro_PK",
     "th": 13,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#LCRRCY92C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 78
+     },
+     {
+      "order": 25,
+      "defender": "#Q9CVG9GJV",
+      "stars": 2,
+      "destruction": 62,
+      "duration": 68
+     }
+    ]
    },
    {
     "tag": "#R20CGVRQQ",
     "name": "shinra xz11",
     "th": 15,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#Y0988R8J8",
+      "stars": 1,
+      "destruction": 20,
+      "duration": 44
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -248,8 +293,8 @@
  "opponent": {
   "tag": "#2R002QL8J",
   "name": "AMRON REAL",
-  "stars": 13,
-  "destruction": 31.2,
+  "stars": 19,
+  "destruction": 44.53,
   "members": [
    {
     "tag": "#Q9CVG9GJV",
@@ -277,6 +322,13 @@
       "stars": 2,
       "destruction": 93,
       "duration": 167
+     },
+     {
+      "order": 30,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
      }
     ]
    },
@@ -371,7 +423,15 @@
     "name": "RagnarLothbrok",
     "th": 17,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 31,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
    },
    {
     "tag": "#LCRRCY92C",

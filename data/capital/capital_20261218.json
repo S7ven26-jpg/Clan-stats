@@ -1,14 +1,14 @@
 {
  "id": "capital_20261218",
- "state": "ongoing",
+ "state": "ended",
  "start": "2026-12-18T07:00:00Z",
  "end": "2026-12-21T07:00:00Z",
- "total_loot": 389677,
- "raids_completed": 5,
- "total_attacks": 113,
- "districts_destroyed": 44,
- "offensive_reward": 0,
- "defensive_reward": 0,
+ "total_loot": 420542,
+ "raids_completed": 6,
+ "total_attacks": 121,
+ "districts_destroyed": 46,
+ "offensive_reward": 182,
+ "defensive_reward": 129,
  "members": [
   {
    "tag": "#QV82CU9RV",
@@ -133,10 +133,10 @@
   {
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
-   "attacks": 2,
+   "attacks": 4,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 5840
+   "looted": 12290
   },
   {
    "tag": "#R8U0YL9LL",
@@ -153,6 +153,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 15922
+  },
+  {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 24415
   },
   {
    "tag": "#2U8JYG9V8",
