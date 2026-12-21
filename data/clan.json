@@ -71,10 +71,10 @@
    "role": "coLeader",
    "th": 19,
    "exp": 224,
-   "trophies": 1027,
+   "trophies": 1049,
    "bb_trophies": 3919,
    "rank": 1,
-   "donations": 5113,
+   "donations": 6152,
    "received": 2582,
    "league": "Unranked"
   },
@@ -127,7 +127,7 @@
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 533,
-   "received": 519,
+   "received": 549,
    "league": "Unranked"
   },
   {
@@ -136,11 +136,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 184,
-   "trophies": 162,
+   "trophies": 485,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 748,
-   "received": 921,
+   "donations": 816,
+   "received": 979,
    "league": "Unranked"
   },
   {
@@ -204,7 +204,7 @@
    "trophies": 727,
    "bb_trophies": 2884,
    "rank": 11,
-   "donations": 107,
+   "donations": 137,
    "received": 121,
    "league": "Unranked"
   },
@@ -331,11 +331,11 @@
    "role": "member",
    "th": 16,
    "exp": 122,
-   "trophies": 256,
+   "trophies": 479,
    "bb_trophies": 2146,
    "rank": 21,
-   "donations": 1672,
-   "received": 2081,
+   "donations": 1748,
+   "received": 2409,
    "league": "Unranked"
   },
   {
@@ -365,6 +365,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#R8U0YL9LL",
+   "name": "Kelsier",
+   "role": "member",
+   "th": 16,
+   "exp": 89,
+   "trophies": 522,
+   "bb_trophies": 1977,
+   "rank": 24,
+   "donations": 0,
+   "received": 2789,
+   "league": "Unranked"
+  },
+  {
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
    "role": "admin",
@@ -372,22 +385,9 @@
    "exp": 137,
    "trophies": 503,
    "bb_trophies": 2470,
-   "rank": 24,
+   "rank": 25,
    "donations": 114,
    "received": 387,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R8U0YL9LL",
-   "name": "Kelsier",
-   "role": "member",
-   "th": 16,
-   "exp": 89,
-   "trophies": 135,
-   "bb_trophies": 1977,
-   "rank": 25,
-   "donations": 0,
-   "received": 1992,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-20T22:48:44Z"
+ "fetched": "2026-12-21T01:53:33Z"
 }
