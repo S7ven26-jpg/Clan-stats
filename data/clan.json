@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28259,
+ "bb_points": 28248,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 4,
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 0,
+   "trophies": 131,
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 767,
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 0,
+   "trophies": 26,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 10509,
@@ -113,7 +113,7 @@
    "trophies": 0,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 6106,
+   "donations": 6108,
    "received": 5106,
    "league": "Unranked"
   },
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 0,
+   "trophies": 28,
    "bb_trophies": 2884,
    "rank": 9,
    "donations": 194,
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 17,
    "exp": 155,
-   "trophies": 0,
+   "trophies": 11,
    "bb_trophies": 1883,
    "rank": 11,
    "donations": 55,
@@ -222,6 +222,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#LCUVG0202",
+   "name": "JTRC",
+   "role": "member",
+   "th": 18,
+   "exp": 187,
+   "trophies": 80,
+   "bb_trophies": 3644,
+   "rank": 13,
+   "donations": 2132,
+   "received": 3445,
+   "league": "Unranked"
+  },
+  {
    "tag": "#QV82CU9RV",
    "name": "ANGELTRE#",
    "role": "admin",
@@ -229,22 +242,9 @@
    "exp": 168,
    "trophies": 0,
    "bb_trophies": 2802,
-   "rank": 13,
+   "rank": 14,
    "donations": 584,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#LCUVG0202",
-   "name": "JTRC",
-   "role": "member",
-   "th": 18,
-   "exp": 187,
-   "trophies": 0,
-   "bb_trophies": 3644,
-   "rank": 14,
-   "donations": 1971,
-   "received": 3445,
    "league": "Unranked"
   },
   {
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 0,
-   "bb_trophies": 3634,
+   "trophies": 40,
+   "bb_trophies": 3618,
    "rank": 18,
    "donations": 3096,
-   "received": 3157,
+   "received": 3320,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 106,
-   "trophies": 336,
+   "trophies": 351,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 57,
@@ -514,7 +514,7 @@
    "th": 15,
    "exp": 136,
    "trophies": 0,
-   "bb_trophies": 2708,
+   "bb_trophies": 2696,
    "rank": 35,
    "donations": 7,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-21T18:11:54Z"
+ "fetched": "2026-12-22T00:48:31Z"
 }
