@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28248,
+ "bb_points": 28242,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 4,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3919,
    "rank": 1,
-   "donations": 6320,
+   "donations": 6457,
    "received": 2582,
    "league": "Unranked"
   },
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 240,
+   "trophies": 280,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 534,
@@ -136,11 +136,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 185,
-   "trophies": 30,
+   "trophies": 46,
    "bb_trophies": 3645,
    "rank": 6,
    "donations": 816,
-   "received": 1094,
+   "received": 1095,
    "league": "Unranked"
   },
   {
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 17,
    "exp": 155,
-   "trophies": 11,
+   "trophies": 260,
    "bb_trophies": 1883,
    "rank": 11,
    "donations": 55,
@@ -213,11 +213,11 @@
    "name": "lamb",
    "role": "admin",
    "th": 17,
-   "exp": 160,
+   "exp": 161,
    "trophies": 0,
    "bb_trophies": 3859,
    "rank": 12,
-   "donations": 110,
+   "donations": 140,
    "received": 88,
    "league": "Unranked"
   },
@@ -227,10 +227,10 @@
    "role": "member",
    "th": 18,
    "exp": 187,
-   "trophies": 80,
-   "bb_trophies": 3644,
+   "trophies": 89,
+   "bb_trophies": 3628,
    "rank": 13,
-   "donations": 2132,
+   "donations": 2215,
    "received": 3445,
    "league": "Unranked"
   },
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 59,
-   "bb_trophies": 3618,
+   "trophies": 111,
+   "bb_trophies": 3622,
    "rank": 18,
    "donations": 3096,
-   "received": 3320,
+   "received": 3486,
    "league": "Unranked"
   },
   {
@@ -322,7 +322,7 @@
    "bb_trophies": 2146,
    "rank": 20,
    "donations": 1748,
-   "received": 2492,
+   "received": 2575,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 18,
+   "trophies": 37,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -357,7 +357,7 @@
    "role": "admin",
    "th": 15,
    "exp": 138,
-   "trophies": 92,
+   "trophies": 109,
    "bb_trophies": 2470,
    "rank": 23,
    "donations": 114,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-22T07:22:49Z"
+ "fetched": "2026-12-22T15:17:16Z"
 }
