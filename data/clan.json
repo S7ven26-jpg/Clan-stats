@@ -79,30 +79,30 @@
    "league": "Unranked"
   },
   {
-   "tag": "#8LR9GY8V9",
-   "name": "Andrewx0202",
-   "role": "member",
-   "th": 18,
-   "exp": 231,
-   "trophies": 131,
-   "bb_trophies": 3411,
-   "rank": 2,
-   "donations": 767,
-   "received": 771,
-   "league": "Unranked"
-  },
-  {
    "tag": "#2U8JYG9V8",
    "name": "kevin daniel",
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 26,
+   "trophies": 213,
    "bb_trophies": 3800,
-   "rank": 3,
+   "rank": 2,
    "donations": 10509,
    "received": 5359,
    "league": "Titan League I"
+  },
+  {
+   "tag": "#8LR9GY8V9",
+   "name": "Andrewx0202",
+   "role": "member",
+   "th": 18,
+   "exp": 231,
+   "trophies": 141,
+   "bb_trophies": 3411,
+   "rank": 3,
+   "donations": 767,
+   "received": 771,
+   "league": "Unranked"
   },
   {
    "tag": "#R2C8PUVQJ",
@@ -110,11 +110,37 @@
    "role": "coLeader",
    "th": 18,
    "exp": 179,
-   "trophies": 0,
+   "trophies": 563,
    "bb_trophies": 2564,
    "rank": 4,
    "donations": 6108,
    "received": 5106,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QCPVC0GU0",
+   "name": "Abusamadres",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 179,
+   "trophies": 240,
+   "bb_trophies": 3123,
+   "rank": 5,
+   "donations": 534,
+   "received": 634,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 185,
+   "trophies": 30,
+   "bb_trophies": 3645,
+   "rank": 6,
+   "donations": 816,
+   "received": 1094,
    "league": "Unranked"
   },
   {
@@ -125,36 +151,10 @@
    "exp": 178,
    "trophies": 0,
    "bb_trophies": 3016,
-   "rank": 5,
+   "rank": 7,
    "donations": 295,
    "received": 1203,
    "league": "Gold League II"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 184,
-   "trophies": 0,
-   "bb_trophies": 3645,
-   "rank": 6,
-   "donations": 816,
-   "received": 1037,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QCPVC0GU0",
-   "name": "Abusamadres",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 179,
-   "trophies": 0,
-   "bb_trophies": 3123,
-   "rank": 7,
-   "donations": 534,
-   "received": 634,
-   "league": "Unranked"
   },
   {
    "tag": "#R0GVRJ00C",
@@ -162,7 +162,7 @@
    "role": "admin",
    "th": 17,
    "exp": 138,
-   "trophies": 0,
+   "trophies": 111,
    "bb_trophies": 1978,
    "rank": 8,
    "donations": 424,
@@ -175,10 +175,10 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 28,
+   "trophies": 48,
    "bb_trophies": 2884,
    "rank": 9,
-   "donations": 194,
+   "donations": 251,
    "received": 121,
    "league": "Unranked"
   },
@@ -292,7 +292,7 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 40,
+   "trophies": 59,
    "bb_trophies": 3618,
    "rank": 18,
    "donations": 3096,
@@ -352,6 +352,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#R20CGVRQQ",
+   "name": "shinra xz11",
+   "role": "admin",
+   "th": 15,
+   "exp": 138,
+   "trophies": 92,
+   "bb_trophies": 2470,
+   "rank": 23,
+   "donations": 114,
+   "received": 387,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GQQ90LY0V",
    "name": "Daark1",
    "role": "member",
@@ -359,22 +372,9 @@
    "exp": 119,
    "trophies": 0,
    "bb_trophies": 1327,
-   "rank": 23,
+   "rank": 24,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R20CGVRQQ",
-   "name": "shinra xz11",
-   "role": "admin",
-   "th": 15,
-   "exp": 137,
-   "trophies": 0,
-   "bb_trophies": 2470,
-   "rank": 24,
-   "donations": 114,
-   "received": 387,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 106,
-   "trophies": 351,
+   "trophies": 362,
    "bb_trophies": 2107,
    "rank": 27,
    "donations": 57,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-22T00:48:31Z"
+ "fetched": "2026-12-22T07:22:49Z"
 }
