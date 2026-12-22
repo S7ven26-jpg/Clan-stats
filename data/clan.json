@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28242,
+ "bb_points": 28208,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 4,
@@ -74,8 +74,21 @@
    "trophies": 0,
    "bb_trophies": 3919,
    "rank": 1,
-   "donations": 6457,
+   "donations": 7208,
    "received": 2582,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#8LR9GY8V9",
+   "name": "Andrewx0202",
+   "role": "member",
+   "th": 18,
+   "exp": 231,
+   "trophies": 280,
+   "bb_trophies": 3411,
+   "rank": 2,
+   "donations": 767,
+   "received": 830,
    "league": "Unranked"
   },
   {
@@ -84,25 +97,12 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 213,
+   "trophies": 229,
    "bb_trophies": 3800,
-   "rank": 2,
+   "rank": 3,
    "donations": 10509,
    "received": 5359,
    "league": "Titan League I"
-  },
-  {
-   "tag": "#8LR9GY8V9",
-   "name": "Andrewx0202",
-   "role": "member",
-   "th": 18,
-   "exp": 231,
-   "trophies": 141,
-   "bb_trophies": 3411,
-   "rank": 3,
-   "donations": 767,
-   "received": 771,
-   "league": "Unranked"
   },
   {
    "tag": "#R2C8PUVQJ",
@@ -110,10 +110,10 @@
    "role": "coLeader",
    "th": 18,
    "exp": 179,
-   "trophies": 563,
+   "trophies": 576,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 6108,
+   "donations": 6163,
    "received": 5106,
    "league": "Unranked"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 280,
+   "trophies": 378,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 534,
-   "received": 634,
+   "received": 719,
    "league": "Unranked"
   },
   {
@@ -162,10 +162,10 @@
    "role": "admin",
    "th": 17,
    "exp": 138,
-   "trophies": 111,
+   "trophies": 122,
    "bb_trophies": 1978,
    "rank": 8,
-   "donations": 424,
+   "donations": 454,
    "received": 2601,
    "league": "Unranked"
   },
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 48,
+   "trophies": 76,
    "bb_trophies": 2884,
    "rank": 9,
    "donations": 251,
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 17,
    "exp": 155,
-   "trophies": 260,
+   "trophies": 359,
    "bb_trophies": 1883,
    "rank": 11,
    "donations": 55,
@@ -228,10 +228,10 @@
    "th": 18,
    "exp": 187,
    "trophies": 89,
-   "bb_trophies": 3628,
+   "bb_trophies": 3539,
    "rank": 13,
    "donations": 2215,
-   "received": 3445,
+   "received": 3528,
    "league": "Unranked"
   },
   {
@@ -292,18 +292,18 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 111,
+   "trophies": 124,
    "bb_trophies": 3622,
    "rank": 18,
-   "donations": 3096,
-   "received": 3486,
+   "donations": 3149,
+   "received": 3569,
    "league": "Unranked"
   },
   {
    "tag": "#YLL22GQRQ",
    "name": "josephe",
    "role": "admin",
-   "th": 16,
+   "th": 17,
    "exp": 176,
    "trophies": 0,
    "bb_trophies": 2842,
@@ -322,7 +322,7 @@
    "bb_trophies": 2146,
    "rank": 20,
    "donations": 1748,
-   "received": 2575,
+   "received": 2822,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 37,
+   "trophies": 67,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -387,7 +387,7 @@
    "bb_trophies": 1977,
    "rank": 25,
    "donations": 0,
-   "received": 2789,
+   "received": 3121,
    "league": "Unranked"
   },
   {
@@ -514,7 +514,7 @@
    "th": 15,
    "exp": 136,
    "trophies": 0,
-   "bb_trophies": 2696,
+   "bb_trophies": 2743,
    "rank": 35,
    "donations": 7,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-22T15:17:16Z"
+ "fetched": "2026-12-22T20:54:15Z"
 }
