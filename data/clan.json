@@ -5,11 +5,11 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28144,
+ "bb_points": 28172,
  "capital_points": 2803,
  "war_frequency": "always",
- "war_win_streak": 4,
- "war_wins": 70,
+ "war_win_streak": 5,
+ "war_wins": 71,
  "war_ties": 22,
  "war_losses": 31,
  "war_log_public": true,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3919,
    "rank": 1,
-   "donations": 7240,
+   "donations": 7436,
    "received": 2582,
    "league": "Unranked"
   },
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 280,
+   "trophies": 291,
    "bb_trophies": 3800,
    "rank": 3,
    "donations": 11163,
@@ -123,7 +123,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 436,
+   "trophies": 503,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 593,
@@ -139,7 +139,7 @@
    "trophies": 46,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 816,
+   "donations": 846,
    "received": 1095,
    "league": "Unranked"
   },
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 76,
+   "trophies": 103,
    "bb_trophies": 2884,
    "rank": 9,
    "donations": 251,
@@ -227,11 +227,11 @@
    "role": "member",
    "th": 18,
    "exp": 187,
-   "trophies": 158,
-   "bb_trophies": 3444,
+   "trophies": 171,
+   "bb_trophies": 3464,
    "rank": 13,
    "donations": 2317,
-   "received": 3717,
+   "received": 3800,
    "league": "Unranked"
   },
   {
@@ -292,10 +292,10 @@
    "role": "member",
    "th": 15,
    "exp": 212,
-   "trophies": 169,
-   "bb_trophies": 3586,
+   "trophies": 182,
+   "bb_trophies": 3676,
    "rank": 18,
-   "donations": 3308,
+   "donations": 3361,
    "received": 3735,
    "league": "Unranked"
   },
@@ -322,7 +322,7 @@
    "bb_trophies": 2146,
    "rank": 20,
    "donations": 1748,
-   "received": 2822,
+   "received": 2905,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 67,
+   "trophies": 96,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -357,8 +357,8 @@
    "role": "admin",
    "th": 15,
    "exp": 138,
-   "trophies": 132,
-   "bb_trophies": 2470,
+   "trophies": 162,
+   "bb_trophies": 2245,
    "rank": 23,
    "donations": 114,
    "received": 419,
@@ -387,7 +387,7 @@
    "bb_trophies": 1977,
    "rank": 25,
    "donations": 0,
-   "received": 3121,
+   "received": 3234,
    "league": "Unranked"
   },
   {
@@ -409,7 +409,7 @@
    "role": "member",
    "th": 13,
    "exp": 106,
-   "trophies": 392,
+   "trophies": 417,
    "bb_trophies": 2112,
    "rank": 27,
    "donations": 57,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-23T07:22:40Z"
+ "fetched": "2026-12-23T15:11:31Z"
 }

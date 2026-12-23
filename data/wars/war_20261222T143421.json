@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-22T14:34:21Z",
  "end": "2026-12-23T14:34:21Z",
  "team_size": 15,
@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 36,
-  "destruction": 80.0,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -248,8 +248,8 @@
  "opponent": {
   "tag": "#28U9CCQU9",
   "name": "SCORPIO",
-  "stars": 24,
-  "destruction": 58.13,
+  "stars": 41,
+  "destruction": 95.4,
   "members": [
    {
     "tag": "#QGLC8RU2C",
@@ -441,5 +441,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }
