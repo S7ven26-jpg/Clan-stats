@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 12,
-  "destruction": 32.2,
+  "stars": 33,
+  "destruction": 73.33,
   "members": [
    {
     "tag": "#QRUR00J0P",
@@ -57,7 +57,15 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#YUVVRVUC9",
+      "stars": 1,
+      "destruction": 72,
+      "duration": 113
+     }
+    ]
    },
    {
     "tag": "#Q8C8UJCPG",
@@ -115,21 +123,59 @@
     "name": "8A2",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 23,
+      "defender": "#YQQJ2U2VJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 131
+     },
+     {
+      "order": 24,
+      "defender": "#YUVVRVUC9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
     "name": "Andrewx0202",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#8UG890VPU",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 105
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
     "name": "8A",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#9P9JR928V",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 142
+     },
+     {
+      "order": 20,
+      "defender": "#8YVU8VJV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#GJ92LJP0Y",
@@ -143,21 +189,52 @@
     "name": "shinra xz11",
     "th": 15,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#QJLUCLYQL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#2Y980YPCR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 177
+     },
+     {
+      "order": 22,
+      "defender": "#9P9JR928V",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",
     "name": "8A3",
     "th": 13,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 25,
+      "defender": "#QGLC8RU2C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 130
+     }
+    ]
    }
   ]
  },
