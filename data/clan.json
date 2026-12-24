@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 296,
+   "trophies": 307,
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 767,
@@ -113,7 +113,7 @@
    "trophies": 604,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 6471,
+   "donations": 6472,
    "received": 5106,
    "league": "Unranked"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 179,
-   "trophies": 503,
+   "trophies": 543,
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 593,
-   "received": 775,
+   "received": 832,
    "league": "Unranked"
   },
   {
@@ -139,7 +139,7 @@
    "trophies": 46,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 846,
+   "donations": 902,
    "received": 1095,
    "league": "Unranked"
   },
@@ -305,7 +305,7 @@
    "role": "admin",
    "th": 17,
    "exp": 176,
-   "trophies": 54,
+   "trophies": 64,
    "bb_trophies": 2842,
    "rank": 19,
    "donations": 732,
@@ -407,8 +407,8 @@
    "tag": "#GG2GGQ80V",
    "name": "8A3",
    "role": "member",
-   "th": 13,
-   "exp": 106,
+   "th": 14,
+   "exp": 107,
    "trophies": 417,
    "bb_trophies": 2112,
    "rank": 27,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-23T20:46:22Z"
+ "fetched": "2026-12-24T01:13:48Z"
 }
