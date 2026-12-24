@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28048,
+ "bb_points": 28009,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 5,
@@ -72,7 +72,7 @@
    "th": 19,
    "exp": 224,
    "trophies": 0,
-   "bb_trophies": 3919,
+   "bb_trophies": 3859,
    "rank": 1,
    "donations": 7522,
    "received": 2582,
@@ -84,11 +84,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 322,
+   "trophies": 453,
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 767,
-   "received": 948,
+   "received": 1007,
    "league": "Unranked"
   },
   {
@@ -100,7 +100,7 @@
    "trophies": 313,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 11163,
+   "donations": 11251,
    "received": 5546,
    "league": "Titan League I"
   },
@@ -109,11 +109,11 @@
    "name": "8A",
    "role": "coLeader",
    "th": 18,
-   "exp": 179,
+   "exp": 180,
    "trophies": 628,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 6517,
+   "donations": 6637,
    "received": 5106,
    "league": "Unranked"
   },
@@ -126,8 +126,8 @@
    "trophies": 575,
    "bb_trophies": 3123,
    "rank": 5,
-   "donations": 593,
-   "received": 832,
+   "donations": 735,
+   "received": 890,
    "league": "Unranked"
   },
   {
@@ -166,7 +166,7 @@
    "bb_trophies": 1978,
    "rank": 8,
    "donations": 454,
-   "received": 2689,
+   "received": 2777,
    "league": "Unranked"
   },
   {
@@ -202,7 +202,7 @@
    "th": 17,
    "exp": 155,
    "trophies": 414,
-   "bb_trophies": 1883,
+   "bb_trophies": 1869,
    "rank": 11,
    "donations": 55,
    "received": 0,
@@ -231,7 +231,7 @@
    "bb_trophies": 3398,
    "rank": 13,
    "donations": 2317,
-   "received": 4178,
+   "received": 4261,
    "league": "Unranked"
   },
   {
@@ -291,12 +291,12 @@
    "name": "DESTROYERS",
    "role": "member",
    "th": 15,
-   "exp": 212,
+   "exp": 213,
    "trophies": 427,
    "bb_trophies": 3469,
    "rank": 18,
-   "donations": 3679,
-   "received": 3735,
+   "donations": 3732,
+   "received": 3818,
    "league": "Unranked"
   },
   {
@@ -317,7 +317,7 @@
    "name": "Siegfried",
    "role": "member",
    "th": 16,
-   "exp": 122,
+   "exp": 123,
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 20,
@@ -360,8 +360,8 @@
    "trophies": 200,
    "bb_trophies": 2247,
    "rank": 23,
-   "donations": 114,
-   "received": 419,
+   "donations": 165,
+   "received": 502,
    "league": "Unranked"
   },
   {
@@ -382,7 +382,7 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 89,
+   "exp": 90,
    "trophies": 0,
    "bb_trophies": 1977,
    "rank": 25,
@@ -514,7 +514,7 @@
    "th": 15,
    "exp": 136,
    "trophies": 0,
-   "bb_trophies": 2743,
+   "bb_trophies": 2712,
    "rank": 35,
    "donations": 7,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-24T15:06:09Z"
+ "fetched": "2026-12-24T20:43:11Z"
 }

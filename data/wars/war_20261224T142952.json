@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 6,
-  "destruction": 10.0,
+  "stars": 21,
+  "destruction": 38.05,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -48,14 +48,30 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#890LL2900",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 86
+     }
+    ]
    },
    {
     "tag": "#Q8C8UJCPG",
     "name": "Daniel",
     "th": 15,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#R088RCQ9J",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 128
+     }
+    ]
    },
    {
     "tag": "#GRG9V2YCG",
@@ -76,14 +92,30 @@
     "name": "JTRC",
     "th": 18,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#9CQ9RCCYR",
+      "stars": 1,
+      "destruction": 62,
+      "duration": 95
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
     "name": "8A2",
     "th": 17,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#GUPQJ0UPJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 130
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
@@ -105,7 +137,15 @@
     "name": "8A",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#PU0JCUP8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -155,7 +195,15 @@
     "name": "kevin daniel",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#QLCYU820G",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 135
+     }
+    ]
    },
    {
     "tag": "#QCPVC0GU0",
@@ -176,8 +224,8 @@
  "opponent": {
   "tag": "#2GLQQVLYR",
   "name": "KNIGHT RIDERS",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 11,
+  "destruction": 22.45,
   "members": [
    {
     "tag": "#QY8VP0GY8",
@@ -198,7 +246,22 @@
     "name": "Vishwajeet",
     "th": 14,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 4,
+      "defender": "#GJ92LJP0Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     },
+     {
+      "order": 5,
+      "defender": "#GG2GGQ80V",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 121
+     }
+    ]
    },
    {
     "tag": "#LCQR0YU8Q",
@@ -219,7 +282,22 @@
     "name": "love1",
     "th": 16,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#R8U0YL9LL",
+      "stars": 1,
+      "destruction": 81,
+      "duration": 128
+     },
+     {
+      "order": 8,
+      "defender": "#R20CGVRQQ",
+      "stars": 1,
+      "destruction": 71,
+      "duration": 141
+     }
+    ]
    },
    {
     "tag": "#QLCYU820G",
@@ -240,7 +318,22 @@
     "name": "M4NNY",
     "th": 15,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#Q8C8UJCPG",
+      "stars": 2,
+      "destruction": 81,
+      "duration": 97
+     },
+     {
+      "order": 10,
+      "defender": "#R8U0YL9LL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 168
+     }
+    ]
    },
    {
     "tag": "#Y9UC9LPGJ",
