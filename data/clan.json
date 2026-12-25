@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28042,
+ "bb_points": 27902,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 0,
@@ -87,7 +87,7 @@
    "trophies": 702,
    "bb_trophies": 3411,
    "rank": 2,
-   "donations": 850,
+   "donations": 852,
    "received": 1007,
    "league": "Unranked"
   },
@@ -97,11 +97,11 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 313,
-   "bb_trophies": 3800,
+   "trophies": 459,
+   "bb_trophies": 3583,
    "rank": 3,
    "donations": 11681,
-   "received": 5546,
+   "received": 5610,
    "league": "Titan League I"
   },
   {
@@ -111,9 +111,9 @@
    "th": 18,
    "exp": 180,
    "trophies": 640,
-   "bb_trophies": 2564,
+   "bb_trophies": 2387,
    "rank": 4,
-   "donations": 6754,
+   "donations": 6899,
    "received": 5106,
    "league": "Unranked"
   },
@@ -252,7 +252,7 @@
    "name": "lucas",
    "role": "admin",
    "th": 17,
-   "exp": 190,
+   "exp": 191,
    "trophies": 0,
    "bb_trophies": 2906,
    "rank": 15,
@@ -293,7 +293,7 @@
    "th": 15,
    "exp": 213,
    "trophies": 440,
-   "bb_trophies": 3545,
+   "bb_trophies": 3512,
    "rank": 18,
    "donations": 3762,
    "received": 3901,
@@ -305,8 +305,8 @@
    "role": "admin",
    "th": 17,
    "exp": 176,
-   "trophies": 91,
-   "bb_trophies": 2892,
+   "trophies": 229,
+   "bb_trophies": 2942,
    "rank": 19,
    "donations": 772,
    "received": 0,
@@ -357,11 +357,11 @@
    "role": "admin",
    "th": 15,
    "exp": 138,
-   "trophies": 200,
+   "trophies": 222,
    "bb_trophies": 2247,
    "rank": 23,
    "donations": 165,
-   "received": 585,
+   "received": 668,
    "league": "Unranked"
   },
   {
@@ -410,7 +410,7 @@
    "th": 14,
    "exp": 107,
    "trophies": 458,
-   "bb_trophies": 2233,
+   "bb_trophies": 2184,
    "rank": 27,
    "donations": 59,
    "received": 3536,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-25T15:31:39Z"
+ "fetched": "2026-12-25T20:51:37Z"
 }
