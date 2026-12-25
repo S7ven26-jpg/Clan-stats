@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-24T14:29:52Z",
  "end": "2026-12-25T14:29:52Z",
  "team_size": 20,
@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 51,
-  "destruction": 89.05,
+  "stars": 58,
+  "destruction": 97.7,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -328,8 +328,8 @@
  "opponent": {
   "tag": "#2GLQQVLYR",
   "name": "KNIGHT RIDERS",
-  "stars": 28,
-  "destruction": 52.3,
+  "stars": 59,
+  "destruction": 99.85,
   "members": [
    {
     "tag": "#QY8VP0GY8",
@@ -562,5 +562,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }
