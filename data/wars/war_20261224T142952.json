@@ -12,15 +12,23 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 28,
-  "destruction": 48.1,
+  "stars": 51,
+  "destruction": 89.05,
   "members": [
    {
     "tag": "#QV82CU9RV",
     "name": "ANGELTRE#",
     "th": 16,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#YPUCLR8YR",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 161
+     }
+    ]
    },
    {
     "tag": "#QRUR00J0P",
@@ -41,7 +49,22 @@
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#P2VVV0QVG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 123
+     },
+     {
+      "order": 29,
+      "defender": "#QGYU89G0U",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 109
+     }
+    ]
    },
    {
     "tag": "#2R0PGVQL",
@@ -85,7 +108,22 @@
     "name": "Siegfried",
     "th": 16,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 30,
+      "defender": "#QY8VP0GY8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 129
+     },
+     {
+      "order": 31,
+      "defender": "#9CQ9RCCYR",
+      "stars": 1,
+      "destruction": 85,
+      "duration": 142
+     }
+    ]
    },
    {
     "tag": "#GCG2PYY2R",
@@ -136,6 +174,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 132
+     },
+     {
+      "order": 23,
+      "defender": "#Y9UC9LPGJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
      }
     ]
    },
@@ -180,6 +225,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 125
+     },
+     {
+      "order": 22,
+      "defender": "#9V90CCG2Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 107
      }
     ]
    },
@@ -188,7 +240,22 @@
     "name": "Kelsier",
     "th": 16,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 33,
+      "defender": "#YR88ULG8R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 98
+     },
+     {
+      "order": 34,
+      "defender": "#9V90CCG2Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 157
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -224,6 +291,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 130
+     },
+     {
+      "order": 32,
+      "defender": "#YRPRJP980",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 136
      }
     ]
    },
@@ -254,8 +328,8 @@
  "opponent": {
   "tag": "#2GLQQVLYR",
   "name": "KNIGHT RIDERS",
-  "stars": 11,
-  "destruction": 22.45,
+  "stars": 28,
+  "destruction": 52.3,
   "members": [
    {
     "tag": "#QY8VP0GY8",
@@ -305,7 +379,22 @@
     "name": "Ãyüsh.",
     "th": 17,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     },
+     {
+      "order": 27,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#YR88ULG8R",
@@ -341,7 +430,22 @@
     "name": "C SUPER KING",
     "th": 18,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 170
+     },
+     {
+      "order": 25,
+      "defender": "#8LR9GY8V9",
+      "stars": 2,
+      "destruction": 97,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#890LL2900",
@@ -419,7 +523,22 @@
     "name": "MR. RAHI",
     "th": 18,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#QRUR00J0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 86
+     },
+     {
+      "order": 20,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 153
+     }
+    ]
    },
    {
     "tag": "#R088RCQ9J",

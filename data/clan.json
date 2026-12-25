@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 27999,
+ "bb_points": 28010,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 5,
@@ -70,12 +70,12 @@
    "name": "S7ven26",
    "role": "coLeader",
    "th": 19,
-   "exp": 224,
+   "exp": 225,
    "trophies": 0,
    "bb_trophies": 3859,
    "rank": 1,
-   "donations": 7522,
-   "received": 2582,
+   "donations": 7970,
+   "received": 2710,
    "league": "Unranked"
   },
   {
@@ -84,10 +84,10 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 552,
+   "trophies": 702,
    "bb_trophies": 3411,
    "rank": 2,
-   "donations": 767,
+   "donations": 850,
    "received": 1007,
    "league": "Unranked"
   },
@@ -127,7 +127,7 @@
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 735,
-   "received": 890,
+   "received": 1004,
    "league": "Unranked"
   },
   {
@@ -136,11 +136,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 185,
-   "trophies": 86,
+   "trophies": 110,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 962,
-   "received": 1152,
+   "donations": 1017,
+   "received": 1210,
    "league": "Unranked"
   },
   {
@@ -161,9 +161,9 @@
    "name": "8A2",
    "role": "admin",
    "th": 17,
-   "exp": 138,
+   "exp": 139,
    "trophies": 495,
-   "bb_trophies": 1851,
+   "bb_trophies": 1964,
    "rank": 8,
    "donations": 456,
    "received": 3184,
@@ -239,7 +239,7 @@
    "name": "ANGELTRE#",
    "role": "admin",
    "th": 16,
-   "exp": 168,
+   "exp": 169,
    "trophies": 0,
    "bb_trophies": 2802,
    "rank": 14,
@@ -321,8 +321,8 @@
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 20,
-   "donations": 1748,
-   "received": 2905,
+   "donations": 1876,
+   "received": 3071,
    "league": "Unranked"
   },
   {
@@ -361,7 +361,7 @@
    "bb_trophies": 2247,
    "rank": 23,
    "donations": 165,
-   "received": 502,
+   "received": 585,
    "league": "Unranked"
   },
   {
@@ -387,7 +387,7 @@
    "bb_trophies": 1977,
    "rank": 25,
    "donations": 0,
-   "received": 3234,
+   "received": 3399,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-25T01:07:57Z"
+ "fetched": "2026-12-25T07:44:43Z"
 }
