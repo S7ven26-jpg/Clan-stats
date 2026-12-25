@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 28009,
+ "bb_points": 27999,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 5,
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 453,
+   "trophies": 552,
    "bb_trophies": 3411,
    "rank": 2,
    "donations": 767,
@@ -100,7 +100,7 @@
    "trophies": 313,
    "bb_trophies": 3800,
    "rank": 3,
-   "donations": 11251,
+   "donations": 11681,
    "received": 5546,
    "league": "Titan League I"
   },
@@ -113,7 +113,7 @@
    "trophies": 628,
    "bb_trophies": 2564,
    "rank": 4,
-   "donations": 6637,
+   "donations": 6754,
    "received": 5106,
    "league": "Unranked"
   },
@@ -162,11 +162,11 @@
    "role": "admin",
    "th": 17,
    "exp": 138,
-   "trophies": 136,
-   "bb_trophies": 1978,
+   "trophies": 495,
+   "bb_trophies": 1851,
    "rank": 8,
-   "donations": 454,
-   "received": 2777,
+   "donations": 456,
+   "received": 3184,
    "league": "Unranked"
   },
   {
@@ -178,7 +178,7 @@
    "trophies": 731,
    "bb_trophies": 2884,
    "rank": 9,
-   "donations": 251,
+   "donations": 297,
    "received": 181,
    "league": "Unranked"
   },
@@ -202,7 +202,7 @@
    "th": 17,
    "exp": 155,
    "trophies": 414,
-   "bb_trophies": 1869,
+   "bb_trophies": 1740,
    "rank": 11,
    "donations": 55,
    "received": 0,
@@ -230,7 +230,7 @@
    "trophies": 383,
    "bb_trophies": 3398,
    "rank": 13,
-   "donations": 2317,
+   "donations": 2368,
    "received": 4261,
    "league": "Unranked"
   },
@@ -296,7 +296,7 @@
    "bb_trophies": 3469,
    "rank": 18,
    "donations": 3732,
-   "received": 3818,
+   "received": 3901,
    "league": "Unranked"
   },
   {
@@ -410,10 +410,10 @@
    "th": 14,
    "exp": 107,
    "trophies": 446,
-   "bb_trophies": 2112,
+   "bb_trophies": 2233,
    "rank": 27,
    "donations": 59,
-   "received": 3380,
+   "received": 3536,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-24T20:43:11Z"
+ "fetched": "2026-12-25T01:07:57Z"
 }
