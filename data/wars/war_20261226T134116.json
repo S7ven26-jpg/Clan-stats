@@ -1,0 +1,323 @@
+{
+ "id": "war_20261226T134116",
+ "type": "war",
+ "season": "2026-12",
+ "round": null,
+ "war_tag": null,
+ "state": "inWar",
+ "start": "2026-12-26T13:41:16Z",
+ "end": "2026-12-27T13:41:16Z",
+ "team_size": 20,
+ "attacks_per_member": 2,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 0,
+  "destruction": 0,
+  "members": [
+   {
+    "tag": "#QV82CU9RV",
+    "name": "ANGELTRE#",
+    "th": 16,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#QRUR00J0P",
+    "name": "lucas",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#2R0PGVQL",
+    "name": "DESTROYERS",
+    "th": 15,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8C8UJCPG",
+    "name": "Daniel",
+    "th": 15,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#GRG9V2YCG",
+    "name": "Siegfried",
+    "th": 16,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#R0GVRJ00C",
+    "name": "8A2",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   },
+   {
+    "tag": "#R2RV2RRV0",
+    "name": "Greeyhawk_Jr",
+    "th": 18,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#GJ92LJP0Y",
+    "name": "kojiro_PK",
+    "th": 13,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 15,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#R8U0YL9LL",
+    "name": "Kelsier",
+    "th": 16,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GG2GGQ80V",
+    "name": "8A3",
+    "th": 14,
+    "pos": 19,
+    "attacks": []
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2RVQU0UY2",
+  "name": "GORKHEY GX",
+  "stars": 4,
+  "destruction": 8.5,
+  "members": [
+   {
+    "tag": "#PV2LRVP0R",
+    "name": "Shikary",
+    "th": 16,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#GP9GPGP9J",
+    "name": "dragon",
+    "th": 14,
+    "pos": 20,
+    "attacks": []
+   },
+   {
+    "tag": "#QRVG089J8",
+    "name": "full don",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#PG0RYLYVG",
+    "name": "abhishek pandit",
+    "th": 15,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#GYQVR9J2Y",
+    "name": "G⚔️ GORKHEY",
+    "th": 15,
+    "pos": 17,
+    "attacks": []
+   },
+   {
+    "tag": "#GJPQRL2YV",
+    "name": "MR.BISHAL",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#Q9VGV9GYP",
+    "name": "bisnu",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#GL9PCJ008",
+    "name": "gaurav",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#GL9P00R0P",
+    "name": "Bisnu 2",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#GPUR22Q8C",
+    "name": "sanjay☺️",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#G8YYYRQQC",
+    "name": "Gorkhey",
+    "th": 17,
+    "pos": 8,
+    "attacks": []
+   },
+   {
+    "tag": "#GGJYC9GQY",
+    "name": "YuNish(⁠◠⁠‿⁠◕⁠)",
+    "th": 15,
+    "pos": 18,
+    "attacks": []
+   },
+   {
+    "tag": "#Q8C0YCVL8",
+    "name": "₴ØⱠØ ⱧɎĐⱤ₳",
+    "th": 16,
+    "pos": 11,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#QV82CU9RV",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 116
+     },
+     {
+      "order": 2,
+      "defender": "#LCUVG0202",
+      "stars": 2,
+      "destruction": 77,
+      "duration": 128
+     }
+    ]
+   },
+   {
+    "tag": "#GVLUU2JCG",
+    "name": "full don jr",
+    "th": 16,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#GJ90Q0V8P",
+    "name": "Bisnu 3",
+    "th": 17,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#QCVPG992Y",
+    "name": "N E E T E S H",
+    "th": 18,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#G0GQVYQQC",
+    "name": "Nabina",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#GPY9CQ9QV",
+    "name": "PARDIP G",
+    "th": 15,
+    "pos": 16,
+    "attacks": []
+   },
+   {
+    "tag": "#QVL0CUV29",
+    "name": "sinchu Gurung",
+    "th": 15,
+    "pos": 19,
+    "attacks": []
+   },
+   {
+    "tag": "#8JPJ2U8LJ",
+    "name": "Loonba",
+    "th": 18,
+    "pos": 4,
+    "attacks": []
+   }
+  ]
+ }
+}
