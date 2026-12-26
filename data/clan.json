@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 87850,
- "bb_points": 27902,
+ "bb_points": 27907,
  "capital_points": 2803,
  "war_frequency": "always",
  "war_win_streak": 0,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3859,
    "rank": 1,
-   "donations": 7973,
+   "donations": 8634,
    "received": 2710,
    "league": "Unranked"
   },
@@ -100,7 +100,7 @@
    "trophies": 601,
    "bb_trophies": 3583,
    "rank": 3,
-   "donations": 11681,
+   "donations": 11769,
    "received": 6084,
    "league": "Titan League I"
   },
@@ -113,7 +113,7 @@
    "trophies": 640,
    "bb_trophies": 2387,
    "rank": 4,
-   "donations": 7296,
+   "donations": 7327,
    "received": 5106,
    "league": "Unranked"
   },
@@ -166,7 +166,7 @@
    "bb_trophies": 1964,
    "rank": 8,
    "donations": 456,
-   "received": 3184,
+   "received": 3272,
    "league": "Unranked"
   },
   {
@@ -227,11 +227,11 @@
    "role": "member",
    "th": 18,
    "exp": 188,
-   "trophies": 383,
-   "bb_trophies": 3383,
+   "trophies": 392,
+   "bb_trophies": 3391,
    "rank": 13,
-   "donations": 2368,
-   "received": 4261,
+   "donations": 2448,
+   "received": 4510,
    "league": "Unranked"
   },
   {
@@ -293,10 +293,10 @@
    "th": 15,
    "exp": 213,
    "trophies": 440,
-   "bb_trophies": 3512,
+   "bb_trophies": 3514,
    "rank": 18,
-   "donations": 3886,
-   "received": 3901,
+   "donations": 4183,
+   "received": 3982,
    "league": "Unranked"
   },
   {
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 144,
+   "trophies": 161,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -361,7 +361,20 @@
    "bb_trophies": 2247,
    "rank": 23,
    "donations": 165,
-   "received": 751,
+   "received": 912,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#R8U0YL9LL",
+   "name": "Kelsier",
+   "role": "member",
+   "th": 16,
+   "exp": 90,
+   "trophies": 80,
+   "bb_trophies": 1977,
+   "rank": 24,
+   "donations": 0,
+   "received": 3977,
    "league": "Unranked"
   },
   {
@@ -372,22 +385,9 @@
    "exp": 119,
    "trophies": 0,
    "bb_trophies": 1327,
-   "rank": 24,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#R8U0YL9LL",
-   "name": "Kelsier",
-   "role": "member",
-   "th": 16,
-   "exp": 90,
-   "trophies": 0,
-   "bb_trophies": 1977,
    "rank": 25,
    "donations": 0,
-   "received": 3399,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-26T14:16:42Z"
+ "fetched": "2026-12-26T18:57:25Z"
 }

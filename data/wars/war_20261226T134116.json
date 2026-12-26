@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 0,
-  "destruction": 0,
+  "stars": 18,
+  "destruction": 36.35,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -48,7 +48,15 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 15,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 6,
+      "defender": "#PG0RYLYVG",
+      "stars": 2,
+      "destruction": 98,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Q8C8UJCPG",
@@ -76,28 +84,60 @@
     "name": "JTRC",
     "th": 18,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#PV2LRVP0R",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 126
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
     "name": "8A2",
     "th": 17,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#G0GQVYQQC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#8LR9GY8V9",
     "name": "Andrewx0202",
     "th": 18,
     "pos": 3,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#QRVG089J8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#R2C8PUVQJ",
     "name": "8A",
     "th": 18,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#8JPJ2U8LJ",
+      "stars": 1,
+      "destruction": 91,
+      "duration": 173
+     }
+    ]
    },
    {
     "tag": "#R2RV2RRV0",
@@ -118,14 +158,44 @@
     "name": "shinra xz11",
     "th": 15,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#GYQVR9J2Y",
+      "stars": 1,
+      "destruction": 60,
+      "duration": 108
+     },
+     {
+      "order": 18,
+      "defender": "#QVL0CUV29",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 140
+     }
+    ]
    },
    {
     "tag": "#R8U0YL9LL",
     "name": "Kelsier",
     "th": 16,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#GGJYC9GQY",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     },
+     {
+      "order": 27,
+      "defender": "#QVL0CUV29",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 133
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
@@ -153,29 +223,67 @@
     "name": "8A3",
     "th": 14,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 11,
+      "defender": "#QVL0CUV29",
+      "stars": 2,
+      "destruction": 71,
+      "duration": 180
+     }
+    ]
    }
   ]
  },
  "opponent": {
   "tag": "#2RVQU0UY2",
   "name": "GORKHEY GX",
-  "stars": 4,
-  "destruction": 8.5,
+  "stars": 39,
+  "destruction": 71.6,
   "members": [
    {
     "tag": "#PV2LRVP0R",
     "name": "Shikary",
     "th": 16,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 24,
+      "defender": "#QUC2L8QRP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
+     },
+     {
+      "order": 25,
+      "defender": "#QRUR00J0P",
+      "stars": 2,
+      "destruction": 98,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#GP9GPGP9J",
     "name": "dragon",
     "th": 14,
     "pos": 20,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#GRG9V2YCG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     },
+     {
+      "order": 4,
+      "defender": "#R8U0YL9LL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 125
+     }
+    ]
    },
    {
     "tag": "#QRVG089J8",
@@ -196,14 +304,37 @@
     "name": "G⚔️ GORKHEY",
     "th": 15,
     "pos": 17,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 17,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 124
+     },
+     {
+      "order": 19,
+      "defender": "#R2RV2RRV0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#GJPQRL2YV",
     "name": "MR.BISHAL",
     "th": 18,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 8,
+      "defender": "#GCG2PYY2R",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Q9VGV9GYP",
@@ -245,7 +376,22 @@
     "name": "YuNish(⁠◠⁠‿⁠◕⁠)",
     "th": 15,
     "pos": 18,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#QV82CU9RV",
+      "stars": 2,
+      "destruction": 84,
+      "duration": 170
+     },
+     {
+      "order": 23,
+      "defender": "#Q8C8UJCPG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 168
+     }
+    ]
    },
    {
     "tag": "#Q8C0YCVL8",
@@ -288,7 +434,22 @@
     "name": "N E E T E S H",
     "th": 18,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#2U8JYG9V8",
+      "stars": 2,
+      "destruction": 93,
+      "duration": 180
+     },
+     {
+      "order": 16,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 78,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#G0GQVYQQC",
@@ -302,14 +463,44 @@
     "name": "PARDIP G",
     "th": 15,
     "pos": 16,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 20,
+      "defender": "#2R0PGVQL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 141
+     },
+     {
+      "order": 21,
+      "defender": "#LCUVG0202",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#QVL0CUV29",
     "name": "sinchu Gurung",
     "th": 15,
     "pos": 19,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#GG2GGQ80V",
+      "stars": 2,
+      "destruction": 90,
+      "duration": 137
+     },
+     {
+      "order": 13,
+      "defender": "#R20CGVRQQ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 158
+     }
+    ]
    },
    {
     "tag": "#8JPJ2U8LJ",
