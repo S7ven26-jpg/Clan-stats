@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 35,
-  "destruction": 59.9,
+  "stars": 44,
+  "destruction": 74.9,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -151,6 +151,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 119
+     },
+     {
+      "order": 39,
+      "defender": "#GPUR22Q8C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 108
      }
     ]
    },
@@ -239,7 +246,22 @@
     "name": "pipemono",
     "th": 17,
     "pos": 8,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 40,
+      "defender": "#G8YYYRQQC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
+     },
+     {
+      "order": 41,
+      "defender": "#GL9PCJ008",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 151
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -297,8 +319,8 @@
  "opponent": {
   "tag": "#2RVQU0UY2",
   "name": "GORKHEY GX",
-  "stars": 41,
-  "destruction": 76.4,
+  "stars": 48,
+  "destruction": 90.8,
   "members": [
    {
     "tag": "#PV2LRVP0R",
@@ -407,14 +429,44 @@
     "name": "bisnu",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 37,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 89,
+      "duration": 180
+     },
+     {
+      "order": 38,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 139
+     }
+    ]
    },
    {
     "tag": "#GL9PCJ008",
     "name": "gaurav",
     "th": 17,
     "pos": 7,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 42,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 148
+     },
+     {
+      "order": 43,
+      "defender": "#R2C8PUVQJ",
+      "stars": 1,
+      "destruction": 77,
+      "duration": 127
+     }
+    ]
    },
    {
     "tag": "#GL9P00R0P",
