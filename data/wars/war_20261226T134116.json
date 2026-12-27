@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-26T13:41:16Z",
  "end": "2026-12-27T13:41:16Z",
  "team_size": 20,
@@ -319,8 +319,8 @@
  "opponent": {
   "tag": "#2RVQU0UY2",
   "name": "GORKHEY GX",
-  "stars": 48,
-  "destruction": 90.8,
+  "stars": 56,
+  "destruction": 98.3,
   "members": [
    {
     "tag": "#PV2LRVP0R",
@@ -628,5 +628,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }

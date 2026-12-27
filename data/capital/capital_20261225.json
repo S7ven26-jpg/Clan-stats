@@ -3,10 +3,10 @@
  "state": "ongoing",
  "start": "2026-12-25T07:00:00Z",
  "end": "2026-12-28T07:00:00Z",
- "total_loot": 258895,
+ "total_loot": 309485,
  "raids_completed": 3,
- "total_attacks": 73,
- "districts_destroyed": 29,
+ "total_attacks": 86,
+ "districts_destroyed": 35,
  "offensive_reward": 0,
  "defensive_reward": 0,
  "members": [
@@ -49,6 +49,14 @@
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 19630
+  },
+  {
+   "tag": "#GRG9V2YCG",
+   "name": "Siegfried",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 19636
   },
   {
    "tag": "#GVYPV8PJG",
@@ -101,10 +109,18 @@
   {
    "tag": "#R20CGVRQQ",
    "name": "shinra xz11",
-   "attacks": 1,
+   "attacks": 2,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
-   "looted": 6048
+   "looted": 10828
+  },
+  {
+   "tag": "#R8U0YL9LL",
+   "name": "Kelsier",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 26174
   },
   {
    "tag": "#2U8JYG9V8",
