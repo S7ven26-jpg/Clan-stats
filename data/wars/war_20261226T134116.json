@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 26,
-  "destruction": 44.9,
+  "stars": 35,
+  "destruction": 59.9,
   "members": [
    {
     "tag": "#QV82CU9RV",
@@ -34,14 +34,30 @@
     "name": "×{•KAISER•}×",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 35,
+      "defender": "#GL9P00R0P",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 163
+     }
+    ]
    },
    {
     "tag": "#P0YRJCV",
     "name": "S7ven26",
     "th": 19,
     "pos": 1,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 33,
+      "defender": "#Q9VGV9GYP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 144
+     }
+    ]
    },
    {
     "tag": "#2R0PGVQL",
@@ -150,6 +166,13 @@
       "stars": 1,
       "destruction": 91,
       "duration": 173
+     },
+     {
+      "order": 34,
+      "defender": "#GJPQRL2YV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
      }
     ]
    },
@@ -274,8 +297,8 @@
  "opponent": {
   "tag": "#2RVQU0UY2",
   "name": "GORKHEY GX",
-  "stars": 39,
-  "destruction": 71.6,
+  "stars": 41,
+  "destruction": 76.4,
   "members": [
    {
     "tag": "#PV2LRVP0R",
@@ -368,6 +391,13 @@
       "defender": "#GCG2PYY2R",
       "stars": 2,
       "destruction": 80,
+      "duration": 180
+     },
+     {
+      "order": 36,
+      "defender": "#GLVJLU020",
+      "stars": 2,
+      "destruction": 96,
       "duration": 180
      }
     ]
