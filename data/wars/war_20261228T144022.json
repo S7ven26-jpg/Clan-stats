@@ -1,0 +1,368 @@
+{
+ "id": "war_20261228T144022",
+ "type": "war",
+ "season": "2026-12",
+ "round": null,
+ "war_tag": null,
+ "state": "inWar",
+ "start": "2026-12-28T14:40:22Z",
+ "end": "2026-12-29T14:40:22Z",
+ "team_size": 15,
+ "attacks_per_member": 2,
+ "clan": {
+  "tag": "#2RP29GPCG",
+  "name": "Arepa con queso",
+  "stars": 18,
+  "destruction": 40.0,
+  "members": [
+   {
+    "tag": "#GLVJLU020",
+    "name": "×{•KAISER•}×",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#P0YRJCV",
+    "name": "S7ven26",
+    "th": 19,
+    "pos": 1,
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#QQVGYVL02",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 114
+     },
+     {
+      "order": 17,
+      "defender": "#LYGGPQ0QJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 144
+     }
+    ]
+   },
+   {
+    "tag": "#2R0PGVQL",
+    "name": "DESTROYERS",
+    "th": 15,
+    "pos": 12,
+    "attacks": []
+   },
+   {
+    "tag": "#GRG9V2YCG",
+    "name": "Siegfried",
+    "th": 17,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#GCG2PYY2R",
+    "name": "Greeyhawk",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#LCUVG0202",
+    "name": "JTRC",
+    "th": 18,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#R0GVRJ00C",
+    "name": "8A2",
+    "th": 17,
+    "pos": 8,
+    "attacks": [
+     {
+      "order": 10,
+      "defender": "#GL990VYJG",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
+   },
+   {
+    "tag": "#8LR9GY8V9",
+    "name": "Andrewx0202",
+    "th": 18,
+    "pos": 3,
+    "attacks": []
+   },
+   {
+    "tag": "#R2C8PUVQJ",
+    "name": "8A",
+    "th": 18,
+    "pos": 4,
+    "attacks": [
+     {
+      "order": 13,
+      "defender": "#PLGRGRYC2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 147
+     }
+    ]
+   },
+   {
+    "tag": "#R20CGVRQQ",
+    "name": "shinra xz11",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#R8U0YL9LL",
+    "name": "Kelsier",
+    "th": 16,
+    "pos": 14,
+    "attacks": []
+   },
+   {
+    "tag": "#QUC2L8QRP",
+    "name": "pipemono",
+    "th": 17,
+    "pos": 7,
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#9VPCVVUV9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 154
+     }
+    ]
+   },
+   {
+    "tag": "#2U8JYG9V8",
+    "name": "kevin daniel",
+    "th": 19,
+    "pos": 2,
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#LYGGPQ0QJ",
+      "stars": 2,
+      "destruction": 95,
+      "duration": 180
+     }
+    ]
+   },
+   {
+    "tag": "#QCPVC0GU0",
+    "name": "Abusamadres",
+    "th": 17,
+    "pos": 6,
+    "attacks": []
+   },
+   {
+    "tag": "#GG2GGQ80V",
+    "name": "8A3",
+    "th": 14,
+    "pos": 15,
+    "attacks": [
+     {
+      "order": 12,
+      "defender": "#RY2CGPYUL",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 90
+     }
+    ]
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#2L9RLVJL8",
+  "name": "꧁༺J꙰O꙰K꙰E꙰R꙰亗",
+  "stars": 19,
+  "destruction": 46.07,
+  "members": [
+   {
+    "tag": "#QQVGYVL02",
+    "name": "Rolex Sir",
+    "th": 19,
+    "pos": 1,
+    "attacks": []
+   },
+   {
+    "tag": "#PL9YYVU88",
+    "name": "Kushal",
+    "th": 18,
+    "pos": 3,
+    "attacks": [
+     {
+      "order": 1,
+      "defender": "#8LR9GY8V9",
+      "stars": 2,
+      "destruction": 96,
+      "duration": 177
+     },
+     {
+      "order": 2,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 126
+     }
+    ]
+   },
+   {
+    "tag": "#QCYQLUVYL",
+    "name": "prottoy",
+    "th": 15,
+    "pos": 11,
+    "attacks": []
+   },
+   {
+    "tag": "#GL990VYJG",
+    "name": "Roshan Thakuri",
+    "th": 17,
+    "pos": 8,
+    "attacks": [
+     {
+      "order": 9,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 106
+     },
+     {
+      "order": 11,
+      "defender": "#QUC2L8QRP",
+      "stars": 2,
+      "destruction": 92,
+      "duration": 175
+     }
+    ]
+   },
+   {
+    "tag": "#GGL9JC0GR",
+    "name": "Thakuri Roshan",
+    "th": 19,
+    "pos": 12,
+    "attacks": [
+     {
+      "order": 3,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     },
+     {
+      "order": 4,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 124
+     }
+    ]
+   },
+   {
+    "tag": "#PYUPQULGC",
+    "name": "Ygger",
+    "th": 18,
+    "pos": 5,
+    "attacks": []
+   },
+   {
+    "tag": "#GLC20C0CP",
+    "name": "limbu",
+    "th": 17,
+    "pos": 10,
+    "attacks": []
+   },
+   {
+    "tag": "#QJ20U2Q2L",
+    "name": "MAMA..yt",
+    "th": 17,
+    "pos": 9,
+    "attacks": []
+   },
+   {
+    "tag": "#9VPCVVUV9",
+    "name": "Gorkhali IV",
+    "th": 17,
+    "pos": 7,
+    "attacks": []
+   },
+   {
+    "tag": "#LYGGPQ0QJ",
+    "name": "Igneel",
+    "th": 18,
+    "pos": 2,
+    "attacks": []
+   },
+   {
+    "tag": "#YUYCJV0Q8",
+    "name": "Laxuman",
+    "th": 18,
+    "pos": 6,
+    "attacks": [
+     {
+      "order": 7,
+      "defender": "#GCG2PYY2R",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 138
+     },
+     {
+      "order": 8,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 180
+     }
+    ]
+   },
+   {
+    "tag": "#LUG8J0CG9",
+    "name": "haddi_don",
+    "th": 15,
+    "pos": 13,
+    "attacks": []
+   },
+   {
+    "tag": "#RY2CGPYUL",
+    "name": "laxuman 3",
+    "th": 13,
+    "pos": 15,
+    "attacks": []
+   },
+   {
+    "tag": "#PLGRGRYC2",
+    "name": "Dilip",
+    "th": 18,
+    "pos": 4,
+    "attacks": [
+     {
+      "order": 5,
+      "defender": "#P0YRJCV",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 108
+     },
+     {
+      "order": 6,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 148
+     }
+    ]
+   },
+   {
+    "tag": "#R0PY8PQJR",
+    "name": "laxuman 2",
+    "th": 13,
+    "pos": 14,
+    "attacks": []
+   }
+  ]
+ }
+}
