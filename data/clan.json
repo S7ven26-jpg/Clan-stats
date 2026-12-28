@@ -227,7 +227,7 @@
    "role": "member",
    "th": 18,
    "exp": 188,
-   "trophies": 392,
+   "trophies": 408,
    "bb_trophies": 3119,
    "rank": 13,
    "donations": 2600,
@@ -316,7 +316,7 @@
    "tag": "#GRG9V2YCG",
    "name": "Siegfried",
    "role": "member",
-   "th": 16,
+   "th": 17,
    "exp": 123,
    "trophies": 506,
    "bb_trophies": 2146,
@@ -344,7 +344,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 161,
+   "trophies": 181,
    "bb_trophies": 2557,
    "rank": 22,
    "donations": 0,
@@ -370,7 +370,7 @@
    "role": "admin",
    "th": 15,
    "exp": 138,
-   "trophies": 332,
+   "trophies": 348,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 208,
@@ -408,7 +408,7 @@
    "name": "8A3",
    "role": "member",
    "th": 14,
-   "exp": 107,
+   "exp": 108,
    "trophies": 458,
    "bb_trophies": 2184,
    "rank": 27,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-27T20:59:25Z"
+ "fetched": "2026-12-28T00:54:26Z"
 }
