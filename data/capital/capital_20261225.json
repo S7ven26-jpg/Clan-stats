@@ -1,15 +1,23 @@
 {
  "id": "capital_20261225",
- "state": "ongoing",
+ "state": "ended",
  "start": "2026-12-25T07:00:00Z",
  "end": "2026-12-28T07:00:00Z",
- "total_loot": 334743,
- "raids_completed": 4,
- "total_attacks": 92,
- "districts_destroyed": 38,
- "offensive_reward": 0,
- "defensive_reward": 0,
+ "total_loot": 402308,
+ "raids_completed": 6,
+ "total_attacks": 110,
+ "districts_destroyed": 45,
+ "offensive_reward": 195,
+ "defensive_reward": 153,
  "members": [
+  {
+   "tag": "#QV82CU9RV",
+   "name": "ANGELTRE#",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 19930
+  },
   {
    "tag": "#QRUR00J0P",
    "name": "lucas",
@@ -131,12 +139,28 @@
    "looted": 26174
   },
   {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 23797
+  },
+  {
    "tag": "#2U8JYG9V8",
    "name": "kevin daniel",
    "attacks": 6,
    "attack_limit": 5,
    "bonus_attack_limit": 1,
    "looted": 22803
+  },
+  {
+   "tag": "#QCPVC0GU0",
+   "name": "Abusamadres",
+   "attacks": 6,
+   "attack_limit": 5,
+   "bonus_attack_limit": 1,
+   "looted": 23838
   },
   {
    "tag": "#GG2GGQ80V",
