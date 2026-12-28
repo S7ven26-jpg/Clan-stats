@@ -4,374 +4,182 @@
     "19": {
       "th": 19,
       "fuente": {
-        "canal": "Style_CC",
-        "video": "https://www.youtube.com/watch?v=LCmlliGde9U",
-        "nota": "Dar crédito al canal en la web. Los resúmenes salen del transcript automático del video."
+        "canal": "CorruptYT",
+        "video": "https://youtu.be/rl6V_FGi7ZY",
+        "nota": "Video del 28 de diciembre de 2026 (TOP 5 BEST TH19 Attack Strategies for 2027!). Dar crédito al canal en la web. Los pasos salen del transcript automático del video y las tropas de los enlaces de su descripción."
+      },
+      "confianzaIDs": {
+        "documentado": "ID confirmado en documentación pública (tropa 0 Barbarian, tropa 3 Giant, hechizo 2 Rage, hechizo 9 Poison).",
+        "alta": "ID que coincide en varios enlaces y en las capturas del video.",
+        "media": "ID deducido por cruce con una captura y/o el transcript. Revisar antes de mostrarlo como definitivo.",
+        "null": "Nombre sin confirmar. El enlace funciona igual; solo falta el nombre para mostrarlo."
       },
       "ejercitos": [
         {
-          "id": "super-boleros",
+          "id": "king-charge-lalo",
           "orden": 1,
-          "nombre": "Super Boleros (Queen Walk)",
-          "etiquetas": [
-            "meta",
-            "guerra"
-          ],
-          "resumen": "El ejército terrestre más fuerte en TH19 según el video: caminata de la Archer Queen con Monolith Arrow y Super Bowlers que cruzan la aldea con la Heroic Torch. Sin escuadrones.",
-          "comoUsarlo": [
-            "Empieza con la caminata de la Archer Queen (medusa de mascota, Monolith Arrow y Giant Arrow; la Monolith Arrow es imprescindible). Acompáñala con un Ice Golem, el esqueleto de distracción, una Rage y la doble Invisibility.",
-            "Su objetivo no siempre es quitar las mejores defensas: muchas veces es abrir un camino claro, a menudo desde el lado opuesto al Ayuntamiento. Alarga su uso lo que puedas y haz Recall si recibe mucho daño.",
-            "El Barbarian King y el Dragon Duke cortan el embudo y abren hacia el compartimento de la torre vengativa o similar.",
-            "Entran el Golem de tanque, los Super Bowlers, la Archer Queen, el Grand Warden y el Troop Launcher; la doble Valkyrie y el Baby Dragon sirven para el castillo rival.",
-            "Primera Rage para entrar al compartimento central, Totem para el Log Launcher y la torre vengativa, y Eternal Tome con Heroic Torch para cruzar la aldea de lado a lado con la última Rage.",
-            "Los Ice Golems del castillo congelan la zona final; completa con Totem, Freeze y el stun del Dragon Duke. Exige algo más de calidad que los otros dos, pero es muy efectivo."
-          ],
-          "heroes": [
-            {
-              "nombre": "Barbarian King",
-              "equipoSegunVideo": [
-                "Spiky Ball",
-                "Snake Bracelet"
-              ]
-            },
-            {
-              "nombre": "Archer Queen",
-              "equipoSegunVideo": [
-                "Monolith Arrow",
-                "Giant Arrow"
-              ],
-              "mascota": "Medusa"
-            },
-            {
-              "nombre": "Grand Warden",
-              "equipoSegunVideo": [
-                "Eternal Tome",
-                "Heroic Torch"
-              ],
-              "mascota": "Lagarto"
-            },
-            {
-              "nombre": "Dragon Duke",
-              "equipoSegunVideo": [
-                "Electro Fangs"
-              ],
-              "mascota": "Spirit Fox"
-            }
-          ],
-          "notasEquipo": [
-            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
-          ],
-          "composicion": {
-            "tropas": [
-              {
-                "cantidad": 5,
-                "id": 7,
-                "nombre": "Healer",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 5,
-                "id": 80,
-                "nombre": "Super Bowler",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 3,
-                "id": 1,
-                "nombre": "Archer",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 3,
-                "id": 28,
-                "nombre": "Super Wall Breaker",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 3,
-                "id": 5,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 2,
-                "id": 58,
-                "nombre": "Ice Golem",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 2,
-                "id": 12,
-                "nombre": "Valkyrie",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 2,
-                "id": 6,
-                "nombre": "Wizard",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 97,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 23,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 82,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 91,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 188,
-                "nombre": "Sky Wagon",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 1,
-                "id": 135,
-                "nombre": null,
-                "confianza": null
-              }
-            ],
-            "hechizos": [
-              {
-                "cantidad": 3,
-                "id": 2,
-                "nombre": "Rage",
-                "confianza": "documentado"
-              },
-              {
-                "cantidad": 2,
-                "id": 35,
-                "nombre": "Invisibility",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 2,
-                "id": 120,
-                "nombre": "Totem",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 9,
-                "nombre": "Poison",
-                "confianza": "documentado"
-              }
-            ],
-            "castillo": {
-              "tropas": [
-                {
-                  "cantidad": 4,
-                  "id": 58,
-                  "nombre": "Ice Golem",
-                  "confianza": "alta"
-                },
-                {
-                  "cantidad": 1,
-                  "id": 87,
-                  "nombre": null,
-                  "confianza": null
-                },
-                {
-                  "cantidad": 1,
-                  "id": 188,
-                  "nombre": "Sky Wagon",
-                  "confianza": "alta"
-                }
-              ],
-              "hechizos": [
-                {
-                  "cantidad": 1,
-                  "id": 53,
-                  "nombre": null,
-                  "confianza": null
-                },
-                {
-                  "cantidad": 1,
-                  "id": 17,
-                  "nombre": "Skeleton",
-                  "confianza": "media"
-                },
-                {
-                  "cantidad": 1,
-                  "id": 5,
-                  "nombre": "Freeze",
-                  "confianza": "alta"
-                }
-              ]
-            }
-          },
-          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p9e14_32-1p11e16_48-2p7e4_19-7p10e56_59i1x87-1x188-4x58d1x53-1x17-1x5u3x1-3x28-3x5-2x58-5x7-5x80-1x97-1x23-2x12-1x82-2x6-1x91-1x188-1x135s2x35-3x2-2x120-1x9",
-          "banner": "th19/super-boleros.webp",
-          "bannerMovil": "3/2"
-        },
-        {
-          "id": "dragones-duque",
-          "orden": 2,
-          "nombre": "Dragones (Duque Dragón)",
+          "nombre": "King Charge LaLo",
           "etiquetas": [
             "meta",
             "guerra",
             "aéreo"
           ],
-          "resumen": "Caminata del Dragon Duke con Revenge Deck e Ice Block, y después spam de Dragones y Dragon Riders. Fácil de usar y muy efectiva. Sin escuadrones.",
+          "resumen": "El número 1 del video: carga del Barbarian King y el Dragon Duke para abrir camino y luego la LaLo con muchos escuadrones de globos.",
           "comoUsarlo": [
-            "Busca un buen valor de caminata del Dragon Duke (Revenge Deck, medusa de mascota) con Earthquake y Zap para eliminar un Air Sweeper que lo moleste; la Lightning se puede pedir al castillo si no la tienes al máximo.",
-            "Aguanta los Ice Block lo máximo posible para que reciba golpes de más defensas y devuelva más daño con el Revenge Deck. Elimina un compartimento lateral al Ayuntamiento para entrar luego directo.",
-            "La Royal Champion (Seeking Shield, Rocket Spear, Fénix) va en paralelo para ayudarle y limpiar otra sección; así, al revivir al Duque, irá hacia el centro.",
-            "Entran el Ice Hound de tanque, los Dragones y los Dragon Riders; el Minion Prince (Meteor Staff, Dark Orb) ralentiza las defensas y su habilidad es clave.",
-            "Totem o Freeze contra los guardianes rivales; el Grand Warden (modo aire, Eternal Tome y Healing Tome) con Rage.",
-            "Cuando caiga el Ayuntamiento usa Overgrowth, y combínalo con Revive del Duque. Los Super Balloons limpian la periferia."
+            "Empieza con una carga del Barbarian King y el Dragon Duke juntos, con el hechizo nuevo que en el video llaman \"angry\" (igual que en el Mass Hog). El Overgrowth aquí es para los héroes, no para guiar a los globos.",
+            "El Blizzard Axe del Barbarian King atrae a las tropas defensivas y frena y daña las defensas; el Revenge Deck del Duque devuelve mucho daño.",
+            "Usa el Poison sobre el Furnace: es un gran problema para la LaLo.",
+            "Entran el Grand Warden en modo aire y el Minion Prince con su Dark Orb para ralentizar; los Esbirros limpian edificios sueltos.",
+            "Reparte los escuadrones de globos poco a poco. Si cae un grupo no pasa nada: el ejército tiene muchos globos.",
+            "Haste para que los globos lleguen rápido a las defensas y Freeze sobre las que más daño hacen, como la Revenge Tower. El Lavaloon Puppet del Warden y el Ice Hound del castillo dan más sabuesos.",
+            "Revive al Dragon Duke cuando haga falta. La limpieza final la hacen los Dragones infernales, los cachorros de lava, los Esbirros y las Arqueras."
           ],
           "heroes": [
             {
-              "nombre": "Dragon Duke",
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipoSegunVideo": [
+                "Lavaloon Puppet"
+              ],
+              "modo": "modo aéreo"
+            },
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipoSegunVideo": [
+                "Blizzard Axe"
+              ]
+            },
+            {
+              "nombre": "Duque dragón",
+              "en": "Dragon Duke",
+              "icono": "img/planner/hero/dragon_duke.webp",
               "equipoSegunVideo": [
                 "Revenge Deck"
-              ],
-              "mascota": "Medusa"
+              ]
             },
             {
-              "nombre": "Minion Prince",
+              "nombre": "Príncipe esbirro",
+              "en": "Minion Prince",
+              "icono": "img/planner/hero/minion_prince.webp",
               "equipoSegunVideo": [
-                "Meteor Staff",
                 "Dark Orb"
               ]
-            },
-            {
-              "nombre": "Grand Warden",
-              "equipoSegunVideo": [
-                "Eternal Tome",
-                "Healing Tome"
-              ]
-            },
-            {
-              "nombre": "Royal Champion",
-              "equipoSegunVideo": [
-                "Seeking Shield",
-                "Rocket Spear"
-              ],
-              "mascota": "Fénix"
             }
           ],
           "notasEquipo": [
-            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
+            "Los nombres de equipo salen del transcript automático del video: pueden tener errores.",
+            "El hechizo con ID 123 parece ser el hechizo nuevo que el video llama \"angry\"; falta confirmar su nombre."
           ],
           "composicion": {
             "tropas": [
               {
-                "cantidad": 7,
-                "id": 8,
-                "nombre": "Dragon",
-                "confianza": "alta"
+                "cantidad": 15,
+                "id": 199,
+                "nombre": "Balloon Squad",
+                "en": "Balloon Squad",
+                "icono": null,
+                "confianza": "media"
               },
               {
-                "cantidad": 6,
-                "id": 57,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 4,
-                "id": 65,
-                "nombre": "Dragon Rider",
+                "cantidad": 3,
+                "id": 63,
+                "nombre": "Dragón infernal",
+                "en": "Inferno Dragon",
+                "icono": "img/planner/super/inferno_dragon.webp",
                 "confianza": "alta"
               },
               {
                 "cantidad": 3,
-                "id": 188,
-                "nombre": "Sky Wagon",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 2,
                 "id": 1,
-                "nombre": "Archer",
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
                 "confianza": "alta"
               },
               {
                 "cantidad": 1,
                 "id": 76,
-                "nombre": "Ice Hound",
+                "nombre": "Sabueso de hielo",
+                "en": "Ice Hound",
+                "icono": "img/planner/super/ice_hound.webp",
                 "confianza": "alta"
               },
               {
                 "cantidad": 1,
                 "id": 23,
+                "nombre": "Bebé dragón",
+                "en": "Baby Dragon",
+                "icono": "img/planner/troop/baby_dragon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 198,
                 "nombre": null,
+                "en": null,
+                "icono": null,
                 "confianza": null
               },
               {
                 "cantidad": 1,
-                "id": 12,
-                "nombre": "Valkyrie",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 6,
-                "nombre": "Wizard",
-                "confianza": "media"
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
               }
             ],
             "hechizos": [
               {
                 "cantidad": 3,
-                "id": 109,
-                "nombre": "Ice Block",
-                "confianza": "media"
+                "id": 11,
+                "nombre": "Hechizo de aceleración",
+                "en": "Haste Spell",
+                "icono": "img/planner/spell/haste.webp",
+                "confianza": "alta"
               },
               {
                 "cantidad": 2,
                 "id": 5,
-                "nombre": "Freeze",
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 109,
+                "nombre": "Ice Block",
+                "en": "Ice Block",
+                "icono": "img/planner/spell/ice_block.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 70,
+                "nombre": "Hechizo de crecimiento salvaje",
+                "en": "Overgrowth Spell",
+                "icono": "img/planner/spell/overgrowth.webp",
                 "confianza": "alta"
               },
               {
                 "cantidad": 1,
-                "id": 10,
-                "nombre": "Earthquake",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 0,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 2,
-                "nombre": "Rage",
-                "confianza": "documentado"
-              },
-              {
-                "cantidad": 1,
                 "id": 9,
-                "nombre": "Poison",
+                "nombre": "Veneno",
+                "en": "Poison Spell",
+                "icono": "img/planner/spell/poison.webp",
                 "confianza": "documentado"
               },
               {
                 "cantidad": 1,
-                "id": 120,
-                "nombre": "Totem",
-                "confianza": "media"
+                "id": 123,
+                "nombre": null,
+                "en": null,
+                "icono": null,
+                "confianza": null
               }
             ],
             "castillo": {
@@ -380,234 +188,885 @@
                   "cantidad": 2,
                   "id": 188,
                   "nombre": "Sky Wagon",
+                  "en": "Sky Wagon",
+                  "icono": "img/planner/siege/sky_wagon.webp",
                   "confianza": "alta"
                 },
                 {
                   "cantidad": 1,
                   "id": 76,
-                  "nombre": "Ice Hound",
+                  "nombre": "Sabueso de hielo",
+                  "en": "Ice Hound",
+                  "icono": "img/planner/super/ice_hound.webp",
                   "confianza": "alta"
                 },
                 {
                   "cantidad": 1,
-                  "id": 8,
-                  "nombre": "Dragon",
-                  "confianza": "alta"
-                }
-              ],
-              "hechizos": [
-                {
-                  "cantidad": 1,
-                  "id": 70,
-                  "nombre": "Overgrowth",
-                  "confianza": "media"
-                },
-                {
-                  "cantidad": 1,
-                  "id": 98,
-                  "nombre": "Revive",
-                  "confianza": "media"
-                }
-              ]
-            }
-          },
-          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h7p11e60_52-6p17e49_43-2m1p16e4_34-4p4e6_13i1x76-1x8-2x188d1x70-1x98u2x1-1x76-7x8-4x65-1x23-6x57-1x12-1x6-3x188s1x10-1x0-3x109-1x2-1x9-1x120-2x5",
-          "banner": "th19/dragones-duque.webp",
-          "bannerMovil": "16/9"
-        },
-        {
-          "id": "super-yetis",
-          "orden": 3,
-          "nombre": "Super Yetis",
-          "etiquetas": [
-            "guerra"
-          ],
-          "resumen": "Spam fácil de Super Yetis entre el Dragon Duke y la Archer Queen. Más complicado en TH19 que antes, pero sigue siendo viable. Sin escuadrones.",
-          "comoUsarlo": [
-            "El Dragon Duke (Revenge Deck, Electro Fangs) limpia y embuda por un lateral; la Archer Queen con Sky Wagon va por el otro, tanqueada por un Golem y un esqueleto.",
-            "Usa Wall Breakers si necesitas abrir. Los Super Yetis entran entre la Queen y el Duque, muchas veces directo al Ayuntamiento y otras por el lateral.",
-            "Cuatro Revive: revive al Dragon Duke continuamente mientras entras al centro.",
-            "Freeze (triple) para el daño de salpicadura (Multi-Infernos, torres pirotécnicas) y Totem para los guardianes rivales.",
-            "Asegura que la Queen no muera y haga el mejor embudo. Si queda Totem o Veneno y no salió el castillo, úsalos en esa sección.",
-            "Lo ideal es acabar con el Duque, la Queen y algún Super Yeti vivos."
-          ],
-          "heroes": [
-            {
-              "nombre": "Barbarian King",
-              "equipoSegunVideo": [
-                "Earthquake Boots",
-                "Spiky Ball"
-              ],
-              "mascota": "Pangolín"
-            },
-            {
-              "nombre": "Archer Queen",
-              "equipoSegunVideo": [
-                "Espejo"
-              ],
-              "mascota": "Morsa"
-            },
-            {
-              "nombre": "Grand Warden",
-              "equipoSegunVideo": [
-                "Heroic Torch",
-                "Rage Gem"
-              ],
-              "mascota": "Lagarto"
-            },
-            {
-              "nombre": "Dragon Duke",
-              "equipoSegunVideo": [
-                "Revenge Deck",
-                "Electro Fangs"
-              ],
-              "mascota": "Fénix"
-            }
-          ],
-          "notasEquipo": [
-            "Los nombres de equipo y mascotas vienen de un transcript traducido: pueden tener errores."
-          ],
-          "composicion": {
-            "tropas": [
-              {
-                "cantidad": 7,
-                "id": 147,
-                "nombre": "Super Yeti",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 4,
-                "id": 1,
-                "nombre": "Archer",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 2,
-                "id": 123,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 2,
-                "id": 23,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 28,
-                "nombre": "Super Wall Breaker",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 58,
-                "nombre": "Ice Golem",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 1,
-                "id": 97,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 12,
-                "nombre": "Valkyrie",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 1,
-                "id": 135,
-                "nombre": null,
-                "confianza": null
-              },
-              {
-                "cantidad": 1,
-                "id": 188,
-                "nombre": "Sky Wagon",
-                "confianza": "alta"
-              },
-              {
-                "cantidad": 1,
-                "id": 75,
-                "nombre": null,
-                "confianza": null
-              }
-            ],
-            "hechizos": [
-              {
-                "cantidad": 4,
-                "id": 98,
-                "nombre": "Revive",
-                "confianza": "media"
-              },
-              {
-                "cantidad": 3,
-                "id": 5,
-                "nombre": "Freeze",
-                "confianza": "alta"
-              }
-            ],
-            "castillo": {
-              "tropas": [
-                {
-                  "cantidad": 2,
-                  "id": 58,
-                  "nombre": "Ice Golem",
+                  "id": 63,
+                  "nombre": "Dragón infernal",
+                  "en": "Inferno Dragon",
+                  "icono": "img/planner/super/inferno_dragon.webp",
                   "confianza": "alta"
                 },
                 {
                   "cantidad": 1,
-                  "id": 9,
-                  "nombre": "PEKKA",
-                  "confianza": "media"
-                },
-                {
-                  "cantidad": 1,
-                  "id": 26,
-                  "nombre": null,
-                  "confianza": null
-                },
-                {
-                  "cantidad": 1,
-                  "id": 188,
-                  "nombre": "Sky Wagon",
+                  "id": 5,
+                  "nombre": "Globo bombástico",
+                  "en": "Balloon",
+                  "icono": "img/planner/troop/balloon.webp",
                   "confianza": "alta"
-                },
-                {
-                  "cantidad": 1,
-                  "id": 87,
-                  "nombre": null,
-                  "confianza": null
                 }
               ],
               "hechizos": [
                 {
                   "cantidad": 2,
                   "id": 120,
-                  "nombre": "Totem",
+                  "nombre": "Hechizo de tótem",
+                  "en": "Totem Spell",
+                  "icono": "img/planner/spell/totem.webp",
                   "confianza": "media"
                 },
                 {
                   "cantidad": 1,
-                  "id": 17,
-                  "nombre": "Skeleton",
+                  "id": 98,
+                  "nombre": "Hechizo de reanimación",
+                  "en": "Revive Spell",
+                  "icono": "img/planner/spell/revive.webp",
                   "confianza": "media"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h2m1p16e5_41-0p10e63_51-7p4e52_60-6p17e35_43i2x188-1x76-1x63-1x5d1x98-2x120u15x199-1x76-3x63-1x23-1x198-3x1-1x10s2x5-3x11-1x70-1x9-2x109-1x123"
+        },
+        {
+          "id": "thrower-smash",
+          "orden": 2,
+          "nombre": "Thrower Smash",
+          "etiquetas": [
+            "meta",
+            "guerra"
+          ],
+          "resumen": "Número 2 del video: los Throwers siguen siendo muy fuertes, sobre todo con muchos hechizos de reanimación para el Dragon Duke.",
+          "comoUsarlo": [
+            "Abre el embudo con el Dragon Duke (Electro Fangs y Revenge Deck). No tarda mucho.",
+            "Entran los Throwers con el Grand Warden y el Barbarian King. Esta versión lleva 8 curanderas: un escuadrón de curanderas más 3, o 5 en un lado y 3 en el otro.",
+            "La Archer Queen (Action Figure y Magic Mirror) cierra el camino en el otro lado para que los Throwers entren bien.",
+            "El Lanzatropas suelta Root Riders y Globos para abrir muros; el Barbarian King atrae el castillo defensivo y usa el Blizzard Axe contra guardianes, héroes y tropas del castillo.",
+            "Overgrowth al fondo o en el lado que no quieres atacar todavía. Totem y Freeze para las amenazas fuertes, como la Revenge Tower o el Monolith.",
+            "Revive al Duque cada vez que caiga y guarda el Ice Block para cuando esté recibiendo muchos disparos al final. Las Ruin Witches limpian edificios y distraen."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipoSegunVideo": [
+                "Blizzard Axe"
+              ]
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipoSegunVideo": [
+                "Action Figure",
+                "Magic Mirror"
+              ]
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipoSegunVideo": []
+            },
+            {
+              "nombre": "Duque dragón",
+              "en": "Dragon Duke",
+              "icono": "img/planner/hero/dragon_duke.webp",
+              "equipoSegunVideo": [
+                "Electro Fangs",
+                "Revenge Deck"
+              ]
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo salen del transcript automático del video: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 9,
+                "id": 132,
+                "nombre": "Thrower",
+                "en": "Thrower",
+                "icono": "img/planner/troop/thrower.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 7,
+                "nombre": "Curandera",
+                "en": "Healer",
+                "icono": "img/planner/troop/healer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 109,
+                "nombre": "Ruin Witch",
+                "en": "Ruin Witch",
+                "icono": "img/planner/troop/ruin_witch.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Globo bombástico",
+                "en": "Balloon",
+                "icono": "img/planner/troop/balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 203,
+                "nombre": "Healer Squad",
+                "en": "Healer Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 3,
+                "id": 98,
+                "nombre": "Hechizo de reanimación",
+                "en": "Revive Spell",
+                "icono": "img/planner/spell/revive.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 3,
+                "id": 120,
+                "nombre": "Hechizo de tótem",
+                "en": "Totem Spell",
+                "icono": "img/planner/spell/totem.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 135,
+                  "nombre": "Lanzatropas",
+                  "en": "Troop Launcher",
+                  "icono": "img/planner/siege/troop_launcher.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 2,
+                  "id": 58,
+                  "nombre": "Gólem de hielo",
+                  "en": "Ice Golem",
+                  "icono": "img/planner/troop/ice_golem.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 2,
+                  "id": 5,
+                  "nombre": "Globo bombástico",
+                  "en": "Balloon",
+                  "icono": "img/planner/troop/balloon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 110,
+                  "nombre": "Root Rider",
+                  "en": "Root Rider",
+                  "icono": "img/planner/troop/root_rider.webp",
+                  "confianza": "media"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 70,
+                  "nombre": "Hechizo de crecimiento salvaje",
+                  "en": "Overgrowth Spell",
+                  "icono": "img/planner/spell/overgrowth.webp",
+                  "confianza": "alta"
                 },
                 {
                   "cantidad": 1,
                   "id": 9,
-                  "nombre": "Poison",
+                  "nombre": "Veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "documentado"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 109,
+                  "nombre": "Ice Block",
+                  "en": "Ice Block",
+                  "icono": "img/planner/spell/ice_block.webp",
+                  "confianza": "media"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p8e63_32-1p9e39_48-2p3e5_24-7p4e59_60i2x135-2x58-1x110-2x5d1x70-1x9-1x109u1x203-3x7-9x132-2x109-1x58-2x28-3x1-2x5s3x98-3x120-2x5"
+        },
+        {
+          "id": "fireball-barch",
+          "orden": 3,
+          "nombre": "Fireball Barch",
+          "etiquetas": [
+            "meta",
+            "guerra"
+          ],
+          "resumen": "Número 3 del video: variante de Fireball con escuadrones de Barch. La Bola de fuego del Grand Warden y el Lanzallamas abren la base.",
+          "comoUsarlo": [
+            "Coloca el Lanzallamas donde saque buen valor, lejos de ballestas y morteros (puedes quitarlos antes con Globos cohete).",
+            "El Grand Warden usa su Bola de fuego para limpiar una zona, por ejemplo el compartimento de la torre de hechizos de invisibilidad. Deja que vaya solo hasta que reciba mucho daño.",
+            "Entran el Dragon Duke y la Archer Queen con varios Terremotos hacia el centro, sobre todo para sacar el castillo enemigo.",
+            "Haz Recall del Warden y úsalo en otro sitio. Los escuadrones de Barch limpian muchos edificios por fuera con su habilidad.",
+            "El Barbarian King (Zorro espiritual y Blizzard Axe) entra por la parte de atrás y se encarga de guardianes como el Logger y de los héroes enemigos.",
+            "Usa los Globos cohete para tumbar defensas fuera de alcance y Revive sobre el Duque."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipoSegunVideo": [
+                "Blizzard Axe"
+              ],
+              "mascota": "Zorro espiritual",
+              "mascotaIcono": "img/planner/pet/spirit_fox.webp"
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipoSegunVideo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipoSegunVideo": [
+                "Fireball"
+              ]
+            },
+            {
+              "nombre": "Duque dragón",
+              "en": "Dragon Duke",
+              "icono": "img/planner/hero/dragon_duke.webp",
+              "equipoSegunVideo": []
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo salen del transcript automático del video: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 9,
+                "id": 195,
+                "nombre": "Barch Squad",
+                "en": "Barch Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 8,
+                "id": 57,
+                "nombre": "Globo cohete",
+                "en": "Rocket Balloon",
+                "icono": "img/planner/super/rocket_balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 5,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 123,
+                "nombre": "Druida",
+                "en": "Druid",
+                "icono": "img/planner/troop/druid.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 203,
+                "nombre": "Healer Squad",
+                "en": "Healer Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 6,
+                "id": 10,
+                "nombre": "Hechizo de terremoto",
+                "en": "Earthquake Spell",
+                "icono": "img/planner/spell/earthquake.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 3,
+                "id": 35,
+                "nombre": "Invisibilidad",
+                "en": "Invisibility Spell",
+                "icono": "img/planner/spell/invisibility.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 98,
+                "nombre": "Hechizo de reanimación",
+                "en": "Revive Spell",
+                "icono": "img/planner/spell/revive.webp",
+                "confianza": "media"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 56,
+                  "nombre": "Superminero",
+                  "en": "Super Miner",
+                  "icono": "img/planner/super/super_miner.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 2,
+                  "id": 24,
+                  "nombre": "Minero",
+                  "en": "Miner",
+                  "icono": "img/planner/troop/miner.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 188,
+                  "nombre": "Sky Wagon",
+                  "en": "Sky Wagon",
+                  "icono": "img/planner/siege/sky_wagon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 91,
+                  "nombre": "Lanzallamas",
+                  "en": "Flame Flinger",
+                  "icono": "img/planner/siege/flame_flinger.webp",
+                  "confianza": "media"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 53,
+                  "nombre": "Hechizo de invocación",
+                  "en": "Recall Spell",
+                  "icono": "img/planner/spell/recall.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 5,
+                  "nombre": "Hechizo de hielo",
+                  "en": "Freeze Spell",
+                  "icono": "img/planner/spell/freeze.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
                   "confianza": "documentado"
                 }
               ]
             }
           },
-          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p8e14_8-1p9e39_48-2p7e19_24-7p4e59_60i2x58-1x9-1x26-1x188-1x87d1x17-1x9-2x120u4x1-1x28-1x58-7x147-1x97-2x123-2x23-1x12-1x135-1x188-1x75s4x98-3x5",
-          "banner": "th19/super-yetis.webp",
-          "bannerMovil": "3/2"
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p10e63_51-1p9e17_48-2p16e24_22-7p4e53_60i1x188-1x91-2x56-2x24d1x53-1x5-1x9u1x203-9x195-8x57-1x28-5x1-2x58-2x123-1x82-1x10s6x10-1x98-3x35"
+        },
+        {
+          "id": "pekka-titan-smash",
+          "orden": 4,
+          "nombre": "P.E.K.K.A Titan Smash",
+          "etiquetas": [
+            "meta",
+            "guerra"
+          ],
+          "resumen": "Número 4 del video: sigue siendo fuerte y popular. P.E.K.K.As y Titánides eléctricas con muchos hechizos de reanimación para el Dragon Duke.",
+          "comoUsarlo": [
+            "Empieza con el Dragon Duke (Electro Fangs y Revenge Deck) para abrir el embudo, junto a un escuadrón de Barch, que reduce el daño de salpicadura al principio. Usa el Ice Block con él cuando quieras.",
+            "En el otro lado, la Archer Queen termina el embudo.",
+            "Entran los P.E.K.K.As y las Titánides eléctricas con el Barbarian King, el Grand Warden y las curanderas.",
+            "El Sky Wagon del castillo da tropas aéreas que protegen a las curanderas, y las Ruin Witches apoyan el ataque por tierra.",
+            "El Blizzard Axe (junto al Snake Bracelet) atrae a las unidades defensivas y frena todo; el Eternal Tome y la Heroic Torch del Warden ayudan a mover el ataque.",
+            "Rage para los P.E.K.K.As y Titánides. Ten paciencia con las reanimaciones del Duque y guarda un Ice Block para cuando esté entre varias defensas antiaéreas."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipoSegunVideo": [
+                "Blizzard Axe",
+                "Snake Bracelet"
+              ]
+            },
+            {
+              "nombre": "Reina arquera",
+              "en": "Archer Queen",
+              "icono": "img/planner/hero/archer_queen.webp",
+              "equipoSegunVideo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipoSegunVideo": [
+                "Eternal Tome",
+                "Heroic Torch"
+              ]
+            },
+            {
+              "nombre": "Duque dragón",
+              "en": "Dragon Duke",
+              "icono": "img/planner/hero/dragon_duke.webp",
+              "equipoSegunVideo": [
+                "Electro Fangs",
+                "Revenge Deck"
+              ]
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo salen del transcript automático del video: pueden tener errores."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 4,
+                "id": 204,
+                "nombre": "P.E.K.K.A Titan Squad",
+                "en": "P.E.K.K.A Titan Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 195,
+                "nombre": "Barch Squad",
+                "en": "Barch Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 58,
+                "nombre": "Gólem de hielo",
+                "en": "Ice Golem",
+                "icono": "img/planner/troop/ice_golem.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 28,
+                "nombre": "Superrompemuros",
+                "en": "Super Wall Breaker",
+                "icono": "img/planner/super/super_wall_breaker.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 2,
+                "id": 57,
+                "nombre": "Globo cohete",
+                "en": "Rocket Balloon",
+                "icono": "img/planner/super/rocket_balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 10,
+                "nombre": "Esbirro",
+                "en": "Minion",
+                "icono": "img/planner/troop/minion.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 203,
+                "nombre": "Healer Squad",
+                "en": "Healer Squad",
+                "icono": null,
+                "confianza": "media"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 98,
+                "nombre": "Hechizo de reanimación",
+                "en": "Revive Spell",
+                "icono": "img/planner/spell/revive.webp",
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 2,
+                "nombre": "Hechizo de furia",
+                "en": "Rage Spell",
+                "icono": "img/planner/spell/rage.webp",
+                "confianza": "documentado"
+              },
+              {
+                "cantidad": 1,
+                "id": 109,
+                "nombre": "Ice Block",
+                "en": "Ice Block",
+                "icono": "img/planner/spell/ice_block.webp",
+                "confianza": "media"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 2,
+                  "id": 188,
+                  "nombre": "Sky Wagon",
+                  "en": "Sky Wagon",
+                  "icono": "img/planner/siege/sky_wagon.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 2,
+                  "id": 109,
+                  "nombre": "Ruin Witch",
+                  "en": "Ruin Witch",
+                  "icono": "img/planner/troop/ruin_witch.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 28,
+                  "nombre": "Superrompemuros",
+                  "en": "Super Wall Breaker",
+                  "icono": "img/planner/super/super_wall_breaker.webp",
+                  "confianza": "media"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 2,
+                  "id": 5,
+                  "nombre": "Hechizo de hielo",
+                  "en": "Freeze Spell",
+                  "icono": "img/planner/spell/freeze.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 70,
+                  "nombre": "Hechizo de crecimiento salvaje",
+                  "en": "Overgrowth Spell",
+                  "icono": "img/planner/spell/overgrowth.webp",
+                  "confianza": "alta"
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p8e63_32-1p9e39_48-2p7e19_4-7p4e59_60i2x188-2x109-1x28d1x70-2x5u1x203-4x204-2x195-2x58-2x28-2x57-2x10-2x1s4x98-1x2-1x109"
+        },
+        {
+          "id": "mass-hog",
+          "orden": 5,
+          "nombre": "Mass Hog (escuadrones de montapuercos)",
+          "etiquetas": [
+            "meta",
+            "guerra"
+          ],
+          "resumen": "Número 5 del video y uno de los favoritos de CorruptYT: los nuevos escuadrones de montapuercos con una carga del Rey y el Duque. No es difícil.",
+          "comoUsarlo": [
+            "Empieza con una carga del Barbarian King y el Dragon Duke. Prepara el camino con algunos Globos cohete y usa el hechizo nuevo que el video llama \"angry\" para que entren.",
+            "El Blizzard Axe del Rey atrae a guardianes y tropas del castillo, y el Duque va quitando vida a las defensas cercanas. Así controlas muy bien el camino.",
+            "Suelta la mayoría de los escuadrones de montapuercos con la Centinela aprendiz potenciándolos, y un escuadrón de Barch detrás para limpiar edificios.",
+            "Por el otro lado, la Royal Champion y el Grand Warden trabajan juntos con otro escuadrón de montapuercos para cerrar el embudo.",
+            "La Excavadora de batalla aturde defensas y lleva las tropas del castillo por la base.",
+            "Heal en zonas de mucho daño de salpicadura, como varias bombas gigantes juntas; Overgrowth para controlar el camino. El Eternal Tome y el Healing Tome del Warden dan otra curación."
+          ],
+          "heroes": [
+            {
+              "nombre": "Rey bárbaro",
+              "en": "Barbarian King",
+              "icono": "img/planner/hero/barbarian_king.webp",
+              "equipoSegunVideo": [
+                "Blizzard Axe"
+              ]
+            },
+            {
+              "nombre": "Duque dragón",
+              "en": "Dragon Duke",
+              "icono": "img/planner/hero/dragon_duke.webp",
+              "equipoSegunVideo": []
+            },
+            {
+              "nombre": "Gran centinela",
+              "en": "Grand Warden",
+              "icono": "img/planner/hero/grand_warden.webp",
+              "equipoSegunVideo": [
+                "Eternal Tome",
+                "Healing Tome"
+              ]
+            },
+            {
+              "nombre": "Campeona real",
+              "en": "Royal Champion",
+              "icono": "img/planner/hero/royal_champion.webp",
+              "equipoSegunVideo": []
+            }
+          ],
+          "notasEquipo": [
+            "Los nombres de equipo salen del transcript automático del video: pueden tener errores. El video también menciona el Frostflake para reducir el daño de las defensas, sin decir de qué héroe.",
+            "El hechizo con ID 123 parece ser el hechizo nuevo que el video llama \"angry\"; falta confirmar su nombre."
+          ],
+          "composicion": {
+            "tropas": [
+              {
+                "cantidad": 5,
+                "id": 201,
+                "nombre": "Hog Rider Squad",
+                "en": "Hog Rider Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 5,
+                "id": 1,
+                "nombre": "Arquera",
+                "en": "Archer",
+                "icono": "img/planner/troop/archer.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 4,
+                "id": 57,
+                "nombre": "Globo cohete",
+                "en": "Rocket Balloon",
+                "icono": "img/planner/super/rocket_balloon.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 82,
+                "nombre": "Cazadora de héroes",
+                "en": "Headhunter",
+                "icono": "img/planner/troop/headhunter.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 2,
+                "id": 0,
+                "nombre": "Bárbaro",
+                "en": "Barbarian",
+                "icono": "img/planner/troop/barbarian.webp",
+                "confianza": "documentado"
+              },
+              {
+                "cantidad": 2,
+                "id": 195,
+                "nombre": "Barch Squad",
+                "en": "Barch Squad",
+                "icono": null,
+                "confianza": "media"
+              },
+              {
+                "cantidad": 1,
+                "id": 97,
+                "nombre": "Centinela aprendiz",
+                "en": "Apprentice Warden",
+                "icono": "img/planner/troop/apprentice_warden.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 11,
+                "nombre": "Montapuercos",
+                "en": "Hog Rider",
+                "icono": "img/planner/troop/hog_rider.webp",
+                "confianza": "alta"
+              }
+            ],
+            "hechizos": [
+              {
+                "cantidad": 4,
+                "id": 5,
+                "nombre": "Hechizo de hielo",
+                "en": "Freeze Spell",
+                "icono": "img/planner/spell/freeze.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 3,
+                "id": 1,
+                "nombre": "Hechizo curativo",
+                "en": "Healing Spell",
+                "icono": "img/planner/spell/healing.webp",
+                "confianza": "alta"
+              },
+              {
+                "cantidad": 1,
+                "id": 109,
+                "nombre": "Ice Block",
+                "en": "Ice Block",
+                "icono": "img/planner/spell/ice_block.webp",
+                "confianza": "media"
+              }
+            ],
+            "castillo": {
+              "tropas": [
+                {
+                  "cantidad": 5,
+                  "id": 98,
+                  "nombre": "Supermontapuercos",
+                  "en": "Super Hog Rider",
+                  "icono": "img/planner/super/super_hog_rider.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 91,
+                  "nombre": "Lanzallamas",
+                  "en": "Flame Flinger",
+                  "icono": "img/planner/siege/flame_flinger.webp",
+                  "confianza": "media"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 92,
+                  "nombre": "Excavadora de batalla",
+                  "en": "Battle Drill",
+                  "icono": "img/planner/siege/battle_drill.webp",
+                  "confianza": "media"
+                }
+              ],
+              "hechizos": [
+                {
+                  "cantidad": 1,
+                  "id": 70,
+                  "nombre": "Hechizo de crecimiento salvaje",
+                  "en": "Overgrowth Spell",
+                  "icono": "img/planner/spell/overgrowth.webp",
+                  "confianza": "alta"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 9,
+                  "nombre": "Veneno",
+                  "en": "Poison Spell",
+                  "icono": "img/planner/spell/poison.webp",
+                  "confianza": "documentado"
+                },
+                {
+                  "cantidad": 1,
+                  "id": 123,
+                  "nombre": null,
+                  "en": null,
+                  "icono": null,
+                  "confianza": null
+                }
+              ]
+            }
+          },
+          "enlaceCopiar": "https://link.clashofclans.com/es/?action=CopyArmy&army=h0p10e63_51-7p4e52_60-2p7e34_4-4p8e40_50i1x91-1x92-5x98d1x70-1x9-1x123u5x201-1x97-1x11-2x0-5x1-4x57-3x82-2x195s4x5-3x1-1x109"
         }
       ]
     },
