@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88300,
- "bb_points": 27831,
+ "bb_points": 27863,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 0,
@@ -118,6 +118,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GCG2PYY2R",
+   "name": "Greeyhawk",
+   "role": "coLeader",
+   "th": 18,
+   "exp": 178,
+   "trophies": 24,
+   "bb_trophies": 3016,
+   "rank": 5,
+   "donations": 0,
+   "received": 0,
+   "league": "Gold League II"
+  },
+  {
    "tag": "#QCPVC0GU0",
    "name": "Abusamadres",
    "role": "coLeader",
@@ -125,23 +138,10 @@
    "exp": 179,
    "trophies": 15,
    "bb_trophies": 3123,
-   "rank": 5,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GCG2PYY2R",
-   "name": "Greeyhawk",
-   "role": "coLeader",
-   "th": 18,
-   "exp": 178,
-   "trophies": 0,
-   "bb_trophies": 3016,
    "rank": 6,
    "donations": 0,
    "received": 0,
-   "league": "Gold League II"
+   "league": "Unranked"
   },
   {
    "tag": "#QUC2L8QRP",
@@ -222,6 +222,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#LCUVG0202",
+   "name": "JTRC",
+   "role": "member",
+   "th": 18,
+   "exp": 188,
+   "trophies": 77,
+   "bb_trophies": 3182,
+   "rank": 13,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#QV82CU9RV",
    "name": "ANGELTRE#",
    "role": "admin",
@@ -229,19 +242,6 @@
    "exp": 169,
    "trophies": 0,
    "bb_trophies": 2802,
-   "rank": 13,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#LCUVG0202",
-   "name": "JTRC",
-   "role": "member",
-   "th": 18,
-   "exp": 188,
-   "trophies": 0,
-   "bb_trophies": 3182,
    "rank": 14,
    "donations": 0,
    "received": 0,
@@ -253,7 +253,7 @@
    "role": "admin",
    "th": 17,
    "exp": 191,
-   "trophies": 0,
+   "trophies": 28,
    "bb_trophies": 2906,
    "rank": 15,
    "donations": 0,
@@ -293,7 +293,7 @@
    "th": 15,
    "exp": 213,
    "trophies": 0,
-   "bb_trophies": 3593,
+   "bb_trophies": 3651,
    "rank": 18,
    "donations": 0,
    "received": 0,
@@ -304,9 +304,9 @@
    "name": "josephe",
    "role": "admin",
    "th": 17,
-   "exp": 176,
+   "exp": 177,
    "trophies": 0,
-   "bb_trophies": 2942,
+   "bb_trophies": 2954,
    "rank": 19,
    "donations": 0,
    "received": 0,
@@ -352,13 +352,13 @@
    "league": "Unranked"
   },
   {
-   "tag": "#GQQ90LY0V",
-   "name": "Daark1",
-   "role": "member",
+   "tag": "#Q228U9LY2",
+   "name": "J.ENP21",
+   "role": "admin",
    "th": 15,
-   "exp": 119,
-   "trophies": 0,
-   "bb_trophies": 1327,
+   "exp": 144,
+   "trophies": 80,
+   "bb_trophies": 2557,
    "rank": 23,
    "donations": 0,
    "received": 0,
@@ -370,7 +370,7 @@
    "role": "admin",
    "th": 15,
    "exp": 138,
-   "trophies": 0,
+   "trophies": 12,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 0,
@@ -378,13 +378,13 @@
    "league": "Unranked"
   },
   {
-   "tag": "#Q228U9LY2",
-   "name": "J.ENP21",
-   "role": "admin",
+   "tag": "#GQQ90LY0V",
+   "name": "Daark1",
+   "role": "member",
    "th": 15,
-   "exp": 144,
+   "exp": 119,
    "trophies": 0,
-   "bb_trophies": 2557,
+   "bb_trophies": 1327,
    "rank": 25,
    "donations": 0,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-28T18:43:26Z"
+ "fetched": "2026-12-29T02:13:56Z"
 }

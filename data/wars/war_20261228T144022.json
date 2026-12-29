@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 18,
-  "destruction": 40.0,
+  "stars": 32,
+  "destruction": 72.73,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -70,7 +70,22 @@
     "name": "JTRC",
     "th": 18,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#GLC20C0CP",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 83
+     },
+     {
+      "order": 19,
+      "defender": "#GGL9JC0GR",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 117
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
@@ -84,6 +99,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 147
+     },
+     {
+      "order": 21,
+      "defender": "#YUYCJV0Q8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 156
      }
     ]
    },
@@ -106,6 +128,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 147
+     },
+     {
+      "order": 20,
+      "defender": "#PYUPQULGC",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 146
      }
     ]
    },
@@ -114,7 +143,15 @@
     "name": "shinra xz11",
     "th": 15,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#LUG8J0CG9",
+      "stars": 2,
+      "destruction": 91,
+      "duration": 136
+     }
+    ]
    },
    {
     "tag": "#R8U0YL9LL",
