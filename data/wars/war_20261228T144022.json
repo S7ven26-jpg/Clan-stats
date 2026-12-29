@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-28T14:40:22Z",
  "end": "2026-12-29T14:40:22Z",
  "team_size": 15,
@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 33,
-  "destruction": 73.33,
+  "stars": 45,
+  "destruction": 100.0,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -408,5 +408,6 @@
     "attacks": []
    }
   ]
- }
+ },
+ "closed_by": "warlog"
 }
