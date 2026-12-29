@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88300,
- "bb_points": 27863,
+ "bb_points": 27874,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 1,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3859,
    "rank": 1,
-   "donations": 0,
+   "donations": 30,
    "received": 122,
    "league": "Unranked"
   },
@@ -88,7 +88,7 @@
    "bb_trophies": 3400,
    "rank": 2,
    "donations": 0,
-   "received": 59,
+   "received": 118,
    "league": "Unranked"
   },
   {
@@ -110,11 +110,24 @@
    "role": "coLeader",
    "th": 18,
    "exp": 181,
-   "trophies": 0,
+   "trophies": 18,
    "bb_trophies": 2387,
    "rank": 4,
-   "donations": 144,
+   "donations": 291,
    "received": 0,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#QCPVC0GU0",
+   "name": "Abusamadres",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 180,
+   "trophies": 174,
+   "bb_trophies": 3123,
+   "rank": 5,
+   "donations": 0,
+   "received": 58,
    "league": "Unranked"
   },
   {
@@ -125,7 +138,7 @@
    "exp": 185,
    "trophies": 131,
    "bb_trophies": 3645,
-   "rank": 5,
+   "rank": 6,
    "donations": 60,
    "received": 40,
    "league": "Unranked"
@@ -138,23 +151,10 @@
    "exp": 178,
    "trophies": 49,
    "bb_trophies": 3016,
-   "rank": 6,
-   "donations": 0,
-   "received": 0,
-   "league": "Gold League II"
-  },
-  {
-   "tag": "#QCPVC0GU0",
-   "name": "Abusamadres",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 179,
-   "trophies": 23,
-   "bb_trophies": 3123,
    "rank": 7,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
+   "league": "Gold League II"
   },
   {
    "tag": "#PVJJGC8GY",
@@ -162,7 +162,7 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 29,
+   "trophies": 69,
    "bb_trophies": 2884,
    "rank": 8,
    "donations": 49,
@@ -175,7 +175,7 @@
    "role": "admin",
    "th": 17,
    "exp": 139,
-   "trophies": 0,
+   "trophies": 26,
    "bb_trophies": 1964,
    "rank": 9,
    "donations": 0,
@@ -230,8 +230,8 @@
    "trophies": 149,
    "bb_trophies": 3182,
    "rank": 13,
-   "donations": 212,
-   "received": 106,
+   "donations": 265,
+   "received": 136,
    "league": "Unranked"
   },
   {
@@ -293,10 +293,10 @@
    "th": 15,
    "exp": 213,
    "trophies": 134,
-   "bb_trophies": 3651,
+   "bb_trophies": 3672,
    "rank": 18,
    "donations": 106,
-   "received": 212,
+   "received": 295,
    "league": "Unranked"
   },
   {
@@ -357,7 +357,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 109,
+   "trophies": 136,
    "bb_trophies": 2557,
    "rank": 23,
    "donations": 0,
@@ -391,6 +391,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#GG2GGQ80V",
+   "name": "8A3",
+   "role": "member",
+   "th": 14,
+   "exp": 108,
+   "trophies": 216,
+   "bb_trophies": 2184,
+   "rank": 26,
+   "donations": 0,
+   "received": 0,
+   "league": "Unranked"
+  },
+  {
    "tag": "#L8JLQPU28",
    "name": "Jandrovillaa",
    "role": "coLeader",
@@ -398,19 +411,6 @@
    "exp": 144,
    "trophies": 0,
    "bb_trophies": 2620,
-   "rank": 26,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GG2GGQ80V",
-   "name": "8A3",
-   "role": "member",
-   "th": 14,
-   "exp": 108,
-   "trophies": 0,
-   "bb_trophies": 2184,
    "rank": 27,
    "donations": 0,
    "received": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-29T17:46:30Z"
+ "fetched": "2026-12-29T23:14:24Z"
 }
