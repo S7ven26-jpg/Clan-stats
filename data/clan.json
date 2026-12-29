@@ -88,7 +88,7 @@
    "bb_trophies": 3400,
    "rank": 2,
    "donations": 0,
-   "received": 0,
+   "received": 9,
    "league": "Unranked"
   },
   {
@@ -118,6 +118,19 @@
    "league": "Unranked"
   },
   {
+   "tag": "#QUC2L8QRP",
+   "name": "pipemono",
+   "role": "coLeader",
+   "th": 17,
+   "exp": 185,
+   "trophies": 119,
+   "bb_trophies": 3645,
+   "rank": 5,
+   "donations": 60,
+   "received": 40,
+   "league": "Unranked"
+  },
+  {
    "tag": "#GCG2PYY2R",
    "name": "Greeyhawk",
    "role": "coLeader",
@@ -125,7 +138,7 @@
    "exp": 178,
    "trophies": 24,
    "bb_trophies": 3016,
-   "rank": 5,
+   "rank": 6,
    "donations": 0,
    "received": 0,
    "league": "Gold League II"
@@ -138,22 +151,9 @@
    "exp": 179,
    "trophies": 15,
    "bb_trophies": 3123,
-   "rank": 6,
+   "rank": 7,
    "donations": 0,
    "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#QUC2L8QRP",
-   "name": "pipemono",
-   "role": "coLeader",
-   "th": 17,
-   "exp": 185,
-   "trophies": 0,
-   "bb_trophies": 3645,
-   "rank": 7,
-   "donations": 60,
-   "received": 40,
    "league": "Unranked"
   },
   {
@@ -162,10 +162,10 @@
    "role": "admin",
    "th": 19,
    "exp": 190,
-   "trophies": 0,
+   "trophies": 29,
    "bb_trophies": 2884,
    "rank": 8,
-   "donations": 40,
+   "donations": 49,
    "received": 0,
    "league": "Unranked"
   },
@@ -253,7 +253,7 @@
    "role": "admin",
    "th": 17,
    "exp": 191,
-   "trophies": 28,
+   "trophies": 47,
    "bb_trophies": 2906,
    "rank": 15,
    "donations": 0,
@@ -357,7 +357,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 80,
+   "trophies": 109,
    "bb_trophies": 2557,
    "rank": 23,
    "donations": 0,
@@ -422,7 +422,7 @@
    "role": "member",
    "th": 14,
    "exp": 127,
-   "trophies": 0,
+   "trophies": 40,
    "bb_trophies": 2281,
    "rank": 28,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-29T02:13:56Z"
+ "fetched": "2026-12-29T09:44:46Z"
 }
