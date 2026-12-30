@@ -84,11 +84,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 267,
+   "trophies": 339,
    "bb_trophies": 3400,
    "rank": 2,
-   "donations": 0,
-   "received": 118,
+   "donations": 2,
+   "received": 175,
    "league": "Unranked"
   },
   {
@@ -97,10 +97,10 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 0,
+   "trophies": 9,
    "bb_trophies": 3583,
    "rank": 3,
-   "donations": 0,
+   "donations": 78,
    "received": 154,
    "league": "Titan League I"
   },
@@ -123,11 +123,11 @@
    "role": "coLeader",
    "th": 17,
    "exp": 180,
-   "trophies": 174,
+   "trophies": 494,
    "bb_trophies": 3123,
    "rank": 5,
-   "donations": 0,
-   "received": 58,
+   "donations": 57,
+   "received": 170,
    "league": "Unranked"
   },
   {
@@ -139,7 +139,7 @@
    "trophies": 131,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 60,
+   "donations": 116,
    "received": 40,
    "league": "Unranked"
   },
@@ -149,7 +149,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 49,
+   "trophies": 62,
    "bb_trophies": 3016,
    "rank": 7,
    "donations": 0,
@@ -165,7 +165,7 @@
    "trophies": 69,
    "bb_trophies": 2884,
    "rank": 8,
-   "donations": 49,
+   "donations": 103,
    "received": 0,
    "league": "Unranked"
   },
@@ -369,8 +369,8 @@
    "name": "shinra xz11",
    "role": "admin",
    "th": 15,
-   "exp": 138,
-   "trophies": 26,
+   "exp": 139,
+   "trophies": 66,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 0,
@@ -396,11 +396,11 @@
    "role": "member",
    "th": 14,
    "exp": 108,
-   "trophies": 216,
+   "trophies": 320,
    "bb_trophies": 2184,
    "rank": 26,
    "donations": 0,
-   "received": 0,
+   "received": 78,
    "league": "Unranked"
   },
   {
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-29T23:14:24Z"
+ "fetched": "2026-12-30T03:34:16Z"
 }
