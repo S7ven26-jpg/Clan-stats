@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88300,
- "bb_points": 27874,
+ "bb_points": 27885,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 1,
@@ -84,11 +84,11 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 339,
+   "trophies": 419,
    "bb_trophies": 3400,
    "rank": 2,
    "donations": 2,
-   "received": 175,
+   "received": 184,
    "league": "Unranked"
   },
   {
@@ -110,10 +110,10 @@
    "role": "coLeader",
    "th": 18,
    "exp": 181,
-   "trophies": 18,
+   "trophies": 33,
    "bb_trophies": 2387,
    "rank": 4,
-   "donations": 291,
+   "donations": 292,
    "received": 0,
    "league": "Unranked"
   },
@@ -127,7 +127,7 @@
    "bb_trophies": 3123,
    "rank": 5,
    "donations": 57,
-   "received": 170,
+   "received": 228,
    "league": "Unranked"
   },
   {
@@ -139,7 +139,7 @@
    "trophies": 131,
    "bb_trophies": 3645,
    "rank": 6,
-   "donations": 116,
+   "donations": 118,
    "received": 40,
    "league": "Unranked"
   },
@@ -161,11 +161,11 @@
    "name": "D1ZZZoe",
    "role": "admin",
    "th": 19,
-   "exp": 190,
-   "trophies": 69,
+   "exp": 191,
+   "trophies": 82,
    "bb_trophies": 2884,
    "rank": 8,
-   "donations": 103,
+   "donations": 165,
    "received": 0,
    "league": "Unranked"
   },
@@ -175,10 +175,10 @@
    "role": "admin",
    "th": 17,
    "exp": 139,
-   "trophies": 26,
+   "trophies": 46,
    "bb_trophies": 1964,
    "rank": 9,
-   "donations": 0,
+   "donations": 2,
    "received": 0,
    "league": "Unranked"
   },
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 17,
    "exp": 155,
-   "trophies": 0,
+   "trophies": 8,
    "bb_trophies": 1729,
    "rank": 11,
    "donations": 0,
@@ -228,7 +228,7 @@
    "th": 18,
    "exp": 188,
    "trophies": 149,
-   "bb_trophies": 3182,
+   "bb_trophies": 3205,
    "rank": 13,
    "donations": 265,
    "received": 136,
@@ -396,7 +396,7 @@
    "role": "member",
    "th": 14,
    "exp": 108,
-   "trophies": 320,
+   "trophies": 329,
    "bb_trophies": 2184,
    "rank": 26,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-30T03:34:16Z"
+ "fetched": "2026-12-30T11:15:11Z"
 }
