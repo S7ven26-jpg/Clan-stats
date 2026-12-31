@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 20,
-  "destruction": 46.2,
+  "stars": 37,
+  "destruction": 84.0,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -49,21 +49,52 @@
     "name": "DESTROYERS",
     "th": 15,
     "pos": 11,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 16,
+      "defender": "#LUGP0CJ9Q",
+      "stars": 2,
+      "destruction": 70,
+      "duration": 92
+     }
+    ]
    },
    {
     "tag": "#GRG9V2YCG",
     "name": "Siegfried",
     "th": 17,
     "pos": 10,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 15,
+      "defender": "#Q20VR2QCV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 92
+     },
+     {
+      "order": 17,
+      "defender": "#LCRCQYQQ8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 97
+     }
+    ]
    },
    {
     "tag": "#LCUVG0202",
     "name": "JTRC",
     "th": 18,
     "pos": 9,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 18,
+      "defender": "#GRVUVPLU2",
+      "stars": 2,
+      "destruction": 67,
+      "duration": 84
+     }
+    ]
    },
    {
     "tag": "#R0GVRJ00C",
@@ -129,14 +160,37 @@
     "name": "Kelsier",
     "th": 16,
     "pos": 13,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 19,
+      "defender": "#GYCJY8YQV",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
+     },
+     {
+      "order": 20,
+      "defender": "#LUGP0CJ9Q",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     }
+    ]
    },
    {
     "tag": "#QUC2L8QRP",
     "name": "pipemono",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 14,
+      "defender": "#LCRCQYQQ8",
+      "stars": 2,
+      "destruction": 80,
+      "duration": 132
+     }
+    ]
    },
    {
     "tag": "#2U8JYG9V8",
@@ -158,7 +212,15 @@
     "name": "Abusamadres",
     "th": 17,
     "pos": 5,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 21,
+      "defender": "#C9YRUU9Q",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 144
+     }
+    ]
    },
    {
     "tag": "#GG2GGQ80V",

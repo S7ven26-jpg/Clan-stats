@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88300,
- "bb_points": 27904,
+ "bb_points": 27921,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 1,
@@ -74,7 +74,7 @@
    "trophies": 0,
    "bb_trophies": 3859,
    "rank": 1,
-   "donations": 30,
+   "donations": 224,
    "received": 122,
    "league": "Unranked"
   },
@@ -84,7 +84,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 464,
+   "trophies": 504,
    "bb_trophies": 3400,
    "rank": 2,
    "donations": 2,
@@ -97,10 +97,10 @@
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 22,
+   "trophies": 35,
    "bb_trophies": 3583,
    "rank": 3,
-   "donations": 78,
+   "donations": 488,
    "received": 154,
    "league": "Titan League I"
   },
@@ -162,11 +162,11 @@
    "role": "admin",
    "th": 17,
    "exp": 139,
-   "trophies": 117,
+   "trophies": 417,
    "bb_trophies": 1964,
    "rank": 8,
    "donations": 2,
-   "received": 0,
+   "received": 438,
    "league": "Unranked"
   },
   {
@@ -200,7 +200,7 @@
    "name": "×{•KAISER•}×",
    "role": "admin",
    "th": 17,
-   "exp": 155,
+   "exp": 156,
    "trophies": 8,
    "bb_trophies": 1729,
    "rank": 11,
@@ -227,10 +227,10 @@
    "role": "member",
    "th": 18,
    "exp": 188,
-   "trophies": 200,
+   "trophies": 220,
    "bb_trophies": 3242,
    "rank": 13,
-   "donations": 265,
+   "donations": 424,
    "received": 325,
    "league": "Unranked"
   },
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 213,
-   "trophies": 134,
-   "bb_trophies": 3672,
+   "trophies": 202,
+   "bb_trophies": 3707,
    "rank": 18,
-   "donations": 212,
-   "received": 295,
+   "donations": 270,
+   "received": 484,
    "league": "Unranked"
   },
   {
@@ -348,7 +348,7 @@
    "bb_trophies": 1977,
    "rank": 22,
    "donations": 0,
-   "received": 0,
+   "received": 194,
    "league": "Unranked"
   },
   {
@@ -357,7 +357,7 @@
    "role": "admin",
    "th": 15,
    "exp": 144,
-   "trophies": 136,
+   "trophies": 163,
    "bb_trophies": 2557,
    "rank": 23,
    "donations": 0,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-30T18:33:02Z"
+ "fetched": "2026-12-31T00:00:59Z"
 }
