@@ -4,7 +4,7 @@
  "season": "2026-12",
  "round": null,
  "war_tag": null,
- "state": "inWar",
+ "state": "warEnded",
  "start": "2026-12-30T13:46:08Z",
  "end": "2026-12-31T13:46:08Z",
  "team_size": 15,
@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 41,
-  "destruction": 92.87,
+  "stars": 44,
+  "destruction": 98.13,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -56,6 +56,13 @@
       "stars": 2,
       "destruction": 70,
       "duration": 92
+     },
+     {
+      "order": 31,
+      "defender": "#QUQ92LG92",
+      "stars": 2,
+      "destruction": 72,
+      "duration": 97
      }
     ]
    },
@@ -93,6 +100,13 @@
       "stars": 2,
       "destruction": 67,
       "duration": 84
+     },
+     {
+      "order": 30,
+      "defender": "#QLQG8JP98",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 87
      }
     ]
    },
@@ -174,6 +188,13 @@
       "stars": 2,
       "destruction": 59,
       "duration": 101
+     },
+     {
+      "order": 34,
+      "defender": "#28PPP8CJY",
+      "stars": 1,
+      "destruction": 29,
+      "duration": 68
      }
     ]
    },
@@ -271,8 +292,8 @@
  "opponent": {
   "tag": "#2R8LL2UC8",
   "name": "KING OF FIGHTER",
-  "stars": 21,
-  "destruction": 47.4,
+  "stars": 30,
+  "destruction": 69.8,
   "members": [
    {
     "tag": "#GYCJY8YQV",
@@ -293,7 +314,15 @@
     "name": "kh",
     "th": 17,
     "pos": 6,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 32,
+      "defender": "#QUC2L8QRP",
+      "stars": 2,
+      "destruction": 99,
+      "duration": 180
+     }
+    ]
    },
    {
     "tag": "#Q20VR2QCV",
@@ -423,14 +452,44 @@
     "name": "Sting :)",
     "th": 17,
     "pos": 4,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 28,
+      "defender": "#QCPVC0GU0",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 162
+     },
+     {
+      "order": 29,
+      "defender": "#R0GVRJ00C",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 119
+     }
+    ]
    },
    {
     "tag": "#QLQG8JP98",
     "name": "Dara",
     "th": 14,
     "pos": 14,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 33,
+      "defender": "#GJ92LJP0Y",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 149
+     },
+     {
+      "order": 35,
+      "defender": "#GG2GGQ80V",
+      "stars": 2,
+      "destruction": 74,
+      "duration": 100
+     }
+    ]
    },
    {
     "tag": "#GG2UVQCYC",
