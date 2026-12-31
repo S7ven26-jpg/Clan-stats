@@ -79,30 +79,30 @@
    "league": "Unranked"
   },
   {
-   "tag": "#8LR9GY8V9",
-   "name": "Andrewx0202",
-   "role": "member",
-   "th": 18,
-   "exp": 231,
-   "trophies": 513,
-   "bb_trophies": 3400,
-   "rank": 2,
-   "donations": 2,
-   "received": 293,
-   "league": "Unranked"
-  },
-  {
    "tag": "#2U8JYG9V8",
    "name": "kevin daniel",
    "role": "member",
    "th": 19,
    "exp": 223,
-   "trophies": 339,
+   "trophies": 656,
    "bb_trophies": 3583,
-   "rank": 3,
+   "rank": 2,
    "donations": 783,
    "received": 248,
    "league": "Titan League I"
+  },
+  {
+   "tag": "#8LR9GY8V9",
+   "name": "Andrewx0202",
+   "role": "member",
+   "th": 18,
+   "exp": 231,
+   "trophies": 525,
+   "bb_trophies": 3400,
+   "rank": 3,
+   "donations": 2,
+   "received": 293,
+   "league": "Unranked"
   },
   {
    "tag": "#R2C8PUVQJ",
@@ -395,7 +395,7 @@
    "name": "8A3",
    "role": "member",
    "th": 14,
-   "exp": 108,
+   "exp": 109,
    "trophies": 329,
    "bb_trophies": 2184,
    "rank": 26,
@@ -534,5 +534,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2026-12-31T14:43:45Z"
+ "fetched": "2026-12-31T21:14:49Z"
 }
