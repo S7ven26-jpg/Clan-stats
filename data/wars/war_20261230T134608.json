@@ -12,8 +12,8 @@
  "clan": {
   "tag": "#2RP29GPCG",
   "name": "Arepa con queso",
-  "stars": 37,
-  "destruction": 84.0,
+  "stars": 41,
+  "destruction": 92.87,
   "members": [
    {
     "tag": "#GLVJLU020",
@@ -108,6 +108,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 119
+     },
+     {
+      "order": 24,
+      "defender": "#GRL0G92VJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 140
      }
     ]
    },
@@ -138,6 +145,13 @@
       "stars": 3,
       "destruction": 100,
       "duration": 145
+     },
+     {
+      "order": 23,
+      "defender": "#GRVUVPLU2",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 134
      }
     ]
    },
@@ -153,7 +167,15 @@
     "name": "shinra xz11",
     "th": 15,
     "pos": 12,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 22,
+      "defender": "#GRL0G92VJ",
+      "stars": 2,
+      "destruction": 59,
+      "duration": 101
+     }
+    ]
    },
    {
     "tag": "#R8U0YL9LL",
@@ -249,8 +271,8 @@
  "opponent": {
   "tag": "#2R8LL2UC8",
   "name": "KING OF FIGHTER",
-  "stars": 12,
-  "destruction": 27.4,
+  "stars": 21,
+  "destruction": 47.4,
   "members": [
    {
     "tag": "#GYCJY8YQV",
@@ -299,6 +321,13 @@
       "stars": 2,
       "destruction": 74,
       "duration": 119
+     },
+     {
+      "order": 25,
+      "defender": "#2U8JYG9V8",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
      }
     ]
    },
@@ -372,7 +401,22 @@
     "name": "❤️SIVATHA❤️",
     "th": 19,
     "pos": 2,
-    "attacks": []
+    "attacks": [
+     {
+      "order": 26,
+      "defender": "#8LR9GY8V9",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 115
+     },
+     {
+      "order": 27,
+      "defender": "#R2C8PUVQJ",
+      "stars": 3,
+      "destruction": 100,
+      "duration": 120
+     }
+    ]
    },
    {
     "tag": "#QCGU880V2",
