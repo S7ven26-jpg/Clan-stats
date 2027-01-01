@@ -71,7 +71,7 @@
    "role": "coLeader",
    "th": 19,
    "exp": 225,
-   "trophies": 254,
+   "trophies": 383,
    "bb_trophies": 3859,
    "rank": 1,
    "donations": 420,
@@ -113,7 +113,7 @@
    "trophies": 741,
    "bb_trophies": 2387,
    "rank": 4,
-   "donations": 533,
+   "donations": 606,
    "received": 59,
    "league": "Unranked"
   },
@@ -149,7 +149,7 @@
    "role": "coLeader",
    "th": 17,
    "exp": 185,
-   "trophies": 169,
+   "trophies": 627,
    "bb_trophies": 3645,
    "rank": 7,
    "donations": 118,
@@ -253,7 +253,7 @@
    "role": "admin",
    "th": 17,
    "exp": 191,
-   "trophies": 56,
+   "trophies": 311,
    "bb_trophies": 2906,
    "rank": 15,
    "donations": 0,
@@ -370,11 +370,11 @@
    "role": "admin",
    "th": 15,
    "exp": 139,
-   "trophies": 106,
+   "trophies": 160,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 0,
-   "received": 157,
+   "received": 230,
    "league": "Unranked"
   },
   {
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2027-01-01T17:42:44Z"
+ "fetched": "2027-01-01T23:22:10Z"
 }
