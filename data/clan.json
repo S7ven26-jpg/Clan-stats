@@ -4,8 +4,8 @@
  "description": "Clan Activo y amigable. Buscamos gente activa para guerra y subir de rango en liga de clanes . Si sos respetuoso , buena onda y competivo no dudes en unirte 💪🏽💪🏽",
  "type": "open",
  "level": 14,
- "points": 84900,
- "bb_points": 27251,
+ "points": 88100,
+ "bb_points": 27701,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 2,
@@ -71,12 +71,25 @@
    "role": "coLeader",
    "th": 19,
    "exp": 225,
-   "trophies": 15,
+   "trophies": 34,
    "bb_trophies": 3859,
    "rank": 1,
    "donations": 224,
    "received": 122,
    "league": "Unranked"
+  },
+  {
+   "tag": "#2U8JYG9V8",
+   "name": "kevin daniel",
+   "role": "member",
+   "th": 19,
+   "exp": 223,
+   "trophies": 656,
+   "bb_trophies": 3583,
+   "rank": 2,
+   "donations": 0,
+   "received": 0,
+   "league": "Titan League I"
   },
   {
    "tag": "#8LR9GY8V9",
@@ -86,9 +99,9 @@
    "exp": 231,
    "trophies": 525,
    "bb_trophies": 3400,
-   "rank": 2,
+   "rank": 3,
    "donations": 2,
-   "received": 293,
+   "received": 351,
    "league": "Unranked"
   },
   {
@@ -97,10 +110,10 @@
    "role": "coLeader",
    "th": 18,
    "exp": 181,
-   "trophies": 719,
+   "trophies": 732,
    "bb_trophies": 2387,
-   "rank": 3,
-   "donations": 475,
+   "rank": 4,
+   "donations": 533,
    "received": 59,
    "league": "Unranked"
   },
@@ -110,9 +123,9 @@
    "role": "coLeader",
    "th": 18,
    "exp": 178,
-   "trophies": 802,
+   "trophies": 810,
    "bb_trophies": 3016,
-   "rank": 4,
+   "rank": 5,
    "donations": 5,
    "received": 55,
    "league": "Gold League II"
@@ -123,9 +136,9 @@
    "role": "coLeader",
    "th": 17,
    "exp": 180,
-   "trophies": 746,
+   "trophies": 754,
    "bb_trophies": 3123,
-   "rank": 5,
+   "rank": 6,
    "donations": 139,
    "received": 228,
    "league": "Unranked"
@@ -138,9 +151,22 @@
    "exp": 185,
    "trophies": 169,
    "bb_trophies": 3645,
-   "rank": 6,
+   "rank": 7,
    "donations": 118,
    "received": 40,
+   "league": "Unranked"
+  },
+  {
+   "tag": "#PVJJGC8GY",
+   "name": "D1ZZZoe",
+   "role": "admin",
+   "th": 19,
+   "exp": 191,
+   "trophies": 718,
+   "bb_trophies": 2884,
+   "rank": 8,
+   "donations": 165,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -151,22 +177,9 @@
    "exp": 139,
    "trophies": 476,
    "bb_trophies": 1964,
-   "rank": 7,
+   "rank": 9,
    "donations": 54,
    "received": 672,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#PVJJGC8GY",
-   "name": "D1ZZZoe",
-   "role": "admin",
-   "th": 19,
-   "exp": 191,
-   "trophies": 129,
-   "bb_trophies": 2884,
-   "rank": 8,
-   "donations": 165,
-   "received": 0,
    "league": "Unranked"
   },
   {
@@ -177,7 +190,7 @@
    "exp": 138,
    "trophies": 0,
    "bb_trophies": 2706,
-   "rank": 9,
+   "rank": 10,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -190,7 +203,7 @@
    "exp": 156,
    "trophies": 20,
    "bb_trophies": 1729,
-   "rank": 10,
+   "rank": 11,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -203,7 +216,7 @@
    "exp": 161,
    "trophies": 0,
    "bb_trophies": 3859,
-   "rank": 11,
+   "rank": 12,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -216,7 +229,7 @@
    "exp": 189,
    "trophies": 310,
    "bb_trophies": 3284,
-   "rank": 12,
+   "rank": 13,
    "donations": 804,
    "received": 461,
    "league": "Unranked"
@@ -229,7 +242,7 @@
    "exp": 169,
    "trophies": 0,
    "bb_trophies": 2802,
-   "rank": 13,
+   "rank": 14,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -240,9 +253,9 @@
    "role": "admin",
    "th": 17,
    "exp": 191,
-   "trophies": 47,
+   "trophies": 56,
    "bb_trophies": 2906,
-   "rank": 14,
+   "rank": 15,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -255,7 +268,7 @@
    "exp": 181,
    "trophies": 0,
    "bb_trophies": 2996,
-   "rank": 15,
+   "rank": 16,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -268,7 +281,7 @@
    "exp": 154,
    "trophies": 0,
    "bb_trophies": 2470,
-   "rank": 16,
+   "rank": 17,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -281,7 +294,7 @@
    "exp": 213,
    "trophies": 253,
    "bb_trophies": 3705,
-   "rank": 17,
+   "rank": 18,
    "donations": 479,
    "received": 881,
    "league": "Unranked"
@@ -294,7 +307,7 @@
    "exp": 177,
    "trophies": 0,
    "bb_trophies": 2954,
-   "rank": 18,
+   "rank": 19,
    "donations": 53,
    "received": 0,
    "league": "Unranked"
@@ -307,7 +320,7 @@
    "exp": 124,
    "trophies": 0,
    "bb_trophies": 2146,
-   "rank": 19,
+   "rank": 20,
    "donations": 122,
    "received": 0,
    "league": "Unranked"
@@ -320,7 +333,7 @@
    "exp": 181,
    "trophies": 0,
    "bb_trophies": 2927,
-   "rank": 20,
+   "rank": 21,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -333,7 +346,7 @@
    "exp": 91,
    "trophies": 0,
    "bb_trophies": 1977,
-   "rank": 21,
+   "rank": 22,
    "donations": 0,
    "received": 194,
    "league": "Unranked"
@@ -346,7 +359,7 @@
    "exp": 144,
    "trophies": 193,
    "bb_trophies": 2557,
-   "rank": 22,
+   "rank": 23,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -357,9 +370,9 @@
    "role": "admin",
    "th": 15,
    "exp": 139,
-   "trophies": 66,
+   "trophies": 87,
    "bb_trophies": 2247,
-   "rank": 23,
+   "rank": 24,
    "donations": 0,
    "received": 104,
    "league": "Unranked"
@@ -372,7 +385,7 @@
    "exp": 119,
    "trophies": 0,
    "bb_trophies": 1327,
-   "rank": 24,
+   "rank": 25,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -385,9 +398,9 @@
    "exp": 109,
    "trophies": 329,
    "bb_trophies": 2184,
-   "rank": 25,
-   "donations": 12,
-   "received": 78,
+   "rank": 26,
+   "donations": 0,
+   "received": 0,
    "league": "Unranked"
   },
   {
@@ -398,7 +411,7 @@
    "exp": 144,
    "trophies": 0,
    "bb_trophies": 2620,
-   "rank": 26,
+   "rank": 27,
    "donations": 0,
    "received": 0,
    "league": "Unranked"
@@ -411,19 +424,6 @@
    "exp": 127,
    "trophies": 68,
    "bb_trophies": 2281,
-   "rank": 27,
-   "donations": 0,
-   "received": 0,
-   "league": "Unranked"
-  },
-  {
-   "tag": "#GJ92LJP0Y",
-   "name": "kojiro_PK",
-   "role": "member",
-   "th": 13,
-   "exp": 106,
-   "trophies": 0,
-   "bb_trophies": 2348,
    "rank": 28,
    "donations": 0,
    "received": 0,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2027-01-01T01:57:40Z"
+ "fetched": "2027-01-01T09:34:37Z"
 }
