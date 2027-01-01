@@ -5,7 +5,7 @@
  "type": "open",
  "level": 14,
  "points": 88100,
- "bb_points": 27701,
+ "bb_points": 27728,
  "capital_points": 2839,
  "war_frequency": "always",
  "war_win_streak": 2,
@@ -71,11 +71,11 @@
    "role": "coLeader",
    "th": 19,
    "exp": 225,
-   "trophies": 34,
+   "trophies": 254,
    "bb_trophies": 3859,
    "rank": 1,
-   "donations": 224,
-   "received": 122,
+   "donations": 420,
+   "received": 652,
    "league": "Unranked"
   },
   {
@@ -97,7 +97,7 @@
    "role": "member",
    "th": 18,
    "exp": 231,
-   "trophies": 525,
+   "trophies": 589,
    "bb_trophies": 3400,
    "rank": 3,
    "donations": 2,
@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 181,
-   "trophies": 732,
+   "trophies": 741,
    "bb_trophies": 2387,
    "rank": 4,
    "donations": 533,
@@ -174,7 +174,7 @@
    "name": "8A2",
    "role": "admin",
    "th": 17,
-   "exp": 139,
+   "exp": 140,
    "trophies": 476,
    "bb_trophies": 1964,
    "rank": 9,
@@ -201,7 +201,7 @@
    "role": "admin",
    "th": 17,
    "exp": 156,
-   "trophies": 20,
+   "trophies": 29,
    "bb_trophies": 1729,
    "rank": 11,
    "donations": 0,
@@ -227,10 +227,10 @@
    "role": "member",
    "th": 18,
    "exp": 189,
-   "trophies": 310,
-   "bb_trophies": 3284,
+   "trophies": 321,
+   "bb_trophies": 3336,
    "rank": 13,
-   "donations": 804,
+   "donations": 959,
    "received": 461,
    "league": "Unranked"
   },
@@ -292,11 +292,11 @@
    "role": "member",
    "th": 15,
    "exp": 213,
-   "trophies": 253,
-   "bb_trophies": 3705,
+   "trophies": 308,
+   "bb_trophies": 3706,
    "rank": 18,
    "donations": 479,
-   "received": 881,
+   "received": 1116,
    "league": "Unranked"
   },
   {
@@ -308,7 +308,7 @@
    "trophies": 0,
    "bb_trophies": 2954,
    "rank": 19,
-   "donations": 53,
+   "donations": 324,
    "received": 0,
    "league": "Unranked"
   },
@@ -321,8 +321,8 @@
    "trophies": 0,
    "bb_trophies": 2146,
    "rank": 20,
-   "donations": 122,
-   "received": 0,
+   "donations": 434,
+   "received": 116,
    "league": "Unranked"
   },
   {
@@ -343,7 +343,7 @@
    "name": "Kelsier",
    "role": "member",
    "th": 16,
-   "exp": 91,
+   "exp": 92,
    "trophies": 0,
    "bb_trophies": 1977,
    "rank": 22,
@@ -370,11 +370,11 @@
    "role": "admin",
    "th": 15,
    "exp": 139,
-   "trophies": 87,
+   "trophies": 106,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 0,
-   "received": 104,
+   "received": 157,
    "league": "Unranked"
   },
   {
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2027-01-01T09:34:37Z"
+ "fetched": "2027-01-01T17:42:44Z"
 }
