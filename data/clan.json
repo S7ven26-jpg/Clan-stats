@@ -110,7 +110,7 @@
    "role": "coLeader",
    "th": 18,
    "exp": 181,
-   "trophies": 741,
+   "trophies": 756,
    "bb_trophies": 2387,
    "rank": 4,
    "donations": 606,
@@ -370,7 +370,7 @@
    "role": "admin",
    "th": 15,
    "exp": 139,
-   "trophies": 160,
+   "trophies": 172,
    "bb_trophies": 2247,
    "rank": 24,
    "donations": 0,
@@ -521,5 +521,5 @@
    "league": "Unranked"
   }
  ],
- "fetched": "2027-01-01T23:22:10Z"
+ "fetched": "2027-01-02T03:41:39Z"
 }
